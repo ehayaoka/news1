@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:38:01.859181+00:00",
+ "updated": "2026-11-29T03:18:46.488692+00:00",
  "categories": [
   {
    "id": "ai_media",
@@ -12,7 +12,7 @@
      "date": "2026-11-28T18:17:56+00:00",
      "source": "Dellows News",
      "snippet": "アンティルがAI SaaSのPRaiを大幅更新へ リリース作成から効果検証まで支援&nbsp;&nbsp;Dellows News",
-     "summary": "アンティルがAI SaaSのPRaiを大幅に更新することを発表したにゃ。この更新により、リリース作成から効果検証までを支援する機能が強化されるそうだにゃ。これにより、ユーザーはより効率的にAIを活用できるようになるにゃん。"
+     "summary": "アンティルは、AI SaaSのPRaiを大幅に更新することを発表したにゃ。この更新により、リリース作成から効果検証までの支援が強化されるそうだにゃ。これにより、ユーザーはより効率的にAIを活用できるようになるにゃん。"
     },
     {
      "type": "news",
@@ -21,7 +21,16 @@
      "date": "2026-11-27T22:33:00+00:00",
      "source": "静岡新聞DIGITAL",
      "snippet": "大自在（１１月２８日）ＡＩと向き合う&nbsp;&nbsp;静岡新聞DIGITAL",
-     "summary": "静岡新聞DIGITALでの「大自在」では、AIと向き合う重要性が語られたにゃ。AIの進化が私たちの生活や仕事に与える影響について考察され、今後の展望が示されているそうだにゃん。"
+     "summary": "静岡新聞DIGITALでは、AIと向き合うことについての考察を掲載しているにゃ。AIの進化とそれに伴う社会の変化について、様々な視点からの意見が述べられているようだにゃん。具体的な内容は記事を読んで確認してほしいにゃ。"
+    },
+    {
+     "type": "gov",
+     "title": "Untitled - 防衛省",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLY041OWgwZ3dkUENLTnNzanJIY2ZBS3l4RHBNajhOME5iR3Q2ZkRCQXk0MVNmczNQMXc4NmRhM2lDM204NVRXb0t6VHh4WDJXampQR2NxUnJCUQ?oc=5",
+     "date": "2026-11-27T21:19:29+00:00",
+     "source": "防衛省",
+     "snippet": "Untitled&nbsp;&nbsp;防衛省",
+     "summary": "防衛省からの情報は「Untitled」となっているにゃ。具体的な内容は記載されていないため、詳細は不明だにゃん。今後の発表を待つ必要があるにゃ。"
     },
     {
      "type": "news",
@@ -30,7 +39,7 @@
      "date": "2026-11-27T19:00:06+00:00",
      "source": "Infoseek",
      "snippet": "オープンＡＩ、アップルを提訴 営業秘密盗用と主張＝報道&nbsp;&nbsp;Infoseek",
-     "summary": "オープンAIがアップルを提訴したという報道があったにゃ。提訴の理由は営業秘密の盗用で、両社の間での法的な争いが注目されているそうだにゃん。"
+     "summary": "オープンAIがアップルを提訴したという報道があるにゃ。営業秘密の盗用を主張しており、今後の展開が注目されるにゃん。詳細な理由や背景については、記事を通じて確認することができるそうだにゃ。"
     },
     {
      "type": "news",
@@ -39,7 +48,7 @@
      "date": "2026-11-27T18:30:36+00:00",
      "source": "ニコニコニュース",
      "snippet": "クロスメディア・マーケティング「ブランド戦略×AIO」によるAI検索対策サービスを提供開始&nbsp;&nbsp;ニコニコニュース",
-     "summary": "クロスメディア・マーケティングが「ブランド戦略×AIO」を活用したAI検索対策サービスを開始したにゃ。このサービスにより、企業は自社のブランドを守りつつ、AIを活用したマーケティング戦略を強化できるそうだにゃん。"
+     "summary": "クロスメディア・マーケティングが「ブランド戦略×AIO」を用いたAI検索対策サービスを開始したにゃ。このサービスは、企業のブランド戦略を強化し、検索結果の最適化を図ることを目的としているそうだにゃん。"
     },
     {
      "type": "news",
@@ -48,7 +57,7 @@
      "date": "2026-11-27T15:22:03+00:00",
      "source": "Unite.AI",
      "snippet": "報道されたAI刷新で、SAPが少なくとも1万人を削減する可能性&nbsp;&nbsp;Unite.AI",
-     "summary": "SAPがAIの刷新に伴い、少なくとも1万人を削減する可能性が報じられたにゃ。これにより、企業の効率化が図られる一方で、雇用への影響が懸念されているそうだにゃん。"
+     "summary": "SAPがAIの刷新により、少なくとも1万人を削減する可能性があるとの報道があるにゃ。これにより、企業の運営や人員配置に大きな影響が及ぶ可能性があるため、注視が必要だにゃん。"
     },
     {
      "type": "news",
@@ -57,7 +66,7 @@
      "date": "2026-11-27T14:00:01+00:00",
      "source": "Infoseek",
      "snippet": "「ヴィンランド・サガ」作者がAIを称賛し批判殺到、中国メディア「発言自体に悪意はない」&nbsp;&nbsp;Infoseek",
-     "summary": "「ヴィンランド・サガ」の作者がAIを称賛したことで批判が殺到したにゃ。中国メディアは、彼の発言には悪意がないと報じているが、反響は大きいそうだにゃん。"
+     "summary": "「ヴィンランド・サガ」の作者がAIを称賛したことに対し、批判が殺到しているにゃ。中国メディアは、作者の発言に悪意はないと報じているが、反響は大きいようだにゃん。"
     },
     {
      "type": "gov",
@@ -66,7 +75,7 @@
      "date": "2026-11-27T11:34:22+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "中国企業の対ブラジル投資とサプライチェーン 国内産業の強化につながるか&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "中国企業の対ブラジル投資が国内産業の強化につながるかが議論されているにゃ。ブラジル市場への投資が、サプライチェーンの改善や経済成長に寄与する可能性があるそうだにゃん。"
+     "summary": "中国企業の対ブラジル投資が国内産業の強化につながるかについて、ジェトロが分析を行っているにゃ。投資の影響やサプライチェーンの変化についての考察がなされているそうだにゃん。"
     },
     {
      "type": "gov",
@@ -75,16 +84,7 @@
      "date": "2026-11-27T08:51:16+00:00",
      "source": "カレントアウェアネス・ポータル",
      "snippet": "Public Libraries 2030、欧州の公共図書館と情報に関するファクトシート（2025年版）を公表&nbsp;&nbsp;カレントアウェアネス・ポータル",
-     "summary": "Public Libraries 2030が欧州の公共図書館に関するファクトシート（2025年版）を公表したにゃ。これにより、公共図書館の役割や情報提供の重要性が再確認されることが期待されているそうだにゃん。"
-    },
-    {
-     "type": "gov",
-     "title": "「チューズ・フランス」国内版開催、フランス企業による273の国内投資案件発表、総額425億ユーロ(フランス) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VWDBCdXRTLUVONUZjdGZRY2ZJc3ZWdWZicDVrOGFqWUJxWFpzWU5Fby1jMnpibmZ1c01zZzBnWU1KWVIzTDN5TjlHY21rV2tFdGxpMWo1UEx3dEVQOVZpMDhGOGwzVUQyRWZlalRn?oc=5",
-     "date": "2026-11-27T08:37:52+00:00",
-     "source": "ジェトロ（日本貿易振興機構）",
-     "snippet": "「チューズ・フランス」国内版開催、フランス企業による273の国内投資案件発表、総額425億ユーロ(フランス) | ビジネス短信&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "「チューズ・フランス」国内版が開催され、フランス企業による273の国内投資案件が発表されたにゃ。総額は425億ユーロに達し、フランス経済の活性化が期待されているそうだにゃん。"
+     "summary": "Public Libraries 2030が、欧州の公共図書館と情報に関するファクトシート（2025年版）を公表したにゃ。これにより、公共図書館の役割や情報提供の重要性についての理解が深まることが期待されるにゃん。"
     },
     {
      "type": "news",
@@ -93,7 +93,7 @@
      "date": "2026-11-27T03:38:48+00:00",
      "source": "AIsmiley",
      "snippet": "「生成AIチャットボット料金比較ガイド」を公開！10社の初期費用・月額料金・料金体系を比較したガイドを無料提供！&nbsp;&nbsp;AIsmiley",
-     "summary": "「生成AIチャットボット料金比較ガイド」が公開されたにゃ。10社の初期費用や月額料金、料金体系を比較したガイドが無料で提供され、企業の選択肢が広がることが期待されているそうだにゃん。"
+     "summary": "AIsmileyが「生成AIチャットボット料金比較ガイド」を公開したにゃ。このガイドでは、10社の初期費用や月額料金、料金体系を比較しており、無料で提供されているそうだにゃん。興味のある方はぜひチェックしてほしいにゃ。"
     }
    ]
   },
@@ -108,7 +108,7 @@
      "date": "2026-11-28T15:21:02+00:00",
      "source": "TVer",
      "snippet": "地方ツッコミ創生計画&nbsp;&nbsp;TVer",
-     "summary": "地方ツッコミ創生計画は、地域の文化や特性を活かしたユニークなツッコミを生み出すプロジェクトだにゃ。地域の人々が参加し、地元ならではのツッコミを考案することで、地域活性化を目指しているそうだにゃん。"
+     "summary": "「地方ツッコミ創生計画」は、地域の特性を活かしたユニークなツッコミ文化を育てる取り組みだにゃ。この計画は、地域の魅力を発信し、観光や地域活性化に繋げることを目的としているにゃ。具体的な内容はまだ明らかではないが、地域住民や観光客が楽しめるイベントや活動が期待されているそうだにゃん。"
     },
     {
      "type": "news",
@@ -117,7 +117,7 @@
      "date": "2026-11-28T06:15:24+00:00",
      "source": "Infoseek",
      "snippet": "一匹のうさぎから、火星へ。IOBI初の公式マスコットキャラクター「いおびっと」を火星の日に発表&nbsp;&nbsp;Infoseek",
-     "summary": "IOBIは、火星の日に初の公式マスコットキャラクター「いおびっと」を発表したにゃ。キャラクターは一匹のうさぎをモチーフにしており、火星探査への期待を込めてデザインされたそうだにゃ。"
+     "summary": "IOBIが初の公式マスコットキャラクター「いおびっと」を火星の日に発表したにゃ。このキャラクターは、一匹のうさぎをモチーフにしており、火星探査や宇宙への関心を高めることを目指しているそうだにゃ。今後の展開が楽しみだにゃん。"
     },
     {
      "type": "gov",
@@ -126,7 +126,7 @@
      "date": "2026-11-27T08:52:43+00:00",
      "source": "日本政策金融公庫",
      "snippet": "2 0 2 6 年 1 1 月 2 7 日 株式会社日本政策金融公庫 日本政策金融公庫（略称：日本公庫）が開催す&nbsp;&nbsp;日本政策金融公庫",
-     "summary": "日本政策金融公庫は、2026年1月27日にイベントを開催する予定だにゃ。このイベントは、金融支援や地域活性化に関する情報を提供することを目的としているそうだにゃん。"
+     "summary": "日本政策金融公庫が2026年1月27日に開催するイベントについての情報はまだ詳細が不明だにゃ。日本公庫は、金融支援や地域活性化に関する取り組みを行っている機関であり、今後の発表に注目が集まるだにゃん。"
     },
     {
      "type": "news",
@@ -135,7 +135,7 @@
      "date": "2026-11-27T07:46:41+00:00",
      "source": "Yahoo!ニュース",
      "snippet": "鶴保参議院議員(和歌山県選出) 韓国メディア等に二地域居住を説明（テレビ和歌山）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "鶴保参議院議員は、韓国メディアに対して二地域居住について説明したにゃ。和歌山県選出の議員として、地域の特性を活かした住まい方を提案しているそうだにゃん。"
+     "summary": "鶴保参議院議員が韓国メディアに対して二地域居住について説明したにゃ。この取り組みは、地域間の交流を促進し、住民の生活の質を向上させることを目指しているそうだにゃ。具体的な内容や反応については、今後の報道に期待だにゃん。"
     },
     {
      "type": "news",
@@ -144,7 +144,7 @@
      "date": "2026-11-27T01:10:01+00:00",
      "source": "PR TIMES",
      "snippet": "地域の「困った」から、新たなビジネスを。宮崎県の自治体と企業をつなぐ「地域課題解決しナイト」を12月9日、東京で開催&nbsp;&nbsp;PR TIMES",
-     "summary": "宮崎県の自治体と企業をつなぐ「地域課題解決しナイト」が12月9日に東京で開催されるにゃ。このイベントでは、地域の困りごとを解決する新たなビジネスアイデアを模索することが目的だそうだにゃん。"
+     "summary": "宮崎県の自治体と企業をつなぐ「地域課題解決しナイト」が12月9日に東京で開催されるにゃ。このイベントは、地域の「困った」を解決する新たなビジネスの創出を目指しており、参加者同士の交流やアイデアの共有が期待されているそうだにゃん。"
     }
    ]
   },
@@ -159,34 +159,7 @@
      "date": "2026-11-28T23:00:00+00:00",
      "source": "ダイヤモンド・オンライン",
      "snippet": "「ワンマン経営のベンチャー」が消えていく当然の理由 | ニュースな本&nbsp;&nbsp;ダイヤモンド・オンライン",
-     "summary": "「ワンマン経営のベンチャー」が消えていく理由は、経営の多様性が求められる時代に突入したからだにゃ。従来のトップダウン型の経営は、柔軟性や創造性を欠くとされ、チームでの協力が重要視されているにゃ。これにより、社員の意見を反映させる経営スタイルが増え、持続可能な成長が期待されるんだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "秀吉に重用された天才絵師の悲劇…｢夜も昼もなく｣描き続け､48歳で急死した狩野永徳を追い込んだ重圧 - PRESIDENT Online（プレジデントオンライン）",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94aUxtUmFlbW50R09XOTZ0cEg5TDJQc0p0QjZMN2hCazJyQklubV8zcVRORC1SeWRvR2gxSkZpSUJXWWJUcEVGbXFscDJUZ1U?oc=5",
-     "date": "2026-11-28T22:02:53+00:00",
-     "source": "PRESIDENT Online（プレジデントオンライン）",
-     "snippet": "秀吉に重用された天才絵師の悲劇…｢夜も昼もなく｣描き続け､48歳で急死した狩野永徳を追い込んだ重圧&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）",
-     "summary": "狩野永徳は秀吉に重用された天才絵師だが、彼の生涯は重圧に満ちていたにゃ。昼夜を問わず絵を描き続け、48歳で急死した背景には、作品への期待やプレッシャーがあったと考えられているにゃ。彼の才能は評価される一方で、過酷な環境が彼を追い込んでしまったのが悲劇だにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "優勝のマリニン ＮＨＫ杯フィギュア - 熱海経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUUVDNklPRllPTWZhZkQyZm5nUkU3UU5sSmliR2Y5eUZicWpEZUYtdnNzLVZDZ3lBSGQwWE93enppcXBZRDJlbE1kcWwxVFY4ZVE?oc=5",
-     "date": "2026-11-28T14:03:14+00:00",
-     "source": "熱海経済新聞",
-     "snippet": "優勝のマリニン ＮＨＫ杯フィギュア&nbsp;&nbsp;熱海経済新聞",
-     "summary": "NHK杯フィギュアでマリニン選手が優勝したにゃ。彼の演技は高く評価され、観客を魅了したそうだにゃん。フィギュアスケートの競技は、技術と表現力が求められるため、今後の活躍にも期待が寄せられているにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "営業支援ツール「ネクストSFA/CRM」が「PRO of the DX Award 2026」CRM部門で優秀賞を受賞 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Gc01pYWRwcU5YdGZidFpVMHRKRDVEeEJMcTVTdDloZ0o5XzR4TlU0T2VGc3RXbHRERWt1N085dmpNeFk2MHJ3UlZRbENCemcyTUg3UG5TQXhDd0E?oc=5",
-     "date": "2026-11-28T12:43:02+00:00",
-     "source": "朝日新聞",
-     "snippet": "営業支援ツール「ネクストSFA/CRM」が「PRO of the DX Award 2026」CRM部門で優秀賞を受賞&nbsp;&nbsp;朝日新聞",
-     "summary": "営業支援ツール「ネクストSFA/CRM」が「PRO of the DX Award 2026」のCRM部門で優秀賞を受賞したにゃ。このツールは、営業活動を効率化し、デジタルトランスフォーメーションを推進するための重要な役割を果たしているそうだにゃん。"
+     "summary": "「ワンマン経営のベンチャー」が消えていく理由は、経営の多様化とチームワークの重要性が増しているからだにゃ。従来の一人のリーダーに依存するスタイルでは、柔軟な対応やイノベーションが難しいとされ、特に競争が激しい市場ではチーム全体の力が求められるようになっているそうだにゃん。これにより、より協力的で分散型の経営モデルが注目されているにゃ。"
     },
     {
      "type": "news",
@@ -195,7 +168,34 @@
      "date": "2026-11-28T02:44:00+00:00",
      "source": "47NEWS",
      "snippet": "「新規事業提案 釧路空港の社員がナンバーワン」 HAP社長が講演&nbsp;&nbsp;47NEWS",
-     "summary": "釧路空港の社員が提案した新規事業がナンバーワンに選ばれたにゃ。HAP社長が講演を行い、社員のアイデアが企業の成長に寄与する重要性を強調したそうだにゃん。地域活性化にもつながる取り組みとして注目されているにゃ。"
+     "summary": "釧路空港の社員が提案した新規事業が評価され、HAP社長が講演を行ったにゃ。彼は、社員のアイデアが企業の成長にどれほど重要かを強調し、実際に成功した事例を紹介したそうだにゃん。このような取り組みは、地域経済の活性化にも寄与する可能性があるにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "応募総数500社から選出！イベント現場DXを手掛けるanエンターテイメント、日本経済新聞社主催「NIKKEI THE PITCH」西日本予選大会に登壇 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pZk5nSm5wX0NGd3hjdVZkbFdMNGs4ZXNxVDcwX1hBVU5IbEpFeVB3UEo1cGpJZmk5YWlwR1ZRb2NaS2tSQ0xqajBKMGtCUzItMTRubHVUbmxFcmtIZ0lfMGdhbGRxd0xucDJhQTJxYzQxZw?oc=5",
+     "date": "2026-11-27T14:10:02+00:00",
+     "source": "Infoseek",
+     "snippet": "応募総数500社から選出！イベント現場DXを手掛けるanエンターテイメント、日本経済新聞社主催「NIKKEI THE PITCH」西日本予選大会に登壇&nbsp;&nbsp;Infoseek",
+     "summary": "anエンターテイメントが、500社の応募から選ばれ、日本経済新聞社主催の「NIKKEI THE PITCH」西日本予選大会に登壇したにゃ。イベント現場のデジタルトランスフォーメーション（DX）を手掛ける同社は、今後のビジネス展開に期待が寄せられているそうだにゃん。"
+    },
+    {
+     "type": "news",
+     "title": "佐藤駿の演技 ＮＨＫ杯フィギュア - 湘南経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03WWcyWGd4SnNmVG00WnVOQnpVS19VV0VxUjNtZE5sUG05ZDY1ajdqOUFDY0laYzJSeXZqQ1dfS0NvMDZ5R3kwVTV2dDBJa0dDQlJZ?oc=5",
+     "date": "2026-11-27T13:16:27+00:00",
+     "source": "湘南経済新聞",
+     "snippet": "佐藤駿の演技 ＮＨＫ杯フィギュア&nbsp;&nbsp;湘南経済新聞",
+     "summary": "佐藤駿選手がNHK杯フィギュアで素晴らしい演技を披露したにゃ。彼のパフォーマンスは観客を魅了し、今後の大会に向けての期待が高まる結果となったそうだにゃん。フィギュアスケート界での彼の成長が楽しみだにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "Sakana AI 防衛分野特化の新会社設立 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKbWY1NTJmQ2U2czl1b01CTmd4bUdoVDlJT1M5NG50QmxPcmJZOXNySmlwM252cmdQUEk0R3F0TUIwdTJmdDVyZGdFRWs1Q2Y2Ylprdk8zU0FUMzJLNGxv?oc=5",
+     "date": "2026-11-27T09:26:35+00:00",
+     "source": "NHKニュース",
+     "snippet": "Sakana AI 防衛分野特化の新会社設立&nbsp;&nbsp;NHKニュース",
+     "summary": "Sakana AIが防衛分野に特化した新会社を設立したにゃ。この新会社は、AI技術を活用して防衛関連の課題に取り組むことを目指しているそうだにゃん。今後の展開が注目される分野だにゃ。"
     }
    ]
   },
@@ -210,7 +210,7 @@
      "date": "2026-11-28T11:04:36+00:00",
      "source": "www.famtimes.co.kr",
      "snippet": "国立中央科学館（大田）入場無料、駐車場・行き方ガイド&nbsp;&nbsp;www.famtimes.co.kr",
-     "summary": "国立中央科学館（大田）は入場が無料だにゃ。駐車場や行き方についてのガイドも提供されているので、訪れる際には便利だにゃん。詳細は公式サイトをチェックしてみてね。"
+     "summary": "国立中央科学館（大田）は入場が無料だにゃ。駐車場や行き方についてのガイドも提供されているので、訪れる際の参考になるにゃ。特に家族連れや学生にとって、手軽に科学を楽しむことができる場所だと思うにゃん。"
     },
     {
      "type": "news",
@@ -219,7 +219,16 @@
      "date": "2026-11-28T10:44:31+00:00",
      "source": "ウォーカープラス",
      "snippet": "＜画像9 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館で特別展「昆虫」が始まったにゃ。この展覧会では昆虫の多様性や生態について学べるポイントがたくさんあるので、見逃さないようにしたいところだにゃん。"
+     "summary": "国立科学博物館で特別展「昆虫」が始まったにゃ。この展覧会では、昆虫の多様性や生態について学ぶことができるポイントがたくさんあるそうだにゃ。見逃さないように、事前にチェックしておくと良いにゃん。"
+    },
+    {
+     "type": "news",
+     "title": "画像2 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮 - ウォーカープラス",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdFJCbmYzS25ReldVOExaRTZIZnBXQWtxNWxleHJKaDIxdFZDOXBIQ2N3U2JEOUFCV3JlU0Fkb085SEU3OGtXalVqRnQ5MzlYMUY3VWVGZnctbXRYUUdXaTc2WE5UeDBfQU9ZWW9MSTE4dTEwYndndXdtenZ3MnNNbWthNk5wRjY4TjFCV1JySUlYMEhacXBLR0V4Qm5KVkNYT0N4WmRfX3NfYmhSTS10Q182TkNqTUFJYnpOWmd0cnpua3VYMHBnTHpXNjgzT3VhUU54cS16blNOQ3dmaXhYcGxfWlNFalhDNkVr?oc=5",
+     "date": "2026-11-28T09:39:01+00:00",
+     "source": "ウォーカープラス",
+     "snippet": "画像2 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮&nbsp;&nbsp;ウォーカープラス",
+     "summary": "東京・上野の国立科学博物館で特別展「生きものたちの性」が開催中だにゃ。常識を覆すような面白い内容が盛りだくさんで、ラランドも興奮しているそうだにゃん。興味がある人はぜひ足を運んでみてほしいにゃ。"
     },
     {
      "type": "news",
@@ -228,7 +237,7 @@
      "date": "2026-11-28T08:59:55+00:00",
      "source": "ウォーカープラス",
      "snippet": "画像11 / 12＞国立科学博物館で特別展「古代DNA―日本人のきた道―」が開催中！おすすめ展覧会グッズを一挙紹介&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館では特別展「古代DNA―日本人のきた道―」が開催中だにゃ。この展覧会では日本人の起源に関する古代DNAの研究成果が紹介されており、関連グッズも販売されているにゃん。"
+     "summary": "国立科学博物館で特別展「古代DNA―日本人のきた道―」が開催中だにゃ。この展覧会では、日本人の起源や歴史に関する貴重な情報が展示されているにゃん。おすすめの展覧会グッズも紹介されているので、楽しみ方が広がるにゃ。"
     },
     {
      "type": "news",
@@ -237,16 +246,7 @@
      "date": "2026-11-28T05:20:20+00:00",
      "source": "ウォーカープラス",
      "snippet": "国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館の特別展「昆虫」がスタートしたにゃ。昆虫の魅力を探る展示があり、見逃せないポイントがたくさんあるので、ぜひ足を運んでみてほしいにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "シマウマのしま模様、描けるかな？ 大阪市立科学館で「カガクノミカタ」展 常設展示とリンクした構成 - jocr.jp",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iUDBKc3F5T2g5bzN0SUpNcGppVF8zNTZOOVZwSnB2T1NQWXBYRUVmUTBKYmd1Ny12VXRiTHoyZUJsekcyYmtUbmxjY1RQY0E5U3hOVkZkRUJHcmZnUGpCbVd5R1ZuQ1Vy?oc=5",
-     "date": "2026-11-28T03:05:20+00:00",
-     "source": "jocr.jp",
-     "snippet": "シマウマのしま模様、描けるかな？ 大阪市立科学館で「カガクノミカタ」展 常設展示とリンクした構成&nbsp;&nbsp;jocr.jp",
-     "summary": "大阪市立科学館で「カガクノミカタ」展が開催されているにゃ。この展覧会ではシマウマの模様を描く体験ができ、常設展示ともリンクした内容になっているので、楽しみながら学べるにゃん。"
+     "summary": "国立科学博物館の特別展「昆虫」がスタートしたにゃ。昆虫の魅力を深く知ることができる内容で、見逃せないポイントがたくさんあるそうだにゃん。興味がある人はぜひ訪れてみてほしいにゃ。"
     }
    ]
   },
@@ -256,30 +256,12 @@
    "items": [
     {
      "type": "news",
-     "title": "鳥取砂丘が“月面基地”に！親子で宇宙飛行士になれる1泊2日の宇宙教育プログラム「鳥取スペースキャンプ」を12月19日・20日に開催 - 山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JcWloUG5oMWZxS21FSW9MdjlxN3NKLUROSFNOYUNoX0lXR2VELUhtSmZ0VFIzaDYzWktrcWZhanZkbUYzVzNlRHdLYnIxcG5jZlE?oc=5",
-     "date": "2026-11-28T18:10:05+00:00",
-     "source": "山陽新聞",
-     "snippet": "鳥取砂丘が“月面基地”に！親子で宇宙飛行士になれる1泊2日の宇宙教育プログラム「鳥取スペースキャンプ」を12月19日・20日に開催&nbsp;&nbsp;山陽新聞",
-     "summary": "鳥取砂丘で親子向けの宇宙教育プログラム「鳥取スペースキャンプ」が12月19日・20日に開催されるにゃ。この1泊2日のプログラムでは、参加者が宇宙飛行士の体験を通じて、宇宙に関する知識を深めることができるそうだにゃん。親子での参加が可能で、楽しみながら学べる内容になっているにゃ。"
-    },
-    {
-     "type": "news",
      "title": "もう駅や大型施設で迷わなくなる!? 目の前に進むべき道を表示するARグラス、日本の観光施設にも広がる可能性 - DXマガジン",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TMTd5NVZmbUp5VGV0dUt3emVNWVYyc3cwTWUxMkIzeU1ucTU0UkwwNjZjdzJvYmxmY2pfdlBRUVl4SDdvUzZ1UXFFNHFsQ05DRnc?oc=5",
      "date": "2026-11-28T10:52:29+00:00",
      "source": "DXマガジン",
      "snippet": "もう駅や大型施設で迷わなくなる!? 目の前に進むべき道を表示するARグラス、日本の観光施設にも広がる可能性&nbsp;&nbsp;DXマガジン",
-     "summary": "ARグラスを使って、駅や大型施設での迷子を防ぐ新しい技術が登場するにゃ。目の前に進むべき道を表示することで、観光施設でも活用が期待されているそうだにゃん。これにより、訪れる人々がよりスムーズに移動できるようになるかもしれないにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "市総合防災訓練に参加！AR水害体験や非常食の試食で防災力をチェック - 公明党",
-     "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNZ2IxN285b29RdE9NdWgtalVhd1dlWTlXdjBOUjdhclhqU2s4Q2FVNm9hLXYyenZMVVF6ejlvamh5OGxoRDdhOGVwWmo4UjZFWFVOTUxxU05QZk9EZ3c4VklCTXhvaUU1aFNVRW1zV2tQYnpzNl9BQ0tKOVlpV0Q4MUJyV2lSWHNWRDlVYnZaYXlxN1EwWXI1ODB5VlRQM3RaN05GaU4tMGhFQWlPR0xhN2l4WVJ6T1JVbnBRYll6ZVI1NmpobmRRVVFyV3pKYmpXQ0V2RjJJNGhOZjNxRjJRSmZFVFd5ZHF3cXQzQ25uVzBXaUxPWDRZWjd1UFFsTkZlRUZCMTJsbGZYSVpteDNsX2VtREo5VDRvN0p0cHNsUW1TeFMzcHZ0emY1aUV4emxTRExNbkpHakdQWkUyTUlLYjdTeVNaSDRrQWEtaHN0eDNhY0V4NXhZaE9Tbks0UHk2aEFlQnFTX1dHbHNlWmI4b2YzclpMOWpxWmc?oc=5",
-     "date": "2026-11-28T05:08:28+00:00",
-     "source": "公明党",
-     "snippet": "市総合防災訓練に参加！AR水害体験や非常食の試食で防災力をチェック&nbsp;&nbsp;公明党",
-     "summary": "市の総合防災訓練に参加したにゃ。ARを使った水害体験や非常食の試食を通じて、防災力をチェックする機会が提供されたそうだにゃん。参加者は実際の災害に備えるための知識や体験を得ることができ、地域の防災意識を高めることが目的だにゃ。"
+     "summary": "駅や大型施設での迷子を解消するARグラスが登場したにゃ。このグラスは、目の前に進むべき道を表示してくれる機能があり、観光施設でも活用される可能性があるそうだにゃ。これにより、観光客や利用者がスムーズに移動できるようになるんだにゃん。今後の展開が楽しみだにゃ！"
     },
     {
      "type": "news",
@@ -288,7 +270,7 @@
      "date": "2026-11-28T02:00:00+00:00",
      "source": "ダ・ヴィンチWeb",
      "snippet": "「本棚劇場」でプロジェクションマッピング体験後は、本の話と美味な料理を。角川武蔵野ミュージアム内のレストランを本好き編集部員が体験！【レポート】&nbsp;&nbsp;ダ・ヴィンチWeb",
-     "summary": "角川武蔵野ミュージアム内のレストランで、「本棚劇場」のプロジェクションマッピング体験が行われたにゃ。体験後には本の話を楽しみながら、美味しい料理を味わうことができるそうだにゃん。本好きの編集部員がその魅力をレポートしているにゃ。"
+     "summary": "角川武蔵野ミュージアム内のレストランで、「本棚劇場」のプロジェクションマッピング体験を行ったにゃ。本好きの編集部員が体験した後は、本の話や美味しい料理を楽しむことができたそうだにゃ。文化と食の融合が素敵な体験を提供しているにゃん！"
     },
     {
      "type": "news",
@@ -297,7 +279,25 @@
      "date": "2026-11-28T01:30:03+00:00",
      "source": "Brand New Creativity",
      "snippet": "CinemaLeapと関西テレビ、梅田に大型VR体験施設「イマーシブジャーニー 大阪」を12月19日開業&nbsp;&nbsp;Brand New Creativity",
-     "summary": "CinemaLeapと関西テレビが共同で、大型VR体験施設「イマーシブジャーニー 大阪」を12月19日に梅田に開業するにゃ。この施設では、最新のVR技術を活用した体験が楽しめるそうだにゃん。新たなエンターテインメントの場として注目されているにゃ。"
+     "summary": "CinemaLeapと関西テレビが共同で、大型VR体験施設「イマーシブジャーニー 大阪」を12月19日に梅田に開業するにゃ。この施設では、没入感のあるVR体験が楽しめるそうだにゃん。関西初の試みとして、多くの人々に新しいエンターテインメントを提供する予定だにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "【関西初】大型VR施設「イマーシブジャーニー」、大阪・梅田に12月開業 - Lmaga.jp",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xUHdWd2lyZXA5UF9XUVZORl82QW9abkViZ3BWLVBXanQyd2Q2bEVVeS1mUjBib1lmWW9IR0JzUTE2OFY2a0tXUERySVVESGo1VmljNg?oc=5",
+     "date": "2026-11-28T01:00:00+00:00",
+     "source": "Lmaga.jp",
+     "snippet": "【関西初】大型VR施設「イマーシブジャーニー」、大阪・梅田に12月開業&nbsp;&nbsp;Lmaga.jp",
+     "summary": "大阪・梅田に大型VR施設「イマーシブジャーニー」が12月に開業するにゃ。これは関西初の大型VR体験施設で、訪れる人々に新たな体験を提供することを目指しているそうだにゃん。VRの進化が楽しみだにゃ！"
+    },
+    {
+     "type": "news",
+     "title": "大学式典当日の「撮影待ち行列」をARで解消！好きな場所から大学の門や看板を背景に記念撮影ができる新サービス『キャンパスフォトAR』を提供開始 - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tOEJyd09MVzNQaWgtQVE1NThza2NoX3lmeV9RU0c0QzZYWFFkSktFalpXQW9tTmRfdTc0OG5PbGphZ0t1SzlCT0NuRm1VaXBCLVkwNmRUTG9GWFFleDdqN21UYVNlZHFJRWdZ?oc=5",
+     "date": "2026-11-27T15:40:00+00:00",
+     "source": "時事ドットコム",
+     "snippet": "大学式典当日の「撮影待ち行列」をARで解消！好きな場所から大学の門や看板を背景に記念撮影ができる新サービス『キャンパスフォトAR』を提供開始&nbsp;&nbsp;時事ドットコム",
+     "summary": "大学式典当日の撮影待ち行列を解消する新サービス『キャンパスフォトAR』が開始されたにゃ。このサービスでは、好きな場所から大学の門や看板を背景に記念撮影ができるそうだにゃん。AR技術を活用して、より便利で楽しい思い出作りをサポートするんだにゃ。"
     }
    ]
   }
