@@ -1,27 +1,18 @@
 {
- "updated": "2026-12-02T16:24:01.402927+00:00",
+ "updated": "2026-12-02T17:52:10.833125+00:00",
  "categories": [
   {
    "id": "ai_media",
    "title": "🤖 AI×メディア研究（ニュース・論文・行政）",
    "items": [
     {
-     "type": "gov",
-     "title": "メディア芸術学科非常勤講師「写真史・映画史」の公募 - JREC-IN",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IdlFxNU1CYWNMR2VLSVZZNmpRd3M0OWItS1BGME80QmZkRzFXcll2SWs0d0Y5SEJJNlY3Z29Yay1zZnZBdm1DaFNKQ2M2UlNhZ3hHWVJ6Uk9sQzlhV2J2R3RWY2Q3dzdP?oc=5",
-     "date": "2026-12-02T15:38:50+00:00",
-     "source": "JREC-IN",
-     "snippet": "メディア芸術学科非常勤講師「写真史・映画史」の公募&nbsp;&nbsp;JREC-IN",
-     "summary": "メディア芸術学科では、非常勤講師として「写真史・映画史」を教える人材を公募しているにゃ。詳細はJREC-INで確認できるにゃん。"
-    },
-    {
-     "type": "gov",
-     "title": "メディア芸術学科 助手の公募 - JREC-IN",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoYmkyeFFDSWZGUWhuYmtlRlBCSzJxWHZ2ZWFLZWpZQ2NsT1JZaG5NemRyR1hoWnY0bVlPeUFXa1RWZlJUQWtETVZrOXpWSVNTdGFUVjBjRFpzaGJ1c1p3YjY5N3YySDgt?oc=5",
-     "date": "2026-12-02T15:32:49+00:00",
-     "source": "JREC-IN",
-     "snippet": "メディア芸術学科 助手の公募&nbsp;&nbsp;JREC-IN",
-     "summary": "メディア芸術学科が助手の公募を行っているにゃ。興味のある方はJREC-INをチェックしてみてほしいにゃん。"
+     "type": "news",
+     "title": "Instagram、リアルなAI生成コンテンツにラベルがない場合、推薦対象から除外 - Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVDNVZUFaVFJUU2JPNXZQeWJDbGQxR0J4MHM5Z1RFdDlWT2Y0WXJnUkFUa09FQV9iMEtZVDNqSUV2cVdUZDJLQzE5T29MVkhIZEpBVl9ZMHdoVnVKODYzdUxsUUlhNmVrdC1QcjlWckRLaTZnZk5EYlJ5Z2JMOVFqTUVUcTJwNVNBTWI3eDA5TU1CNzM3VkY0?oc=5",
+     "date": "2026-12-02T16:39:04+00:00",
+     "source": "Unite.AI",
+     "snippet": "Instagram、リアルなAI生成コンテンツにラベルがない場合、推薦対象から除外&nbsp;&nbsp;Unite.AI",
+     "summary": "Instagramは、AI生成コンテンツにラベルが付いていない場合、そのコンテンツを推薦対象から除外する方針を発表したにゃ。これにより、ユーザーがリアルなコンテンツとAI生成コンテンツを区別しやすくなることを目指しているそうだにゃん。"
     },
     {
      "type": "gov",
@@ -30,7 +21,25 @@
      "date": "2026-12-02T14:18:43+00:00",
      "source": "在ミュンヘン日本国総領事館",
      "snippet": "【総領事】ヘルマン・バイエルン州首相府長官兼連邦・欧州・国際・メディア担当大臣表敬訪問（令和8年12月1日）&nbsp;&nbsp;在ミュンヘン日本国総領事館",
-     "summary": "令和8年12月1日に、ヘルマン・バイエルン州首相府長官が在ミュンヘン日本国総領事館を表敬訪問したにゃ。詳細は総領事館の情報を参照してほしいにゃん。"
+     "summary": "ヘルマン・バイエルン州首相府長官が、令和8年12月1日に在ミュンヘン日本国総領事館を訪問したにゃ。具体的な訪問の目的や内容については詳細が記載されていないため、今後の動きに注目したいところだにゃん。"
+    },
+    {
+     "type": "gov",
+     "title": "米中間選挙、民主党が共和党地盤州で上院議席を相次ぎ奪還 | 地域・分析レポート - 海外ビジネス情報 - ジェトロ（日本貿易振興機構）",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GcENsclZxeVBVU09WRmc4WW1uclJDdGFCSWNGMUVsR2htaG14RHU0ZG5MS3hEd18tcjdTOGFSRjYxbzFUMlBOZVJfME1OSS1BWFZRTmd6dlJCTGRHd1JPT0FaWHZDN1I2ZlhCU3lmQnM3ZDRW?oc=5",
+     "date": "2026-12-02T11:39:01+00:00",
+     "source": "ジェトロ（日本貿易振興機構）",
+     "snippet": "米中間選挙、民主党が共和党地盤州で上院議席を相次ぎ奪還 | 地域・分析レポート - 海外ビジネス情報&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
+     "summary": "米中間選挙では、民主党が共和党の地盤州で上院議席を相次いで奪還したにゃ。これにより、政治の構図が変わる可能性があるため、今後の影響についても注視する必要があるそうだにゃん。"
+    },
+    {
+     "type": "gov",
+     "title": "ピープルが商品体験と現地の声を起点に拓く、ASEAN知育玩具市場 | 地域・分析レポート - 海外ビジネス情報 - ジェトロ（日本貿易振興機構）",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GX3JXaDQ0SDhSd1JhUUt6MUZwMDVQOTdQRHA5aUNSc2QwUnoxZE92cEhDYm50bE91SGpnVW42QVFuTDExT0p1TktBLWczTHh6ZjluQzlSODVvZWtxeENpZ0JzYTBKczhWRV9lLUMxdGhOM0ZI?oc=5",
+     "date": "2026-12-02T11:39:01+00:00",
+     "source": "ジェトロ（日本貿易振興機構）",
+     "snippet": "ピープルが商品体験と現地の声を起点に拓く、ASEAN知育玩具市場 | 地域・分析レポート - 海外ビジネス情報&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
+     "summary": "ピープルはASEAN市場での知育玩具の展開を、商品体験と現地の声を基に進めているにゃ。地域のニーズに応じた製品開発が鍵となるため、今後の成長が期待されるそうだにゃん。"
     },
     {
      "type": "news",
@@ -39,7 +48,7 @@
      "date": "2026-12-02T08:27:55+00:00",
      "source": "PHILE WEB",
      "snippet": "ソニー、写真の“真正性”を公開できるサービス「Camera Verify」提供対象者拡大。生成AI未使用など来歴を検証・確認可能&nbsp;&nbsp;PHILE WEB",
-     "summary": "ソニーが提供する「Camera Verify」サービスが、写真の真正性を確認できる機能を拡大したにゃ。生成AIを使用していないことなど、写真の来歴を検証できるのが特徴だにゃん。"
+     "summary": "ソニーは、写真の真正性を確認できるサービス「Camera Verify」の提供対象を拡大したにゃ。このサービスにより、生成AIを使用していないことなどの来歴を検証できるようになり、信頼性が向上するそうだにゃん。"
     },
     {
      "type": "news",
@@ -48,7 +57,7 @@
      "date": "2026-12-02T06:56:31+00:00",
      "source": "au Webポータル",
      "snippet": "Google、検索履歴を生成AI学習に使わせない設定を追加。残したままトレーニングだけオプトアウト可能に&nbsp;&nbsp;au Webポータル",
-     "summary": "Googleが新たに検索履歴を生成AIの学習に使わせない設定を追加したにゃ。これにより、履歴を残したままトレーニングからオプトアウトできるようになるにゃん。"
+     "summary": "Googleは、検索履歴を生成AIの学習に使用しない設定を追加したにゃ。これにより、ユーザーは検索履歴を残したままトレーニングからオプトアウトできるようになり、プライバシー保護が強化されるそうだにゃん。"
     },
     {
      "type": "news",
@@ -57,7 +66,7 @@
      "date": "2026-12-02T02:14:00+00:00",
      "source": "CNN",
      "snippet": "オックスフォード大が選んだ「今年の言葉」は「スロパガンダ」、AI生成の政治的誤情報&nbsp;&nbsp;CNN",
-     "summary": "オックスフォード大学が選んだ「今年の言葉」は「スロパガンダ」で、これはAIによって生成された政治的誤情報を指すにゃん。社会的な影響が懸念されているにゃ。"
+     "summary": "オックスフォード大学が選んだ「今年の言葉」は「スロパガンダ」で、これはAI生成の政治的誤情報を指すにゃ。社会における情報の信頼性が問われる中、重要なテーマとなっているそうだにゃん。"
     },
     {
      "type": "news",
@@ -66,7 +75,16 @@
      "date": "2026-12-01T21:10:02+00:00",
      "source": "Unite.AI",
      "snippet": "報道されたGoogleのロードマップ、検索向けパーソナルAIエージェントの構想を提示&nbsp;&nbsp;Unite.AI",
-     "summary": "報道によると、Googleは検索向けのパーソナルAIエージェントの構想を発表したにゃ。これにより、ユーザーの検索体験が向上することが期待されているにゃん。"
+     "summary": "報道によると、Googleは検索向けのパーソナルAIエージェントの構想を示したにゃ。このエージェントがどのようにユーザー体験を向上させるか、今後の展開に期待がかかるそうだにゃん。"
+    },
+    {
+     "type": "news",
+     "title": "Google、パブリッシャー向けに「お気に入り」とAI検索分析機能を追加 - Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYlBLQ19ORm9ueDJoZjl5V1dib09UOEtaVlRBTjhBek5lMmZPenBwVWlEcGFpR2hZa3c0WXhNYzIwTlRQZmRIUnVDU1V1SHdzcTA5QmhWTWI0TWlPSW9kS3cyRU81N0JNYi1OeXJWXzBJdl9WSXJYQWJKenFwaGdBeXVnd05mWExwdVRMWnlR?oc=5",
+     "date": "2026-12-01T17:15:06+00:00",
+     "source": "Unite.AI",
+     "snippet": "Google、パブリッシャー向けに「お気に入り」とAI検索分析機能を追加&nbsp;&nbsp;Unite.AI",
+     "summary": "Googleはパブリッシャー向けに「お気に入り」機能とAI検索分析機能を追加したにゃ。これにより、パブリッシャーはより効果的にコンテンツを管理し、分析できるようになるそうだにゃん。"
     },
     {
      "type": "news",
@@ -75,25 +93,7 @@
      "date": "2026-12-01T06:15:00+00:00",
      "source": "au Webポータル",
      "snippet": "Appleがニュースサイトや報道機関と提携し情報源へのリンク付きでSiri AIの応答に各社の報道を統合へ&nbsp;&nbsp;au Webポータル",
-     "summary": "Appleがニュースサイトや報道機関と提携し、Siri AIの応答に各社の報道をリンク付きで統合する計画を発表したにゃ。情報の信頼性向上が目指されているにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "KENCOPA、ビジネス映像メディア「PIVOT」に出演。戸田建設・斎藤寛彰氏と「2027年 AIで化ける建設業界」を語る - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MbEhxaS0xMWVUMXpKM1Q2U0d3NDctdGZQTTB5WHo2SWs3b0FXZUtmdWxpOTA0X0Y1d2MzZk5FcTQ5dlNudlFObTI2bEkxSTUwR1ZrQU5sQUF0Nkx1eHpFdktvN3NjZ0RUSXc?oc=5",
-     "date": "2026-12-01T00:30:02+00:00",
-     "source": "PR TIMES",
-     "snippet": "KENCOPA、ビジネス映像メディア「PIVOT」に出演。戸田建設・斎藤寛彰氏と「2027年 AIで化ける建設業界」を語る&nbsp;&nbsp;PR TIMES",
-     "summary": "KENCOPAがビジネス映像メディア「PIVOT」に出演し、戸田建設の斎藤寛彰氏と共に「2027年 AIで化ける建設業界」について語ったにゃ。未来の建設業界に期待が寄せられているにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など - ITmedia",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByclFtVEN2cmhmNzNXQ2ZsNXhvb3BFQVBuZkhrYkM2b1haeFFhQ2VpWkwwQlhYNGFSTV9sT2NuQTFBVFdvS2JwSzNwY2hnREZwaDhFT1ZjYVdTcF8xQ2QzU0U2RDl3TXlFbXc?oc=5",
-     "date": "2026-11-30T23:31:38+00:00",
-     "source": "ITmedia",
-     "snippet": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など&nbsp;&nbsp;ITmedia",
-     "summary": "Appleが「Siri AI」のニュース回答を強化するため、BBCやAP通信などの報道機関と商業契約を結んだにゃ。これにより、より正確な情報提供が期待されているにゃん。"
+     "summary": "Appleはニュースサイトや報道機関と提携し、Siri AIの応答に各社の報道を情報源へのリンク付きで統合する計画を発表したにゃ。これにより、ユーザーは信頼性の高い情報を得やすくなるそうだにゃん。"
     }
    ]
   },
@@ -102,31 +102,22 @@
    "title": "🏘 地方創生×メディア",
    "items": [
     {
+     "type": "news",
+     "title": "高知県日高村が「ふるさと納税-未来創造AWARD2026」地域未来づくり賞を受賞 「猫を愛する人たちの想いを形に…」ふ - ニコニコニュース",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90UTcwMEtGNGhLU1A2N2FURDFTVlBnZzFBOFZnRm5COWJkdTFNTDhHWktUSXRTb1FEYklpWEFESlBLMVk1blRYUWR3aFVXYURFZ09ENDAzQ0RhV2VMNGpKZmZjc25kYjRrcmY3a3VBYTFMTjlTbWFKb2lBUQ?oc=5",
+     "date": "2026-12-02T16:00:28+00:00",
+     "source": "ニコニコニュース",
+     "snippet": "高知県日高村が「ふるさと納税-未来創造AWARD2026」地域未来づくり賞を受賞 「猫を愛する人たちの想いを形に…」ふ&nbsp;&nbsp;ニコニコニュース",
+     "summary": "高知県日高村が「ふるさと納税-未来創造AWARD2026」の地域未来づくり賞を受賞したにゃ。この賞は、地域の未来を創造する取り組みを評価するもので、日高村は「猫を愛する人たちの想いを形にした」プロジェクトが評価されたそうだにゃん。地域の魅力を発信し、ふるさと納税を通じて地域活性化を目指しているにゃ。"
+    },
+    {
      "type": "gov",
-     "title": "過去の新着情報一覧 - 厚生労働省",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JSDFtNm9QUmc2aU4yRTJLalU0Yk43eFpKbmQ5czFfb3Z6SVpNQkRGdE5NVDVkY1JfQkp3bFNpTmlpN01BUU9uS0xUcXIzQlpVSXUxbURmLUYzZw?oc=5",
-     "date": "2026-12-02T15:38:31+00:00",
-     "source": "厚生労働省",
-     "snippet": "過去の新着情報一覧&nbsp;&nbsp;厚生労働省",
-     "summary": "厚生労働省の過去の新着情報一覧が掲載されているにゃ。最新の情報を確認することで、国民の健康や福祉に関する重要なトピックを把握できるにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "「情報発信力」と「職員の知見」により、活力のあるまちづくりを目指す - 自治体通信Online",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Cb0lERHhMWG81c0ZsWk4tNWlZMWZsNGNUbmF2ZXpEaUFLZlpINjhRb2d5TksxOFdnazh2ZXEyRkVTbGltcVY1Y3BJQ3lWZ0gtM3JqZ2RhNnNRWDdBcFFqSG5oRWZRMkhnX29uaDE3cWlzdw?oc=5",
-     "date": "2026-12-01T15:03:56+00:00",
-     "source": "自治体通信Online",
-     "snippet": "「情報発信力」と「職員の知見」により、活力のあるまちづくりを目指す&nbsp;&nbsp;自治体通信Online",
-     "summary": "自治体通信Onlineでは、「情報発信力」と「職員の知見」を活用して、活力のあるまちづくりを目指す取り組みが紹介されているにゃ。地域の特性を生かした施策が重要だにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "5期目スタートの新発田・二階堂馨市長「市民と一緒になってまちづくりに頑張っていこう」と訓示 新潟（ＢＳＮ新潟放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xM1MzelgtTHN4ZVhSVTlkakFONkZmNnB5RmgxVnhjNFR4TWNWaFBTNWp6UFVqdEJoUWppRUphWk44eWRPNE5MQVlrSUQyMkdyek9rOVBzcDJyVHg5MDhmaTFaRjV2d1o3clRlU3R5LW1pNlRIekxwc1c1ZUJQaUk?oc=5",
-     "date": "2026-12-01T10:19:12+00:00",
-     "source": "Yahoo!ニュース",
-     "snippet": "5期目スタートの新発田・二階堂馨市長「市民と一緒になってまちづくりに頑張っていこう」と訓示 新潟（ＢＳＮ新潟放送）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "新発田市の二階堂馨市長が5期目を迎え、市民と共にまちづくりに取り組むことを訓示したにゃ。市民の参加を重視し、地域の発展を目指す姿勢が強調されているにゃん。"
+     "title": "衆議院トルコ共和国及びスウェーデン王国 における社会保障制度・労働事情等 調査議員団報告 - 衆議院トップページ",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0RJQ0pLaHRmWGpEV2llMnJQOEdaaDM3eVBDMFdKbllPT2NacWRtQ1RIbU10VTFGc2kwaHZQLUMyZHBPRlVfT2NQQ3dUNl9lYkZ6T0xvazBxYXNFSGZoZUdScEFiRG9fbHVvZENrYjdJUmV4SU5sbWExdERyYV9nZ05wQmhSUWtOUWs5OUQxU0V3dWxpNXAyTEtCbS13Qm9zbFhXRElfVVZQUGN5R04zR054MEhzU1Y0OEhOVWdB?oc=5",
+     "date": "2026-12-02T12:41:25+00:00",
+     "source": "衆議院トップページ",
+     "snippet": "衆議院トルコ共和国及びスウェーデン王国 における社会保障制度・労働事情等 調査議員団報告&nbsp;&nbsp;衆議院トップページ",
+     "summary": "衆議院がトルコ共和国とスウェーデン王国における社会保障制度や労働事情について調査した報告を発表したにゃ。具体的な内容は記載されていないが、両国の制度を比較し、今後の政策に活かすための調査だと思われるにゃん。国際的な視点から日本の社会保障制度を見直すきっかけになるかもしれないにゃ。"
     },
     {
      "type": "news",
@@ -135,16 +126,25 @@
      "date": "2026-12-01T06:00:32+00:00",
      "source": "エリマネこ",
      "snippet": "第16回「日本地域コンテンツ大賞2026」内閣府地方創生担当大臣賞は『meets!まつら』（長崎県松浦市）に決定！&nbsp;&nbsp;エリマネこ",
-     "summary": "第16回「日本地域コンテンツ大賞2026」で、内閣府地方創生担当大臣賞が長崎県松浦市の『meets!まつら』に決定したにゃ。この受賞は地域の魅力を引き出す取り組みの一環だにゃん。"
+     "summary": "第16回「日本地域コンテンツ大賞2026」で、内閣府地方創生担当大臣賞が長崎県松浦市の『meets!まつら』に決定したにゃ。この賞は地域の特色を活かしたコンテンツを評価するもので、松浦市の取り組みが注目されたそうだにゃん。地域の魅力を発信し、観光や地域振興に寄与することを目指しているにゃ。"
     },
     {
      "type": "news",
-     "title": "サッカー・沖縄SV、名護市の魅力を対外発信へ 市と「まちづくり連携協定」結ぶ（RBC琉球放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wRWVnaVFBaUdyQl84MzhWUGhrVlN2V2lZTVVkRkVKSEVYbmxxUkhpaGtBNUw4djBjR0FJbXAyOVB6TWVyOFVWbHpOT2NPcVZqNDBGMnFNTXNLR0lEc2lrbWQ5Q09VdUJGcWFyYXkxYUNBQ25hTXNLNXdBUGhiYk0?oc=5",
-     "date": "2026-12-01T05:42:17+00:00",
+     "title": "東大阪の情報をAIに聞けばすぐわかる！地域情報サイト「I LOVE 東大阪」がAI機能を搭載してリニューアル！ - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5Mk9WRW5Pb1JFdXhSX1l1YVplZURlOHU0WFpoZzNOVThKNEowNWRwZ0x6Q0w1aGpFMlB0MmswV3VrbFhySFdzUVRUMkltQzNDVUtBTEpxLVpwNlVxV2FUVUhnMmMtYjVTRl9OWmNtbTRXZw?oc=5",
+     "date": "2026-11-30T12:12:39+00:00",
+     "source": "Infoseek",
+     "snippet": "東大阪の情報をAIに聞けばすぐわかる！地域情報サイト「I LOVE 東大阪」がAI機能を搭載してリニューアル！&nbsp;&nbsp;Infoseek",
+     "summary": "地域情報サイト「I LOVE 東大阪」がAI機能を搭載してリニューアルしたにゃ。これにより、東大阪の情報をAIに聞くことで、迅速に知りたい情報を得ることができるようになったそうだにゃん。地域の活性化を図るため、便利で使いやすい情報提供を目指しているにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "最先端技術を活用したまちづくり 大津市でASEAN各国との国際会議（BBCびわ湖放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aS1ZsOTZaendGUEZpV1dRNVo3M2RLaGZuZ0F3ZndvTmVheUEwX3g2b2llN3kzZWRVUnJCcWxfRkRwcGw5Wm9iZU1DS3dtd3FVSnBDeXhRcGhoTWNaX1F1dVMyNlE3SDk3bFJjVTlhclRkV1ZhOC1aVmJlbHpfOGs?oc=5",
+     "date": "2026-11-30T10:48:00+00:00",
      "source": "Yahoo!ニュース",
-     "snippet": "サッカー・沖縄SV、名護市の魅力を対外発信へ 市と「まちづくり連携協定」結ぶ（RBC琉球放送）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "沖縄SVが名護市と「まちづくり連携協定」を結び、市の魅力を対外的に発信することを目指すにゃ。地域の活性化に向けたサッカーの役割が期待されているにゃん。"
+     "snippet": "最先端技術を活用したまちづくり 大津市でASEAN各国との国際会議（BBCびわ湖放送）&nbsp;&nbsp;Yahoo!ニュース",
+     "summary": "大津市でASEAN各国との国際会議が開催され、最先端技術を活用したまちづくりについて議論されたにゃ。この会議では、地域の発展に向けた国際的な協力が重要視されているそうだにゃん。技術革新を通じて、持続可能なまちづくりを進めるためのアイデアが共有されたにゃ。"
     }
    ]
   },
@@ -159,16 +159,16 @@
      "date": "2026-12-02T10:16:26+00:00",
      "source": "熊本日日新聞社",
      "snippet": "地震教訓にDX推進を 熊本県内2社が取り組み紹介 熊本市でセミナー&nbsp;&nbsp;熊本日日新聞社",
-     "summary": "熊本市で行われたセミナーでは、地震の教訓を生かしたデジタルトランスフォーメーション（DX）の推進について、熊本県内の2社が取り組みを紹介したにゃ。地震による影響を受けた地域での企業のDX化が重要視されており、今後の防災や地域活性化に向けた具体的な施策が議論されたそうだにゃん。"
+     "summary": "熊本市で開催されたセミナーでは、熊本県内の2社が地震から得た教訓を基にデジタルトランスフォーメーション（DX）の推進に取り組んでいる様子が紹介されたにゃ。地震の影響を受けた企業が、どのように技術を活用して復興や業務改善を図っているのかが焦点となっているそうだにゃん。"
     },
     {
      "type": "news",
-     "title": "JR東日本の子会社 ビューカードに不正アクセス 個人情報漏えい - NHKニュース",
+     "title": "JR東日本の子会社 ビューカードに不正アクセス 個人情報漏えい | NHKニュース | サイバー攻撃、ＡＩ・ネット・ＩＴ、企業・経営 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1la1E2SEpha0NGakNTTFlqVU1DSl9xNHpiOUtFcXQ0dFd4WkdvVmhoWnFDWlk4YW9ZcUFycURyMmlUZ3Q5VE1xOE80SnZNQm1xQkpMbjJMM2pNc2dnamg0?oc=5",
      "date": "2026-12-02T09:01:20+00:00",
      "source": "NHKニュース",
-     "snippet": "JR東日本の子会社 ビューカードに不正アクセス 個人情報漏えい&nbsp;&nbsp;NHKニュース",
-     "summary": "JR東日本の子会社であるビューカードが不正アクセスを受け、個人情報が漏えいしたことが報じられたにゃ。具体的な被害の内容や影響を受けた人数についてはまだ詳細が明らかにされていないが、利用者への注意喚起が行われているそうだにゃん。"
+     "snippet": "JR東日本の子会社 ビューカードに不正アクセス 個人情報漏えい | NHKニュース | サイバー攻撃、ＡＩ・ネット・ＩＴ、企業・経営&nbsp;&nbsp;NHKニュース",
+     "summary": "JR東日本の子会社であるビューカードが不正アクセスを受け、個人情報が漏洩したことが報じられたにゃ。サイバー攻撃による被害が拡大する中、企業の情報セキュリティ対策の重要性が再認識されているそうだにゃん。具体的な被害状況や対策についての詳細はまだ明らかにされていないにゃ。"
     },
     {
      "type": "news",
@@ -177,7 +177,7 @@
      "date": "2026-12-02T07:21:08+00:00",
      "source": "NHKニュース",
      "snippet": "スタートアップ企業などの実証スペースを公開 仙台&nbsp;&nbsp;NHKニュース",
-     "summary": "仙台で、スタートアップ企業向けの実証スペースが公開されたにゃ。このスペースは、企業が新しい技術やサービスを実際に試すことができる場として提供され、地域のイノベーションを促進することを目的としているそうだにゃん。"
+     "summary": "仙台では、スタートアップ企業向けの実証スペースが公開されたにゃ。このスペースは、新しいビジネスアイデアを試す場として提供され、地域の起業支援を目的としているそうだにゃん。スタートアップの成長を促進するための取り組みが進められているにゃ。"
     },
     {
      "type": "news",
@@ -186,7 +186,7 @@
      "date": "2026-12-02T01:11:59+00:00",
      "source": "NHKニュース",
      "snippet": "急増する“特定技能”人材 定着へスタートアップと連&nbsp;&nbsp;NHKニュース",
-     "summary": "急増する“特定技能”人材の定着を目指し、スタートアップ企業との連携が進められているにゃ。特定技能を持つ外国人労働者が日本の労働市場において重要な役割を果たす中、彼らのスムーズな定着を図るための取り組みが注目されているそうだにゃん。"
+     "summary": "急増する特定技能人材の定着を目指し、スタートアップ企業との連携が進められているにゃ。特定技能を持つ人材が日本での生活や仕事にスムーズに適応できるよう、支援体制が整えられているそうだにゃん。これにより、労働力不足の解消が期待されているにゃ。"
     },
     {
      "type": "news",
@@ -195,7 +195,7 @@
      "date": "2026-12-01T23:07:14+00:00",
      "source": "Infoseek",
      "snippet": "台湾ウィストロン社、AI需要拡大を追い風にグローバルな技術投資を加速～東京の国際サミット「ILS 2026」で投資先スタートアップ12社を紹介～&nbsp;&nbsp;Infoseek",
-     "summary": "台湾のウィストロン社は、AI需要の拡大を背景にグローバルな技術投資を加速させることを発表したにゃ。東京で開催される国際サミット「ILS 2026」では、投資先として選ばれた12社のスタートアップが紹介される予定で、今後の技術革新に期待が寄せられているそうだにゃん。"
+     "summary": "台湾のウィストロン社が、AI需要の拡大を背景にグローバルな技術投資を加速させているにゃ。東京で開催される国際サミット「ILS 2026」では、投資先として選ばれた12社のスタートアップが紹介される予定だにゃん。AI関連のビジネスがますます注目されているそうだにゃ。"
     }
    ]
   },
@@ -210,7 +210,7 @@
      "date": "2026-12-02T11:59:02+00:00",
      "source": "早稲田大学",
      "snippet": "【10/31～2/21】国立科学博物館 大学パートナーシップ 特別展「生きものたちの性」&nbsp;&nbsp;早稲田大学",
-     "summary": "国立科学博物館で、10月31日から2月21日まで特別展「生きものたちの性」が開催されるにゃ。この展覧会では、さまざまな生物の性に関する研究や展示が行われるそうだにゃ。早稲田大学とのパートナーシップによって実現したこのイベントは、科学の視点から生き物の性を探求する貴重な機会だにゃん。"
+     "summary": "国立科学博物館で、早稲田大学とのパートナーシップによる特別展「生きものたちの性」が開催されるにゃ。期間は10月31日から2月21日までで、生物の性に関する多様な展示が行われるそうだにゃん。"
     },
     {
      "type": "news",
@@ -219,7 +219,7 @@
      "date": "2026-12-02T09:26:02+00:00",
      "source": "いこーよニュース",
      "snippet": "新年の干支ひつじにちなむ標本展示！大阪市立自然史博物館「未年展」、中学生以下無料&nbsp;&nbsp;いこーよニュース",
-     "summary": "大阪市立自然史博物館で、新年の干支にちなんだ「未年展」が開催されるにゃ。中学生以下は入場無料で、ひつじに関連する標本が展示されるそうだにゃ。この展示は、地域の子どもたちに自然や生物について学ぶ機会を提供することを目的としているにゃん。"
+     "summary": "大阪市立自然史博物館では、新年の干支であるひつじにちなむ標本展示「未年展」が行われるにゃ。中学生以下は入場無料で、家族連れにも優しい展示内容となっているそうだにゃん。"
     },
     {
      "type": "news",
@@ -228,7 +228,7 @@
      "date": "2026-12-02T05:30:02+00:00",
      "source": "Dellows News",
      "snippet": "大阪市立自然史博物館で新春ミニ展示「未年展」を開催へ&nbsp;&nbsp;Dellows News",
-     "summary": "大阪市立自然史博物館では、新春ミニ展示「未年展」を開催するにゃ。ひつじに関連する標本が展示され、中学生以下は無料で入場できるそうだにゃ。この展示は、地域の子どもたちに自然に対する興味を持ってもらうためのイベントだにゃん。"
+     "summary": "大阪市立自然史博物館で、新春のミニ展示「未年展」が開催されるにゃ。干支のひつじに関連した標本が展示される予定で、特に中学生以下は無料で楽しめるそうだにゃん。"
     },
     {
      "type": "news",
@@ -237,7 +237,7 @@
      "date": "2026-12-02T01:00:00+00:00",
      "source": "ｄメニューニュース",
      "snippet": "地図と測量の科学館 古地図展示&nbsp;&nbsp;ｄメニューニュース",
-     "summary": "地図と測量の科学館で、古地図の展示が行われるにゃ。歴史的な地図を通じて、地理や測量の発展を学ぶことができるそうだにゃ。この展示は、地図の重要性やその変遷を知る良い機会だにゃん。"
+     "summary": "地図と測量の科学館で、古地図の展示が行われるにゃ。歴史的な地図を通じて、地図作成の技術やその進化を学ぶことができる展示内容となっているそうだにゃん。"
     },
     {
      "type": "news",
@@ -246,7 +246,7 @@
      "date": "2026-12-01T19:09:21+00:00",
      "source": "ウォーカープラス",
      "snippet": "国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館で特別展「昆虫」がスタートしたにゃ！この展覧会では、昆虫の多様性や生態についての展示が行われ、見逃せないポイントがたくさんあるそうだにゃ。昆虫の世界を深く知るチャンスだにゃん。"
+     "summary": "国立科学博物館で特別展「昆虫」がスタートしたにゃ。昆虫の多様性や生態についての見どころがたくさんあり、訪れる価値がある展示となっているそうだにゃん。"
     }
    ]
   },
@@ -261,7 +261,7 @@
      "date": "2026-12-02T13:51:17+00:00",
      "source": "ニコニコニュース",
      "snippet": "『EVANGELION: Δ CROSS REFLECTIONS』リリース前の特別イベント、2027年1月16日（土）にベルサール秋葉原で開催決定&nbsp;&nbsp;ニコニコニュース",
-     "summary": "『EVANGELION: Δ CROSS REFLECTIONS』のリリース前に特別イベントが開催されることが決定したにゃ。2027年1月16日（土）にベルサール秋葉原で行われるそうだにゃん。イベントの詳細はまだ発表されていないが、ファンにとって楽しみな機会になること間違いなしだにゃ。"
+     "summary": "『EVANGELION: Δ CROSS REFLECTIONS』のリリース前特別イベントが、2027年1月16日（土）にベルサール秋葉原で開催されることが決まったにゃ。ファンにとって楽しみなイベントになるだろうにゃん。詳細は今後の発表を待つ必要があるだにゃ。"
     },
     {
      "type": "news",
@@ -270,7 +270,7 @@
      "date": "2026-12-02T09:20:54+00:00",
      "source": "Mogura VR",
      "snippet": "PICO、新型VRヘッドセット「PICO Space Pro」を発表、重量264gで両目8K相当&nbsp;&nbsp;Mogura VR",
-     "summary": "PICOが新型VRヘッドセット「PICO Space Pro」を発表したにゃ。重量は264gで、両目に8K相当の高解像度を実現しているそうだにゃ。これにより、より没入感のあるVR体験が可能になるだろうにゃん。具体的な発売日や価格については、今後の発表を待つ必要があるにゃ。"
+     "summary": "PICOが新型VRヘッドセット「PICO Space Pro」を発表したにゃ。重量は264gで、両目で8K相当の高解像度を実現しているそうだにゃ。軽量で高性能なこのヘッドセットは、VR体験をさらに向上させることが期待されているにゃん。"
     },
     {
      "type": "news",
@@ -279,7 +279,7 @@
      "date": "2026-12-02T08:21:17+00:00",
      "source": "ニコニコニュース",
      "snippet": "【出展レポート】猛暑と天候不良の集客課題を「遊び」で解決！最新アトラクション『オーシャンVR』など、2027年夏に向け&nbsp;&nbsp;ニコニコニュース",
-     "summary": "猛暑や天候不良による集客課題を解決するため、最新アトラクション『オーシャンVR』が2027年夏に向けて導入される予定だにゃ。遊びを通じて集客を図る取り組みが進められているそうだにゃん。具体的な内容や場所については、今後の情報を楽しみにしているにゃ。"
+     "summary": "猛暑や天候不良による集客課題を「遊び」で解決するため、最新アトラクション『オーシャンVR』などが2027年夏に向けて展開されることが報告されたにゃ。新しい体験を通じて、集客の向上を目指す取り組みが進められているそうだにゃん。"
     },
     {
      "type": "news",
@@ -288,16 +288,16 @@
      "date": "2026-12-02T07:50:00+00:00",
      "source": "TRILL",
      "snippet": "パリ・オランジュリー美術館でモネ没後100年記念展が開催。没入型VR体験も！&nbsp;&nbsp;TRILL",
-     "summary": "パリ・オランジュリー美術館でモネ没後100年記念展が開催されるにゃ。展示では没入型VR体験も用意されており、訪れる人々は新たな視点でモネの作品を楽しむことができるそうだにゃん。この特別な展覧会は、アートとテクノロジーの融合を体感できる貴重な機会だにゃ。"
+     "summary": "パリ・オランジュリー美術館で、モネ没後100年記念展が開催されるにゃ。展覧会では、没入型VR体験も提供される予定で、来場者は新しい形でモネの作品を楽しむことができるそうだにゃん。芸術とテクノロジーの融合が期待されるにゃ。"
     },
     {
      "type": "news",
-     "title": "服を着た“激レア”小島よしお、VR体験に大興奮「『がんばれゴエモン』思い出した！」 - 日刊スポーツ",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmF2MWdSQkhOMHFxMFQ5SmtkR010NDktaTBaVjl2aWpmd1RFanpFUnEwMFZLRVRZMHR5X0h1RUZvbEt0QVVhTkZYeEUzc2xscG5UWnlOTEFjRktSRGE0SWhvbTA0YnE2dnBIR3dWbDhMZGFqWWx3NXNneEtYRUVwZFMzdnRBbFlnOTdELW52S3lQRlV3NlE?oc=5",
-     "date": "2026-12-02T07:40:16+00:00",
-     "source": "日刊スポーツ",
-     "snippet": "服を着た“激レア”小島よしお、VR体験に大興奮「『がんばれゴエモン』思い出した！」&nbsp;&nbsp;日刊スポーツ",
-     "summary": "小島よしおが服を着た“激レア”な姿でVR体験を楽しんだにゃ。彼は「『がんばれゴエモン』を思い出した！」と興奮を隠せない様子だったそうだにゃん。VRの楽しさを体験し、懐かしい思い出が蘇ったようだにゃ。これからも彼の活躍に注目したいにゃ。"
+     "title": "服を着た“激レア”小島よしお、VR体験に大興奮「『がんばれゴエモン』思い出した！」 (日刊スポーツ) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdDd6N3lLc0ZvVVlldHFmby1xc2M3OGMtOTZlMTdYMHpyN2pxM0xUUEtVcHEwQlc4WGFlblBSdDg0bGxTQ3BPb2FqcHlXWldhYVBvWmdyNnpZWnV0UnZfUjItZ1JXWWRyRE45emJwMHBhYldjcnNyZ0JjRmU1QnJsZ2xrVVJiN3hsX2tqZ21n?oc=5",
+     "date": "2026-12-02T07:28:16+00:00",
+     "source": "Yahoo!ニュース",
+     "snippet": "服を着た“激レア”小島よしお、VR体験に大興奮「『がんばれゴエモン』思い出した！」 (日刊スポーツ)&nbsp;&nbsp;Yahoo!ニュース",
+     "summary": "小島よしおがVR体験に大興奮した様子が報じられたにゃ。「がんばれゴエモン」を思い出したとのことで、彼のユニークな反応が話題になっているそうだにゃん。VRの楽しさを実感する貴重な体験だったにゃ。"
     }
    ]
   }
