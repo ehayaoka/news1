@@ -1,28 +1,10 @@
 {
- "updated": "2026-12-03T20:42:59.875178+00:00",
+ "updated": "2026-12-03T21:51:09.704374+00:00",
  "categories": [
   {
    "id": "ai_media",
    "title": "🤖 AI×メディア研究（ニュース・論文・行政）",
    "items": [
-    {
-     "type": "news",
-     "title": "Google、AIを活用したゲーム制作ツール「Pillowfort」を発表 - Unite.AI",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXZhOERDenlJQmpXTUxuV3YzMTZ2TXNUMzFfbFl2QmV1dGVkSjdVamJhTER4aUh3UXowbHBhNzlEVk5KZTAxdERZSnh6eUZLSHdYY1BqYVZiSnhCRmNEUEpCcjhxOGFjdkRwM1NVS0F3dmVpVFljY0RLYjJNTVlEMlB4Tm8yQlhIX1E?oc=5",
-     "date": "2026-12-03T18:15:04+00:00",
-     "source": "Unite.AI",
-     "snippet": "Google、AIを活用したゲーム制作ツール「Pillowfort」を発表&nbsp;&nbsp;Unite.AI",
-     "summary": "GoogleがAIを活用したゲーム制作ツール「Pillowfort」を発表したにゃ。このツールは、ゲーム開発者が効率的にゲームを制作できるように設計されているそうだにゃ。AIの力を借りることで、開発プロセスが簡素化され、よりクリエイティブな作品が生まれることが期待されているにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "エニースコープ、デジタルスキル・プログラミングスクール検索・比較ポータル『Anycode』を大幅リニューアル公開 - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2azdjUzFBTGZPUWhwSjF1WF9FZmROMHJXbEdiN1J2WXZFZVJRbDJGZ1NIWXNDTWJqUmduSmJoZVhVa0l4bVJsanpWZkc3Q1VwV3B4d084dnVZemxZc19OQ24wT0R3OWhLN2RzVlE1NTBNS0FHVkJiaQ?oc=5",
-     "date": "2026-12-03T17:48:47+00:00",
-     "source": "ニコニコニュース",
-     "snippet": "エニースコープ、デジタルスキル・プログラミングスクール検索・比較ポータル『Anycode』を大幅リニューアル公開&nbsp;&nbsp;ニコニコニュース",
-     "summary": "エニースコープがデジタルスキルやプログラミングスクールの検索・比較ポータル『Anycode』を大幅にリニューアルしたにゃ。新しいデザインと機能が追加され、ユーザーがより簡単に自分に合ったスクールを見つけられるようになったそうだにゃ。"
-    },
     {
      "type": "gov",
      "title": "食品関連サービス展示会「Taste ＆ Trade 360」が開催(マレーシア) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
@@ -30,7 +12,7 @@
      "date": "2026-12-03T15:36:15+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "食品関連サービス展示会「Taste ＆ Trade 360」が開催(マレーシア) | ビジネス短信&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "マレーシアで食品関連サービスの展示会「Taste ＆ Trade 360」が開催されたにゃ。このイベントでは、食品業界の最新トレンドやサービスが紹介され、参加者は新たなビジネスチャンスを探ることができたそうだにゃん。"
+     "summary": "マレーシアで食品関連サービス展示会「Taste ＆ Trade 360」が開催されたにゃ。このイベントは、食品業界の最新トレンドやサービスを紹介する場で、参加者は新たなビジネスチャンスを探ることができるにゃん。多くの企業が出展し、業界関係者が集まったそうだにゃ。"
     },
     {
      "type": "gov",
@@ -39,7 +21,7 @@
      "date": "2026-12-03T15:36:15+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "ジェトロ、東京でアイダホ州のビジネスセミナーを開催、半導体産業の集積や人材育成を紹介&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "ジェトロが東京でアイダホ州のビジネスセミナーを開催したにゃ。セミナーでは、アイダホ州の半導体産業の集積や人材育成について紹介され、参加者は地域のビジネス環境を理解する機会を得たそうだにゃん。"
+     "summary": "ジェトロが東京でアイダホ州のビジネスセミナーを開催したにゃ。このセミナーでは、アイダホ州の半導体産業の集積や人材育成について紹介されたそうだにゃ。参加者は、アイダホ州のビジネス環境や機会について学ぶことができたにゃん。"
     },
     {
      "type": "gov",
@@ -48,52 +30,7 @@
      "date": "2026-12-03T14:00:00+00:00",
      "source": "財務省",
      "snippet": "日米財務大臣会談（令和8年12月3日（木））&nbsp;&nbsp;財務省",
-     "summary": "日米財務大臣会談が令和8年12月3日に開催される予定だにゃ。この会談では、両国の経済政策や財政問題について議論される見込みで、国際的な経済協力の強化が期待されているそうだにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "訪日旅行で生成AIを使った人の84%が予定外の訪問先を追加、地方誘客の鍵は「移動案内」と「周遊商品」 ―電通・ジャパンブランド調査2026 - トラベルボイス",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5THpuWEsxeldkV3M4VlUwQk5pX1c1bmVHZWVZRWUxWDVUY0h4UnFqekplZWY1OHZmbWUwUGxnMlpsQy11Y3NWRXozaE5PX29pUzZiNw?oc=5",
-     "date": "2026-12-03T05:17:34+00:00",
-     "source": "トラベルボイス",
-     "snippet": "訪日旅行で生成AIを使った人の84%が予定外の訪問先を追加、地方誘客の鍵は「移動案内」と「周遊商品」 ―電通・ジャパンブランド調査2026&nbsp;&nbsp;トラベルボイス",
-     "summary": "訪日旅行で生成AIを活用した人の84%が、予定外の訪問先を追加したという調査結果が発表されたにゃ。地方誘客の鍵は「移動案内」と「周遊商品」にあるとされ、観光業界に新たな戦略が求められているそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "AIO（LLMO/GEO）対策ツール「DolphinX AIO」、競合分析機能を大幅強化｜AIの回答で「どの質問・どのAIで競合に負けているか」まで分析可能に - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jRzJBTXFjRFZOY2xqNWR6SlJjWk5fSmxfeW1KWTJQdVZMSkVNbU5yQmpNd1N2Y0ttM3NxTW5ZM1Qwcm9hdWQ2NnR5Ullra21sbUw2TmFGNUt0UmhidWI0TVI3WVRYVENpS0E?oc=5",
-     "date": "2026-12-03T03:26:03+00:00",
-     "source": "PR TIMES",
-     "snippet": "AIO（LLMO/GEO）対策ツール「DolphinX AIO」、競合分析機能を大幅強化｜AIの回答で「どの質問・どのAIで競合に負けているか」まで分析可能に&nbsp;&nbsp;PR TIMES",
-     "summary": "AIO対策ツール「DolphinX AIO」が競合分析機能を大幅に強化したにゃ。このツールは、AIの回答をもとにどの質問やAIで競合に負けているかを分析できるようになり、企業の競争力向上に寄与することが期待されているそうだにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "株式会社トドオナダ、「Qlipper」メディア記事のCommon Crawl収集状況を確認できる新機能を追加 - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85LTAzdlRxZHZ2Y21Jd3ZDVjV3YWJzenNvN1hoS2lZMDVkMEJXazFGYUNZV09sdjBTcFJjODVYV1RtTVpTc21jbnhQNzhTTklwWW1icWN3bi1ySWh1WEdNWWdBSW5ncHR1a1E?oc=5",
-     "date": "2026-12-03T03:08:24+00:00",
-     "source": "PR TIMES",
-     "snippet": "株式会社トドオナダ、「Qlipper」メディア記事のCommon Crawl収集状況を確認できる新機能を追加&nbsp;&nbsp;PR TIMES",
-     "summary": "株式会社トドオナダが「Qlipper」に新機能を追加したにゃ。この機能では、メディア記事のCommon Crawl収集状況を確認できるようになり、ユーザーは収集データの透明性を高めることができるそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "ミリムメディアラボ、AI活用のアプリ開発教育 - Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXMtQUMtQmp2X1NmVzZVOW1PY3dqdXU2R3d1Q05BQU54ZXJOT2UzQzlEalJGclRqVXVDSm5mLVN6VVRDWDdyMWVLNDV4TG03VGJTNEpjazZILXRDcWlLX3lCeEliWGkzTWJUYnFDSGVXcnI0dm1GS1R5MmgxQkpUd1l30gGWAUFVX3lxTE1SWnJubmhyMktjWUFiYmQwLXFhV05DTEtXeVFPeGFVYWJrN0t2R1h4aFNiNjlIQTNoT3hjVmtoUk1CZ1VtZ3dKU19UdDdYUzBZQ2lKZXBhRnZwWk0wMmp6cmxQdGZCVXlBSVlJc3B6VHExM2lLWndTMjRkaXdyS2VFR0xQdDBybG5WaGtYcWV1ekxrZXRDUQ?oc=5",
-     "date": "2026-12-02T21:01:00+00:00",
-     "source": "Chosunbiz",
-     "snippet": "ミリムメディアラボ、AI活用のアプリ開発教育&nbsp;&nbsp;Chosunbiz",
-     "summary": "ミリムメディアラボがAIを活用したアプリ開発教育を行っているにゃ。このプログラムでは、参加者がAI技術を用いて実際のアプリを開発するスキルを身につけることができるそうだにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "ソニー、写真の“真正性”を公開できるサービス「Camera Verify」提供対象者拡大。生成AI未使用など来歴を検証・確認可能 - PHILE WEB",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Gd2xTZS1DQTUwQ1FQTHBocF8zY09LbTRCbE04QVRNNVN1V3JNWjk1MHB4V1otUEdtUkg3NmVaTzZtaTNRYi1FeEtZTDVQczBWaTFwRG9YRzc5RWNkeTdjUkFVb1JITU5LcWc?oc=5",
-     "date": "2026-12-02T08:27:55+00:00",
-     "source": "PHILE WEB",
-     "snippet": "ソニー、写真の“真正性”を公開できるサービス「Camera Verify」提供対象者拡大。生成AI未使用など来歴を検証・確認可能&nbsp;&nbsp;PHILE WEB",
-     "summary": "ソニーが写真の“真正性”を公開できるサービス「Camera Verify」の提供対象者を拡大したにゃ。このサービスでは、生成AIを使用していないことなどの来歴を検証・確認できる機能があり、写真の信頼性を高めることが期待されているそうだにゃん。"
+     "summary": "令和8年12月3日（木）に日米財務大臣会談が行われる予定だにゃ。この会談では、両国の財政や経済に関する重要な議題が話し合われる見込みだにゃん。詳細についてはまだ発表されていないが、注目される会議だにゃ。"
     }
    ]
   },
@@ -108,7 +45,7 @@
      "date": "2026-12-03T15:18:32+00:00",
      "source": "Infoseek",
      "snippet": "里守とは？三浦瑠麗氏が語る日本人の価値観7類型と地方創生&nbsp;&nbsp;Infoseek",
-     "summary": "三浦瑠麗氏が語る「里守」は、日本人の価値観を7つの類型に分け、地方創生に寄与する考え方だにゃ。里守は地域の伝統や文化を守り、地域住民が誇りを持てるような取り組みを重視しているそうだにゃん。これにより、地域の活性化や持続可能な発展が期待されるにゃ。"
+     "summary": "三浦瑠麗氏が語る「里守」は、日本人の価値観を7つの類型に分け、地方創生の重要性を説いているにゃ。里守は地域の文化や伝統を守り、地域のアイデンティティを強化する役割を果たす存在だにゃん。彼女は、地方創生には地域の特性を理解し、誇りを持つことが不可欠だと強調しているにゃ。"
     },
     {
      "type": "gov",
@@ -117,7 +54,7 @@
      "date": "2026-12-03T13:34:55+00:00",
      "source": "政府広報オンライン",
      "snippet": "令和7年度土地に関する動向 令和8年度土地に関する基本的施策（土地白書）&nbsp;&nbsp;政府広報オンライン",
-     "summary": "令和7年度の土地に関する動向と、令和8年度の基本的施策をまとめた土地白書が発表されたにゃ。土地利用や管理の現状を分析し、今後の施策の方向性を示す内容だにゃ。政府は土地の有効活用を促進し、地域の発展に寄与する方針を掲げているそうだにゃん。"
+     "summary": "令和7年度の土地に関する動向と令和8年度の基本的施策についての土地白書が発表されたにゃ。政府は土地利用の効率化や地域活性化を目指し、様々な施策を検討しているそうだにゃ。特に、持続可能な土地利用や地域の特性を生かした施策が重要視されているにゃん。"
     },
     {
      "type": "news",
@@ -126,16 +63,16 @@
      "date": "2026-12-02T23:00:00+00:00",
      "source": "DRIVEメディア",
      "snippet": "地域を「見る側」から「誇りを持つ側」へ。南魚沼で見つけた、地域との関わり方&nbsp;&nbsp;DRIVEメディア",
-     "summary": "南魚沼での地域との関わり方を見直し、「見る側」から「誇りを持つ側」へと変わることが提案されているにゃ。地域の魅力を再発見し、住民が自らの地域に誇りを持つことで、地域活性化が進むと期待されているそうだにゃん。地域の特性を活かした取り組みが重要だにゃ。"
+     "summary": "南魚沼では、地域を「見る側」から「誇りを持つ側」へと変える取り組みが進んでいるにゃ。地域の魅力を再発見し、住民が自らの地域に誇りを持つことで、地域との関わり方が変わることを目指しているそうだにゃん。このような意識の変化が地域活性化に繋がると期待されているにゃ。"
     },
     {
      "type": "news",
      "title": "佐賀・唐津市の海士と宮崎の歴史的建造物の活用企業が大賞に!九州の地域活性化を表彰「九州観光まちづくりAWARD」 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxbURVcXNGUFkzZnFmcE8xZ2xwVGZNZW1xUmlWZGtMTVdXRlBXNGU2NjQ1anM1Y0lWTzdPNmVaUnpTYTF3LUQwQ21CLUI4TUVKOGJ3aWVmSlNDbUo2ODhlWXg4eVBrMVlkTjdwajBsaUJZY0NpWjJRRDktdklFNkU?oc=5",
-     "date": "2026-12-02T21:47:21+00:00",
+     "date": "2026-12-02T21:36:18+00:00",
      "source": "Yahoo!ニュース",
      "snippet": "佐賀・唐津市の海士と宮崎の歴史的建造物の活用企業が大賞に!九州の地域活性化を表彰「九州観光まちづくりAWARD」&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "九州観光まちづくりAWARDで、佐賀・唐津市の海士と宮崎の歴史的建造物を活用する企業が大賞を受賞したにゃ。地域活性化の取り組みが評価され、観光振興や地域経済の発展に寄与することが期待されているそうだにゃん。地域の魅力を引き出す活動が注目されているにゃ。"
+     "summary": "九州観光まちづくりAWARDで、佐賀・唐津市の海士と宮崎の歴史的建造物を活用した企業が大賞を受賞したにゃ。地域活性化の取り組みが評価され、観光資源の有効活用が地域経済に貢献することが期待されているそうだにゃん。地域の魅力を引き出すことが重要だにゃ。"
     },
     {
      "type": "news",
@@ -144,7 +81,7 @@
      "date": "2026-12-01T15:03:56+00:00",
      "source": "自治体通信Online",
      "snippet": "「情報発信力」と「職員の知見」により、活力のあるまちづくりを目指す&nbsp;&nbsp;自治体通信Online",
-     "summary": "自治体通信Onlineによると、活力あるまちづくりを目指すために「情報発信力」と「職員の知見」が重要視されているにゃ。地域の情報を効果的に発信し、職員の専門性を活かすことで、地域の魅力を高め、住民の参加を促す取り組みが進められているそうだにゃん。"
+     "summary": "自治体通信Onlineでは、「情報発信力」と「職員の知見」を活用した活力あるまちづくりを目指す取り組みが紹介されているにゃ。地域の情報を効果的に発信し、職員の専門知識を活かすことで、地域の活性化を図ることが狙いだそうだにゃん。地域の魅力を広めることが大切だにゃ。"
     }
    ]
   },
@@ -154,21 +91,12 @@
    "items": [
     {
      "type": "news",
-     "title": "【日経主催・入場無料】スタートアップ共創や技術投資のキーパーソンが一堂に！ 「NIKKEI THE PITCH CONNECT @TechGALA 2026: BEYOND」 15・16日、名古屋開催 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UZ2ZxTm1KaWtSWFFiUm45VTlWQXZnb3RhcUNJOG5DQzdkY3oxMGRuXzFJTlNjYWdsY3ZhUWtpRXJaV0o2YnVrdEMyUGptMmlxS19uX1JpQnVQZ29EaXo4NlN2RDV4ZTJiZFJteVlPc3A3dw?oc=5",
-     "date": "2026-12-03T13:40:02+00:00",
-     "source": "Infoseek",
-     "snippet": "【日経主催・入場無料】スタートアップ共創や技術投資のキーパーソンが一堂に！ 「NIKKEI THE PITCH CONNECT @TechGALA 2026: BEYOND」 15・16日、名古屋開催&nbsp;&nbsp;Infoseek",
-     "summary": "名古屋で「NIKKEI THE PITCH CONNECT @TechGALA 2026: BEYOND」が15・16日に開催されるにゃ。スタートアップ共創や技術投資のキーパーソンが集まり、入場は無料だにゃ。参加者は新たなビジネスチャンスを探ることができるそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "仕事のDX 元東証の情報責任者やYouTube担当者が登壇 11日那覇で - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91aTZMbWpMWWZrdXNOMXZlalNHNFNEbWtXVURaaTZSTEtNUmQ4R0JiX3pobU9wVmE2Z1h4bGRIZWRma3Z3cEFQQ0RuUQ?oc=5",
-     "date": "2026-12-03T07:32:27+00:00",
+     "title": "農業ＤＸ、教育の現状説明 高校応援へ宮崎県議ら勉強会 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FUFR2bHlxNmFRRFVQVm01Mm5VaVdDRFFVZ1pYVE9jU0MzaUtTQkIzcGVMa3ZPUk5QYmVBbEdNM1ZTVlYzY1hVelJOYw?oc=5",
+     "date": "2026-12-03T21:00:00+00:00",
      "source": "47NEWS",
-     "snippet": "仕事のDX 元東証の情報責任者やYouTube担当者が登壇 11日那覇で&nbsp;&nbsp;47NEWS",
-     "summary": "那覇で11日に、元東証の情報責任者やYouTube担当者が登壇し、仕事のDXについての講演が行われるにゃ。デジタルトランスフォーメーションの重要性が高まる中、実践的な知見を共有する場となるそうだにゃん。"
+     "snippet": "農業ＤＸ、教育の現状説明 高校応援へ宮崎県議ら勉強会&nbsp;&nbsp;47NEWS",
+     "summary": "宮崎県議らが農業DXと教育の現状について説明する勉強会を開催したにゃ。高校生を応援するための取り組みが議論され、農業のデジタル化が重要視されているそうだにゃん。地域の農業の未来を見据えた教育の必要性が強調されたにゃ。"
     },
     {
      "type": "news",
@@ -177,16 +105,7 @@
      "date": "2026-12-03T07:06:00+00:00",
      "source": "ニッキンONLINE",
      "snippet": "みずほ銀、関西で大企業と新興の連携促進 イノベ創出へ3者協定締結&nbsp;&nbsp;ニッキンONLINE",
-     "summary": "みずほ銀行は関西で大企業と新興企業の連携を促進するため、3者協定を締結したにゃ。この取り組みはイノベーションの創出を目指しており、地域経済の活性化にも寄与することが期待されるそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "採用管理システム『i-web』、総務省後援「ASPIC AI・クラウドアワード2026」にて「DX貢献賞」を受賞しました。 - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02VkNRbUxNeVZxVXB3Y1BiWDBWLUlld1oyWS1DVS1DNlpiZFZSMWFndktWenJQUjNxSFV3V05aYjh0bnh3RGJGWVMtcnNLQ3FEQ2NXUVJGM25wOFNLUWlPN3NidGd1ckFRVi10Zkp1Q1pOeVRLb2tTdlY0aw?oc=5",
-     "date": "2026-12-03T06:15:27+00:00",
-     "source": "ニコニコニュース",
-     "snippet": "採用管理システム『i-web』、総務省後援「ASPIC AI・クラウドアワード2026」にて「DX貢献賞」を受賞しました。&nbsp;&nbsp;ニコニコニュース",
-     "summary": "採用管理システム『i-web』が、総務省後援の「ASPIC AI・クラウドアワード2026」で「DX貢献賞」を受賞したにゃ。この受賞は、デジタルトランスフォーメーションにおける同システムの貢献を評価された結果だそうだにゃん。"
+     "summary": "みずほ銀行が関西で大企業と新興企業の連携を促進するため、3者協定を締結したにゃ。この協定はイノベーションの創出を目指しており、地域経済の活性化に寄与することが期待されているそうだにゃん。"
     },
     {
      "type": "news",
@@ -195,7 +114,25 @@
      "date": "2026-12-03T05:00:07+00:00",
      "source": "株式会社丹青社",
      "snippet": "スタートアップ企業との共創・投資活動を本格始動し、事業領域の拡張に向けてオープンイノベーションを加速します&nbsp;&nbsp;株式会社丹青社",
-     "summary": "株式会社丹青社は、スタートアップ企業との共創や投資活動を本格的に始動し、事業領域の拡張を目指してオープンイノベーションを加速することを発表したにゃ。新たなビジネスモデルの創出が期待されるそうだにゃん。"
+     "summary": "株式会社丹青社がスタートアップ企業との共創や投資活動を本格的に始めることを発表したにゃ。これにより、事業領域の拡張を目指し、オープンイノベーションを加速させる計画だそうだにゃん。"
+    },
+    {
+     "type": "news",
+     "title": "【日経主催・入場無料】スタートアップ共創や技術投資のキーパーソンが一堂に！ 「NIKKEI THE PITCH CONNECT @TechGALA 2026: BEYOND」 15・16日、名古屋開催 - PR TIMES",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5heldwR2pnX1o4UXZwTE50ZjVSN0RxQ2JOdlZOUTBWd3psNTE2RzE2bFAtZkhsYmNqS29NU2NzQ3ZnYS1HWDZOUTBkclNHVUoyUWw3RHhoa2k4MUxoM0FOczVnbU5mb3Y4V2c?oc=5",
+     "date": "2026-12-03T01:40:01+00:00",
+     "source": "PR TIMES",
+     "snippet": "【日経主催・入場無料】スタートアップ共創や技術投資のキーパーソンが一堂に！ 「NIKKEI THE PITCH CONNECT @TechGALA 2026: BEYOND」 15・16日、名古屋開催&nbsp;&nbsp;PR TIMES",
+     "summary": "日経が主催する「NIKKEI THE PITCH CONNECT @TechGALA 2026: BEYOND」が名古屋で開催されるにゃ。スタートアップ共創や技術投資のキーパーソンが集まるこのイベントは、入場無料で行われるそうだにゃん。"
+    },
+    {
+     "type": "news",
+     "title": "伊藤忠、マレーシア社を買収 東南アのDX支援拡充 - 日刊工業新聞",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xZWFfM0JwU3RmekZrTHVvY2k4bjYwNG43NXF0Rk10enlaU19lRXV2RkVDSU9acldrN1Nrb3JlYW1iT3RFQmpvYklTb3lFSWkwWFRaU2lEOHA?oc=5",
+     "date": "2026-12-02T20:00:00+00:00",
+     "source": "日刊工業新聞",
+     "snippet": "伊藤忠、マレーシア社を買収 東南アのDX支援拡充&nbsp;&nbsp;日刊工業新聞",
+     "summary": "伊藤忠がマレーシアの企業を買収したにゃ。この買収により、東南アジアにおけるデジタルトランスフォーメーション（DX）支援を拡充する方針だそうだにゃん。地域のビジネス環境を改善する狙いがあるにゃ。"
     }
    ]
   },
@@ -205,30 +142,12 @@
    "items": [
     {
      "type": "news",
-     "title": "画像3 / 12＞国立科学博物館で特別展「古代DNA―日本人のきた道―」が開催中！おすすめ展覧会グッズを一挙紹介 - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43UnNXbjg3RUkta3Y0QUFjSUFIek1vMllnbUJPNVBHN2gxYXZkTmkyRHd3TFYzQWRfU21qWWwwT1ZNb0gzakFnOHlrSll6RDZMc0tSUmhWT0xjYUZiREZBWkxrUFJDbmZtZ1NNVE53?oc=5",
-     "date": "2026-12-03T16:46:04+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "画像3 / 12＞国立科学博物館で特別展「古代DNA―日本人のきた道―」が開催中！おすすめ展覧会グッズを一挙紹介&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館で特別展「古代DNA―日本人のきた道―」が開催中だにゃ。この展覧会では、日本人の祖先や古代の移動に関するDNAの研究成果が紹介されているにゃ。展覧会グッズも販売されていて、訪れる際にはぜひチェックしてみてほしいにゃん。特に、歴史や科学に興味がある人にはおすすめのイベントだにゃ。"
-    },
-    {
-     "type": "news",
      "title": "【1万3200円のバナナ?!】特別展「生きものたちの性」特設ショップで見つけた注目グッズを紹介！国立科学博物館で2月21日まで - 美術展ナビ",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96Y3I0b3dhX0haS3FMS0FVQVBtWTdDLXlZV3M1cmdIb2NBcUhPWlRpbEdnd1Rtc0RpVEh3QlM1ckwzNHRLM0tPQUdVYm4xWTBfU0I5dC1SQXY5SHBHaHVTRklwdENzZWJk?oc=5",
      "date": "2026-12-03T15:37:00+00:00",
      "source": "美術展ナビ",
      "snippet": "【1万3200円のバナナ?!】特別展「生きものたちの性」特設ショップで見つけた注目グッズを紹介！国立科学博物館で2月21日まで&nbsp;&nbsp;美術展ナビ",
-     "summary": "特別展「生きものたちの性」では、注目のグッズが特設ショップで販売されているにゃ。中でも、1万3200円のバナナが話題になっているそうだにゃ。展覧会は国立科学博物館で2月21日まで開催されているので、興味がある方はぜひ足を運んでみてほしいにゃん。ユニークなアイテムが揃っているにゃ！"
-    },
-    {
-     "type": "news",
-     "title": "画像4 / 13＞まるで遊園地！体験アトラクションがいっぱいの「バンドー神戸青少年科学館」で遊んで学ぼう - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YeHFXWHFJOEloOXhOM1dsR0tHdkd0WDNCZFdMTHlRQkhvOEZFNDBlcmxXc1Zac3hBVGJvTmxFd2N6cGMwR1FsdXk5TjBxMll1bFNQczdpeW1tUmRET1Zmczg3NWxfZjhuUlE?oc=5",
-     "date": "2026-12-03T07:16:37+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "画像4 / 13＞まるで遊園地！体験アトラクションがいっぱいの「バンドー神戸青少年科学館」で遊んで学ぼう&nbsp;&nbsp;ウォーカープラス",
-     "summary": "「バンドー神戸青少年科学館」では、遊園地のような体験アトラクションがたくさん用意されているにゃ。遊びながら学べる環境が整っていて、子どもから大人まで楽しめるスポットだにゃ。科学に興味を持つきっかけになるかもしれないので、家族で訪れてみるといいかもしれないにゃん。"
+     "summary": "国立科学博物館で開催中の特別展「生きものたちの性」では、注目のグッズが特設ショップで販売されているにゃ。中でも1万3200円のバナナが話題になっているそうだにゃん。この展覧会は2月21日まで続くので、興味のある方はぜひ訪れてみてほしいにゃ！出典は美術展ナビだにゃ。"
     },
     {
      "type": "news",
@@ -237,7 +156,7 @@
      "date": "2026-12-03T03:29:57+00:00",
      "source": "いたばしTIMES",
      "snippet": "板橋区立教育科学館で「いたばしじゆうな研究作品展」開催。2026年12月5日（土）から&nbsp;&nbsp;いたばしTIMES",
-     "summary": "板橋区立教育科学館で「いたばしじゆうな研究作品展」が2026年12月5日（土）から開催されるにゃ。この展覧会では、自由な発想で研究した作品が展示される予定だにゃ。地域の教育や研究の成果を知る良い機会になると思うので、興味がある方はぜひ訪れてみてほしいにゃん。"
+     "summary": "板橋区立教育科学館で「いたばしじゆうな研究作品展」が2026年12月5日から開催されるにゃ。地域の研究や作品を展示するこのイベントは、地元の学生や研究者の活動を紹介する良い機会だと思うにゃん。出典はいたばしTIMESだにゃ。"
     },
     {
      "type": "news",
@@ -246,7 +165,25 @@
      "date": "2026-12-03T01:21:16+00:00",
      "source": "ウォーカープラス",
      "snippet": "＜画像9 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館で特別展「昆虫」がスタートしたにゃ！この展覧会では、昆虫の多様性や生態についての見どころがたくさん紹介されているそうだにゃ。昆虫に興味がある人には特におすすめのイベントだにゃん。見逃さないように、ぜひ足を運んでみてほしいにゃ！"
+     "summary": "国立科学博物館で特別展「昆虫」が始まったにゃ！この展覧会では昆虫の多様性や生態について学べるポイントがたくさんあるそうだにゃ。特に見逃せない展示があるので、興味のある方はぜひ足を運んでみてほしいにゃん。出典はウォーカープラスだにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "＜画像2 / 5＞自宅が国立科学博物館に大変身！3Dビュー&VR映像で常設展示を無料公開 - ウォーカープラス",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84ZEI5eEVJUF9FTV9lQ09CejYtcHFsb1NwMmpqdjIxLWZSSWkzSmkwUWUtY2dvSFl1N1VqWW4wTkFyWGY5RU9BY2ZkN2lnZFh4azcydmljWHNVR3NVV3BCZDFJS252UFJLLWVmbzlKMGExdG0xNkJhV2JhQkpxWWc?oc=5",
+     "date": "2026-12-02T21:58:28+00:00",
+     "source": "ウォーカープラス",
+     "snippet": "＜画像2 / 5＞自宅が国立科学博物館に大変身！3Dビュー&amp;VR映像で常設展示を無料公開&nbsp;&nbsp;ウォーカープラス",
+     "summary": "国立科学博物館が自宅で楽しめる3DビューとVR映像を無料公開したにゃ！これにより、常設展示を自宅で体験できるようになったそうだにゃん。科学に興味がある方は、ぜひこの機会に自宅で博物館を楽しんでみてほしいにゃ。出典はウォーカープラスだにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "＜画像5 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ - ウォーカープラス",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5veUY4NmthaHcxR0dZY3oxeklSSmlNcHhnNG9HQkU3R2Z2eEJMZWhESVpvSHZYckloNUtaTEJVLUNZd2hzMFVFc3dmZEdDeGxpeTFnNjJYNWtYZHhxa2JVNmtpeEstdHdTRWc?oc=5",
+     "date": "2026-12-02T21:15:20+00:00",
+     "source": "ウォーカープラス",
+     "snippet": "＜画像5 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ&nbsp;&nbsp;ウォーカープラス",
+     "summary": "国立科学博物館の特別展「昆虫」がスタートしたにゃ！この展示では、昆虫の魅力や重要性を知ることができるポイントがたくさんあるそうだにゃん。昆虫好きな方には特におすすめの展覧会だから、ぜひ訪れてみてほしいにゃ。出典はウォーカープラスだにゃ。"
     }
    ]
   },
@@ -256,12 +193,30 @@
    "items": [
     {
      "type": "news",
+     "title": "積木製作、学校向けに「安全体感VRトレーニング」をアカデミック価格で提供開始 - こどもとIT",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xTVhPX2kycGNHUE12N09jdXgtcW9CbXd5cmdBRmRtVEV1ZXRNM3hpZUFRR09SSFBOWUFJTzlMNXVRVGlFb0ZBQmh3UXBEN0U5TktDQjd4VG5VM0NGQjAxVjhiV3o?oc=5",
+     "date": "2026-12-03T21:30:00+00:00",
+     "source": "こどもとIT",
+     "snippet": "積木製作、学校向けに「安全体感VRトレーニング」をアカデミック価格で提供開始&nbsp;&nbsp;こどもとIT",
+     "summary": "積木製作が学校向けに「安全体感VRトレーニング」をアカデミック価格で提供開始したにゃ。このトレーニングは、学生が安全に積木を扱うための体験を提供するもので、VR技術を活用しているにゃん。これにより、実際の作業環境を模擬し、安全意識を高めることが期待されているそうだにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "［大分県］林業と木材に親しみを 木工挑戦やVRで木の伐採体験 6日、日田市でフェア - 西日本新聞me",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yMHRzVXlmejhiZF90NERXVUROV0JUaFFEQkRrdUxUajc3QkxwaEk0NU9uUzVNM2I0ZUR2TncyZXJZUGxhc1lPOXhRZnF1QzNQUDF1ZXNR?oc=5",
+     "date": "2026-12-03T21:00:00+00:00",
+     "source": "西日本新聞me",
+     "snippet": "［大分県］林業と木材に親しみを 木工挑戦やVRで木の伐採体験 6日、日田市でフェア&nbsp;&nbsp;西日本新聞me",
+     "summary": "大分県日田市で、林業と木材に親しむフェアが開催されるにゃ。木工挑戦やVRを用いた木の伐採体験が行われ、参加者は実際の林業に触れることができるそうだにゃ。このイベントは、地域の林業の重要性を再認識する機会となるだろうにゃん。"
+    },
+    {
+     "type": "news",
      "title": "【12月6日応募締切】初心者・未経験者大歓迎！次世代のスポーツ「HADO」のビギナーズカップを長崎スタジアムシティで開催 - ニコニコニュース",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HM2ItZzJhNXJFZEVUWjJfZjFsaElaemFuYUlYcGpZbGlpUDQ4R2ZQMmhxUXBSd3c4QnE3MTJsNEpJeHpMY2dNczRUM0dZSTlta185RkRPczVkTWZROXVLYVhsb2padVcx?oc=5",
      "date": "2026-12-03T12:45:22+00:00",
      "source": "ニコニコニュース",
      "snippet": "【12月6日応募締切】初心者・未経験者大歓迎！次世代のスポーツ「HADO」のビギナーズカップを長崎スタジアムシティで開催&nbsp;&nbsp;ニコニコニュース",
-     "summary": "次世代スポーツ「HADO」のビギナーズカップが長崎スタジアムシティで開催されるにゃ。応募締切は12月6日で、初心者や未経験者を歓迎しているそうだにゃん。参加者は新しいスポーツを体験できるチャンスだにゃ。興味がある人はぜひ応募してみてほしいにゃ！"
+     "summary": "次世代のスポーツ「HADO」のビギナーズカップが長崎スタジアムシティで開催されるにゃ。初心者や未経験者を歓迎しており、参加申し込みは12月6日まで受け付けているそうだにゃ。このイベントは、HADOの魅力を広める良い機会になるだろうにゃん。"
     },
     {
      "type": "news",
@@ -270,7 +225,7 @@
      "date": "2026-12-03T12:43:50+00:00",
      "source": "AppBank",
      "snippet": "『EVANGELION: Δ CROSS REFLECTIONS』特別イベントが秋葉原で開催決定！ 1月16日にベルサール秋葉原で&nbsp;&nbsp;AppBank",
-     "summary": "『EVANGELION: Δ CROSS REFLECTIONS』の特別イベントが1月16日に秋葉原のベルサールで開催されるにゃ。ファンにとっては楽しみなイベントになること間違いなしだにゃん。詳細は今後発表されると思うので、チェックしておくといいにゃ！"
+     "summary": "『EVANGELION: Δ CROSS REFLECTIONS』の特別イベントが、1月16日に秋葉原のベルサールで開催されるにゃ。このイベントでは、エヴァンゲリオンに関する様々なアクティビティや展示が行われる予定だそうだにゃん。ファンにとって楽しみなイベントになるだろうにゃ。"
     },
     {
      "type": "news",
@@ -279,25 +234,7 @@
      "date": "2026-12-03T11:52:12+00:00",
      "source": "Vietnam.vn",
      "snippet": "仮想現実体験を通じた創造性に関する研究。&nbsp;&nbsp;Vietnam.vn",
-     "summary": "仮想現実体験を通じた創造性に関する研究が行われているにゃ。この研究では、VR体験がどのように人々の創造性に影響を与えるかを探求しているそうだにゃん。今後の成果が楽しみだにゃ！"
-    },
-    {
-     "type": "news",
-     "title": "【編集部が選ぶ】東京都内で今週末(12月5日・6日)のおすすめイベント10選 - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oYzFxbWJBMnlNRjhBTGZ5YzVHb2dlcGJLM2lqWGtuMGNCT25NODRSR21mM1FOdFhCYlZCT0dVaHdNX1JjQTFKOWtTcjZESTQzb2g1QzBzSFJVdVFPcFF3YmZnRWxGYjJNY3lxcFdzTG1ac2lPR3cteVlRYw?oc=5",
-     "date": "2026-12-03T11:15:09+00:00",
-     "source": "ニコニコニュース",
-     "snippet": "【編集部が選ぶ】東京都内で今週末(12月5日・6日)のおすすめイベント10選&nbsp;&nbsp;ニコニコニュース",
-     "summary": "東京都内で今週末（12月5日・6日）のおすすめイベント10選が紹介されているにゃ。多彩なイベントが盛りだくさんで、参加することで楽しい時間を過ごせること間違いなしだにゃん。興味のあるイベントを見つけて、ぜひ足を運んでみてほしいにゃ！"
-    },
-    {
-     "type": "news",
-     "title": "リーグ・オブ・レジェンドの世界大会で最多優勝の「T1」、日本初イベントに株式会社プレサンスが協賛！ - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JMVUxQk1XWU54dHhZN1FVMGthdl91M1ZwNi1EWmUwaU5rUF9BdURIbnRFdkQ4YlVDTkU3Tktsb25fVnlGd0ZaZjhELVpWQjczbk5qQl90VUktSDRmU3lLUUx5TVhIR25j?oc=5",
-     "date": "2026-12-03T10:15:27+00:00",
-     "source": "ニコニコニュース",
-     "snippet": "リーグ・オブ・レジェンドの世界大会で最多優勝の「T1」、日本初イベントに株式会社プレサンスが協賛！&nbsp;&nbsp;ニコニコニュース",
-     "summary": "リーグ・オブ・レジェンドの世界大会で最多優勝を誇る「T1」が、日本初のイベントに株式会社プレサンスが協賛することが決定したにゃ。このイベントはファンにとって特別な機会になるだろうにゃん。詳細は今後発表される予定だにゃ！"
+     "summary": "仮想現実体験を通じた創造性に関する研究が行われているにゃ。この研究では、VR技術が創造性に与える影響を探求しており、実際の体験がどのように創造的思考を促進するかに焦点を当てているそうだにゃん。今後の成果が期待されるにゃ。"
     }
    ]
   }
