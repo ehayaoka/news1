@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-04T10:25:00.174091+00:00",
+ "updated": "2026-12-04T11:18:04.087036+00:00",
  "categories": [
   {
    "id": "ai_media",
    "title": "🤖 AI×メディア研究（ニュース・論文・行政）",
    "items": [
+    {
+     "type": "news",
+     "title": "生成ＡＩ時代の放送倫理 ＢＰＯと放送局が意見交換 広島 - HOME広島ホームテレビ",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6Z3htT2l3XzlGOUplNFVicTZGWW9XZTN1RlVuZHpzMko0a25Gam80cV9IRGdKLXF1ekdfZDl5RnVhcEpVdDhPdDZaVGlRZE9xQjgxY2haak5wVF9PaV9uMWlKUS02YVd1LWlZYjZndw?oc=5",
+     "date": "2026-12-04T10:39:00+00:00",
+     "source": "HOME広島ホームテレビ",
+     "snippet": "生成ＡＩ時代の放送倫理 ＢＰＯと放送局が意見交換 広島&nbsp;&nbsp;HOME広島ホームテレビ",
+     "summary": "広島で、生成AI時代における放送倫理について、BPO（放送倫理・番組向上機構）と放送局が意見交換を行ったにゃ。AI技術の進展に伴い、放送業界は新たな倫理基準を模索しているそうだにゃん。特に、情報の正確性や視聴者への影響についての議論が重要視されているにゃ。今後の放送のあり方に大きな影響を与える可能性があるにゃ。"
+    },
     {
      "type": "gov",
      "title": "過去の新着情報一覧 - 厚生労働省",
@@ -12,7 +21,7 @@
      "date": "2026-12-04T09:54:09+00:00",
      "source": "厚生労働省",
      "snippet": "過去の新着情報一覧&nbsp;&nbsp;厚生労働省",
-     "summary": "厚生労働省の過去の新着情報一覧が掲載されているにゃ。具体的な内容は示されていないが、厚生労働省が発信する重要な情報が集約されているようだにゃん。"
+     "summary": "厚生労働省の過去の新着情報一覧が公開されているにゃ。具体的な内容は示されていないが、厚生労働省は国民の健康や福祉に関する情報を提供している機関だにゃ。新着情報は、政策や施策の変更、重要な発表などが含まれることが多いにゃん。"
     },
     {
      "type": "gov",
@@ -21,7 +30,7 @@
      "date": "2026-12-04T09:39:50+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "中国企業が存在感を高めるシンガポール、ASEAN展開の戦略拠点に&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "シンガポールで中国企業の存在感が高まっているにゃ。ASEAN地域への展開を目指す戦略拠点としての役割が強化されているようだにゃ。今後の動向に注目だにゃん。"
+     "summary": "シンガポールにおいて、中国企業が存在感を高め、ASEAN地域への展開を進めているにゃ。これは、シンガポールが戦略的なビジネス拠点としての役割を果たしているためだにゃ。中国企業は、シンガポールを通じて周辺国との関係を強化し、経済的な影響力を拡大しているそうだにゃん。"
     },
     {
      "type": "gov",
@@ -30,7 +39,7 @@
      "date": "2026-12-04T06:34:46+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "英政府、ソブリンAIの研究開発調達制度で初契約(英国) | ビジネス短信&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "英国政府がソブリンAIの研究開発調達制度で初契約を結んだにゃ。これにより、AI技術の発展が期待されているそうだにゃん。具体的な契約内容は不明だが、注目の施策だにゃ。"
+     "summary": "英国政府がソブリンAIの研究開発調達制度において初契約を結んだにゃ。これは、国家の安全保障や公共サービスの向上を目的としたAI技術の開発を促進するための取り組みだにゃ。具体的な契約内容は明らかにされていないが、今後のAI技術の進展に寄与することが期待されているにゃん。"
     },
     {
      "type": "news",
@@ -39,16 +48,16 @@
      "date": "2026-12-04T06:23:05+00:00",
      "source": "디지털투데이",
      "snippet": "放送メディア通信委員会、地域放送のAI番組制作支援の成果公開&nbsp;&nbsp;디지털투데이",
-     "summary": "放送メディア通信委員会が地域放送のAI番組制作支援の成果を公開したにゃ。AIを活用した新たな番組制作の可能性が示されているようだにゃん。"
+     "summary": "放送メディア通信委員会が地域放送のAI番組制作支援の成果を公開したにゃ。AI技術を活用することで、地域の特性を生かした番組制作が可能になり、視聴者の関心を引くことができるそうだにゃ。今後も地域放送の活性化に向けた取り組みが続けられるにゃん。"
     },
     {
      "type": "news",
-     "title": "デジタル変革とAI時代のジャーナリズム - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qTDRKZ0c5VE9aRkgwSTA0c1NqSnFtWjVmRm53ZVdDdkdLNlQxelY1ZjVNdjFZR3VINVdOc3hZUjZCZVdNZFpSTVdnRnN6MGUyemltQmhCUW45WkRFR3lqUnZyX01RV2JJbjFBcHhfRTRKaFFtb0l3eg?oc=5",
-     "date": "2026-12-04T04:19:46+00:00",
-     "source": "Vietnam.vn",
-     "snippet": "デジタル変革とAI時代のジャーナリズム&nbsp;&nbsp;Vietnam.vn",
-     "summary": "デジタル変革とAI時代のジャーナリズムについての考察が行われているにゃ。新しい技術が報道のあり方にどのように影響を与えるかがテーマのようだにゃん。"
+     "title": "AIに何を任せ、人は何を育てるか 朝日地球会議で3人が語った仕事・教育・報道の未来 - CNET Japan",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HSnFaemZnVzRkNG13R3NHVXFVWUc4a3pjSmhERWFkQmRLaUZtMFlSVjVyLS1BNURQRUxWQmxlOTdQaVB6UERoUXEtYnBIQmZZSVE?oc=5",
+     "date": "2026-12-04T04:10:00+00:00",
+     "source": "CNET Japan",
+     "snippet": "AIに何を任せ、人は何を育てるか 朝日地球会議で3人が語った仕事・教育・報道の未来&nbsp;&nbsp;CNET Japan",
+     "summary": "朝日地球会議で、AIに何を任せ、人は何を育てるかについて3人が語ったにゃ。仕事、教育、報道の未来におけるAIの役割についての議論が行われ、AIと人間の協力が重要であることが強調されたそうだにゃん。これにより、社会全体の発展が期待されているにゃ。"
     },
     {
      "type": "news",
@@ -57,43 +66,34 @@
      "date": "2026-12-04T02:51:10+00:00",
      "source": "디지털투데이",
      "snippet": "生成AIのニュース学習巡り著作権を議論 韓国で7日にセミナー&nbsp;&nbsp;디지털투데이",
-     "summary": "韓国で生成AIのニュース学習に関する著作権を議論するセミナーが開催されるにゃ。生成AIの利用が進む中で、著作権問題が重要な課題となっているようだにゃん。"
+     "summary": "韓国で生成AIのニュース学習に関する著作権を議論するセミナーが開催されるにゃ。生成AIがニュースを学習する際の著作権問題は重要なテーマであり、今後の法整備に影響を与える可能性があるそうだにゃん。参加者は、AI技術の進展に伴う倫理的な課題について意見を交わす予定だにゃ。"
     },
     {
      "type": "news",
-     "title": "Google、AIを活用したゲーム制作ツール「Pillowfort」を発表 - Unite.AI",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXZhOERDenlJQmpXTUxuV3YzMTZ2TXNUMzFfbFl2QmV1dGVkSjdVamJhTER4aUh3UXowbHBhNzlEVk5KZTAxdERZSnh6eUZLSHdYY1BqYVZiSnhCRmNEUEpCcjhxOGFjdkRwM1NVS0F3dmVpVFljY0RLYjJNTVlEMlB4Tm8yQlhIX1E?oc=5",
-     "date": "2026-12-03T18:15:04+00:00",
-     "source": "Unite.AI",
-     "snippet": "Google、AIを活用したゲーム制作ツール「Pillowfort」を発表&nbsp;&nbsp;Unite.AI",
-     "summary": "GoogleがAIを活用したゲーム制作ツール「Pillowfort」を発表したにゃ。このツールにより、ゲーム制作がより簡単になることが期待されているそうだにゃん。"
+     "title": "AIコンテンツ検出ツール「GPTZero」、「LinkedIn」投稿の42％をAI生成と判定 - ZDNET Japan",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JOWNEMXFnN2wzVllzUkVoMzQxRTdNR1VtTThoSWYwZXBRZlB5RmoyOWtJVDJNM2FjZmFNQVNESGN0YUJjNW8zaTJHWU1uOUFfY1JN?oc=5",
+     "date": "2026-12-04T01:33:00+00:00",
+     "source": "ZDNET Japan",
+     "snippet": "AIコンテンツ検出ツール「GPTZero」、「LinkedIn」投稿の42％をAI生成と判定&nbsp;&nbsp;ZDNET Japan",
+     "summary": "AIコンテンツ検出ツール「GPTZero」が、LinkedInの投稿の42％をAI生成と判定したにゃ。これは、AIが生成したコンテンツの増加を示しており、今後の情報の信頼性に対する懸念が高まる可能性があるそうだにゃん。AI技術の進化に伴い、コンテンツの真偽を見極めることが重要になっているにゃ。"
     },
     {
      "type": "news",
-     "title": "訪日旅行で生成AIを使った人の84%が予定外の訪問先を追加、地方誘客の鍵は「移動案内」と「周遊商品」 ―電通・ジャパンブランド調査2026 - トラベルボイス",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5THpuWEsxeldkV3M4VlUwQk5pX1c1bmVHZWVZRWUxWDVUY0h4UnFqekplZWY1OHZmbWUwUGxnMlpsQy11Y3NWRXozaE5PX29pUzZiNw?oc=5",
-     "date": "2026-12-03T05:17:34+00:00",
-     "source": "トラベルボイス",
-     "snippet": "訪日旅行で生成AIを使った人の84%が予定外の訪問先を追加、地方誘客の鍵は「移動案内」と「周遊商品」 ―電通・ジャパンブランド調査2026&nbsp;&nbsp;トラベルボイス",
-     "summary": "訪日旅行で生成AIを利用した84%の人が予定外の訪問先を追加したにゃ。地方誘客の鍵は「移動案内」と「周遊商品」にあるとされているようだにゃん。"
+     "title": "はじめに：『AIに推される発信術 はじめてのAI検索対策』 - 日経BOOKプラス",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhSGhIVi02Wi1KUFAwSHFCXzNJNDYzOG5kcGxYSUViSkdhdUdZbTFUTmJjcnJRSjdIcTZSaHlkWk40dk5QZHZiWTEzT3Z1UnlMWndYVFduOFhBX1Y0ZFRNdk4wVmdrY0lXLW03OQ?oc=5",
+     "date": "2026-12-03T20:00:00+00:00",
+     "source": "日経BOOKプラス",
+     "snippet": "はじめに：『AIに推される発信術 はじめてのAI検索対策』&nbsp;&nbsp;日経BOOKプラス",
+     "summary": "『AIに推される発信術 はじめてのAI検索対策』のはじめにが公開されたにゃ。AIを活用した情報発信の重要性が強調されており、効果的な検索対策についての知識が求められているそうだにゃん。これにより、情報の発信者がAI時代に適応するためのヒントが得られるにゃ。"
     },
     {
      "type": "news",
-     "title": "【生成AI大賞2026】2026年の生成AI活用の最前線 、ファイナリスト8組が決定 - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KRUo0eTlsRXF2by0tZ3p2YldzOGJZQkwyQnpRU0dvS0tvUXNneUlqd2oyZHpzLWxUdXZuT1BoUzlYckx4SVJvWkFaczZ5SWJ2aExTV3hnbElONFNuZUItMHQtR0dpaFVHaHowSHIySVJlRkJWYUE?oc=5",
-     "date": "2026-12-03T05:00:34+00:00",
-     "source": "ニコニコニュース",
-     "snippet": "【生成AI大賞2026】2026年の生成AI活用の最前線 、ファイナリスト8組が決定&nbsp;&nbsp;ニコニコニュース",
-     "summary": "2026年の生成AI活用の最前線として、ファイナリスト8組が決定したにゃ。生成AI大賞2026に向けた注目のプロジェクトが紹介されるようだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "株式会社トドオナダ、「Qlipper」メディア記事のCommon Crawl収集状況を確認できる新機能を追加 - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85LTAzdlRxZHZ2Y21Jd3ZDVjV3YWJzenNvN1hoS2lZMDVkMEJXazFGYUNZV09sdjBTcFJjODVYV1RtTVpTc21jbnhQNzhTTklwWW1icWN3bi1ySWh1WEdNWWdBSW5ncHR1a1E?oc=5",
-     "date": "2026-12-03T03:08:24+00:00",
-     "source": "PR TIMES",
-     "snippet": "株式会社トドオナダ、「Qlipper」メディア記事のCommon Crawl収集状況を確認できる新機能を追加&nbsp;&nbsp;PR TIMES",
-     "summary": "株式会社トドオナダが「Qlipper」に新機能を追加し、メディア記事のCommon Crawl収集状況を確認できるようになったにゃ。これにより、情報収集がさらに便利になるそうだにゃん。"
+     "title": "JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jcFNkXzlDTEg3ajFFVHlYaHNtemlOblJOOTlsRFByU2JvY29aaVk3SG9sZzV6TmZDM3ZJM0t1Vkh6YVlsTHRBQUNrc1ZGTEEtWXJGeVVYNEtZWkxjWDNxWk1rWkRndTRJWjU4b3g1ZFVsZw?oc=5",
+     "date": "2026-12-03T09:51:38+00:00",
+     "source": "テレ朝NEWS",
+     "snippet": "JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散&nbsp;&nbsp;テレ朝NEWS",
+     "summary": "JR馬喰町駅での突き落とし事件に関連して、AIで作成された事件直前の画像がSNSで拡散したにゃ。このようなAI生成コンテンツが事件の真相にどのように影響を与えるかが懸念されているそうだにゃん。社会におけるAIの役割とその影響についての議論が必要だにゃ。"
     }
    ]
   },
@@ -108,7 +108,7 @@
      "date": "2026-12-04T09:54:09+00:00",
      "source": "厚生労働省",
      "snippet": "過去の新着情報一覧&nbsp;&nbsp;厚生労働省",
-     "summary": "厚生労働省の過去の新着情報一覧が掲載されているにゃ。具体的な内容は示されていないけれど、厚生労働省の最新の発表や情報がまとめられているページだにゃ。"
+     "summary": "厚生労働省の過去の新着情報一覧が公開されているにゃ。最新の情報がまとめられているので、興味のある方はぜひチェックしてみてほしいですにゃ。"
     },
     {
      "type": "news",
@@ -117,7 +117,7 @@
      "date": "2026-12-04T04:00:00+00:00",
      "source": "ドリームニュース",
      "snippet": "地域創生メディア「Mediall」が「戸田公園周辺まちづくりプロジェクト」と連携し公式アカウントページを開設&nbsp;&nbsp;ドリームニュース",
-     "summary": "地域創生メディア「Mediall」が戸田公園周辺のまちづくりプロジェクトと連携し、公式アカウントページを開設したにゃ。この取り組みは地域の活性化を目指しているそうだにゃん。"
+     "summary": "地域創生メディア「Mediall」が戸田公園周辺のまちづくりプロジェクトと連携し、公式アカウントページを開設したにゃ。地域活性化に向けた取り組みが進んでいるそうだにゃん。"
     },
     {
      "type": "news",
@@ -126,7 +126,7 @@
      "date": "2026-12-04T03:00:31+00:00",
      "source": "Yahoo!ニュース",
      "snippet": "「白目で怖い」公園のウサギが大変身 地元の女性が“楽しむまちづくり”で遊具を再生 新潟・長岡市与板地域（ＢＳＮ新潟放送）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "新潟・長岡市与板地域の公園で、地元の女性が遊具を再生し「白目で怖い」と評判だったウサギが大変身したにゃ。楽しむまちづくりを通じて、地域の魅力を高める取り組みが進んでいるそうだにゃ。"
+     "summary": "新潟県長岡市与板地域で、地元の女性が「楽しむまちづくり」をテーマに公園の遊具を再生したにゃ。以前は「白目で怖い」と評判だったウサギの遊具が大変身を遂げたそうだにゃん。"
     },
     {
      "type": "news",
@@ -135,7 +135,7 @@
      "date": "2026-12-03T15:18:32+00:00",
      "source": "Infoseek",
      "snippet": "里守とは？三浦瑠麗氏が語る日本人の価値観7類型と地方創生&nbsp;&nbsp;Infoseek",
-     "summary": "三浦瑠麗氏が語る「里守」とは、日本人の価値観を7つの類型に分け、地方創生に関する考え方を示しているにゃ。地域の特性を活かした価値観の理解が重要だとされているそうだにゃん。"
+     "summary": "三浦瑠麗氏が「里守」という概念を通じて、日本人の価値観を7類型に分け、地方創生について語っているにゃ。地域の特性を活かした価値観の理解が重要だと述べているそうだにゃん。"
     },
     {
      "type": "news",
@@ -144,7 +144,7 @@
      "date": "2026-12-01T06:00:32+00:00",
      "source": "エリマネこ",
      "snippet": "第16回「日本地域コンテンツ大賞2026」内閣府地方創生担当大臣賞は『meets!まつら』（長崎県松浦市）に決定！&nbsp;&nbsp;エリマネこ",
-     "summary": "第16回「日本地域コンテンツ大賞2026」で、内閣府地方創生担当大臣賞が長崎県松浦市の『meets!まつら』に決定したにゃ。この賞は地域の魅力を発信するコンテンツを評価するものだそうだにゃん。"
+     "summary": "第16回「日本地域コンテンツ大賞2026」で、内閣府地方創生担当大臣賞が長崎県松浦市の『meets!まつら』に決定したにゃ。この受賞は地域の魅力を発信する重要な取り組みだそうだにゃん。"
     }
    ]
   },
@@ -154,30 +154,12 @@
    "items": [
     {
      "type": "news",
-     "title": "沖縄から新しいビジネス生み出す!「オキナワ・スタートアップ・プログラム」に9社が採択（RBC琉球放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oSVFVVEdyX1N1dHl2U3dPZl9NYTVLM0otbm5CMUlfVlUzX0k4dGZPYlNQc0JHeUlWdUdqUUpVYU9ORlJEcXU0QVNncktEblIxS214aUhtbDlaNnJuZWkxMlpWMTZ4TUxwa2NwMTFTRkg4dktJaWo2ajJlUUhwTXc?oc=5",
-     "date": "2026-12-04T09:47:13+00:00",
-     "source": "Yahoo!ニュース",
-     "snippet": "沖縄から新しいビジネス生み出す!「オキナワ・スタートアップ・プログラム」に9社が採択（RBC琉球放送）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "沖縄から新しいビジネスを生み出す「オキナワ・スタートアップ・プログラム」に9社が採択されたにゃ。これは地域の起業家を支援し、沖縄の経済活性化を目指す取り組みだにゃん。各社は独自のビジネスアイデアを持ち、今後の成長が期待されるにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "複合機販売からDX支援へ、リコージャパンが仕掛ける中小企業向けのDX共創戦略 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jeF8wV0hwOG41ZEFIeFctSG1YaDFFa3p6WEZ4b3Z3MzFVU251LS1aZ19BQV9HU0QtNnJqSjd2OS1yWWdmNzB1NXVnVzBPVWZUazlLTW41Vms5bEVLV0Z4UTdoVHE5MjBhT2lZMUNPNFRzWjAtc0VJ0gF8QVVfeXFMT1l4a3VlR3drVGh2MnNPVnFxdFBHUmxGenZDaHhTbmRHbjNub2NINlRmcGh1Qk5HOUFVbHVpZlF2SjhqSXcwV2FWU09lQThwbldCZHQ0WmlaS01aREZ5Y0RwX2d3VTl1Zy1mZ2ZyWjZzVmExV1YzSnpKQ3QydA?oc=5",
-     "date": "2026-12-04T08:11:00+00:00",
+     "title": "7年ぶり復帰のアカデミー賞女優、起業したライフスタイルブランドの経営危機について言及 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYm9Gck12UGlwSnRQc3BRWG5jT0NiN0FmdWRTZm5yYWM1eF9uR09BMk13YVh4QkpjOUV2dkttWWhzX1otd2NEM18yMnp4MmVFOU14RFdmOXZhcE04eFRfQ21mMEVheWhWLTFtTlJWdEFiME05VzhndlJnVmc4M0ZXZWUxUkxZZnFQbVR5bVNUSHk2WFBM0gGUAUFVX3lxTE5ib0ZyTXZQaXBKdFBzcFFYbmNPQ2I3QWZ1ZFNmbnJhYzV4X25HT0EyTXdhWHhCSmM5RXZ2S21ZaHNfWi13Y0QzXzIyengyZUU5TXhEV2Y5dmFwTTh4VF9DbWYwRWF5aFYtMW1OUlZ0QWIwTTlXOGd2UmdWZzgzRldlZTFSTFlmcVBtVHltU1RIeTZYUEw?oc=5",
+     "date": "2026-12-04T07:50:00+00:00",
      "source": "ｄメニューニュース",
-     "snippet": "複合機販売からDX支援へ、リコージャパンが仕掛ける中小企業向けのDX共創戦略&nbsp;&nbsp;ｄメニューニュース",
-     "summary": "リコージャパンは、複合機販売からデジタルトランスフォーメーション（DX）支援へとシフトし、中小企業向けの共創戦略を展開するにゃ。これにより、企業の業務効率化や新たなビジネスモデルの構築をサポートすることを目指しているそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "Yahoo!検索大賞2026で「天然温泉 湯屋天神」が、島根県部門で1位に！全国47都道府県の受賞キーワードのうち、温浴・宿泊施設として唯一の選出！ - 山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSQkIwNWZvcjVEZHJEVzBscEh5Smp2MnFjMVBFajBNUWdzNVZkTVB2bG13YTRCalNPTURfeXExeklOLS14QnhLT1Y4VkxsN0llTFE?oc=5",
-     "date": "2026-12-04T08:10:00+00:00",
-     "source": "山陽新聞",
-     "snippet": "Yahoo!検索大賞2026で「天然温泉 湯屋天神」が、島根県部門で1位に！全国47都道府県の受賞キーワードのうち、温浴・宿泊施設として唯一の選出！&nbsp;&nbsp;山陽新聞",
-     "summary": "Yahoo!検索大賞2026で「天然温泉 湯屋天神」が島根県部門で1位に選ばれたにゃ。この温泉は全国47都道府県の受賞キーワードの中で、温浴・宿泊施設として唯一の選出となったそうだにゃ。多くの人に愛される温泉としての評価が高まっているにゃん。"
+     "snippet": "7年ぶり復帰のアカデミー賞女優、起業したライフスタイルブランドの経営危機について言及&nbsp;&nbsp;ｄメニューニュース",
+     "summary": "7年ぶりに復帰したアカデミー賞女優が、自身が立ち上げたライフスタイルブランドの経営危機について語ったにゃ。彼女は、ブランドの成長に向けた挑戦や、困難な状況を乗り越えるための努力を強調しているそうだにゃん。今後の展望についても触れ、ブランドの再生に向けた意気込みを見せているにゃ。"
     },
     {
      "type": "news",
@@ -186,7 +168,7 @@
      "date": "2026-12-04T06:52:32+00:00",
      "source": "西日本新聞me",
      "snippet": "宮崎でチャレンジするスタートアップによるピッチイベントを東京で開催します！&nbsp;&nbsp;西日本新聞me",
-     "summary": "宮崎で挑戦するスタートアップによるピッチイベントが東京で開催されるにゃ。このイベントは、地域の起業家たちが自らのビジネスプランを発表し、投資家や支援者との出会いを促進することを目的としているそうだにゃん。"
+     "summary": "宮崎で新たな挑戦をするスタートアップによるピッチイベントが東京で開催されるにゃ。参加企業は、地域の特性を活かしたビジネスアイデアを発表し、投資家や関係者とのネットワーキングを図る予定だにゃん。地域活性化を目指す取り組みとして注目されているそうだにゃ。"
     },
     {
      "type": "news",
@@ -195,7 +177,25 @@
      "date": "2026-12-04T02:37:19+00:00",
      "source": "NHK",
      "snippet": "【12/11放送】“働く”を諦めない 〜東北の女性たち〜【東北ココから】&nbsp;&nbsp;NHK",
-     "summary": "NHKの番組「東北ココから」では、働くことを諦めない東北の女性たちに焦点を当てた特集が放送されるにゃ。彼女たちの挑戦や努力を通じて、地域の活性化や女性の社会進出について考える内容になっているそうだにゃん。"
+     "summary": "12月11日に放送される「働くを諦めない〜東北の女性たち〜」では、東北地方で働く女性たちの姿を紹介するにゃ。彼女たちの挑戦や努力を通じて、地域の雇用や社会の変化に貢献する様子が描かれる予定だにゃん。女性の活躍を応援する内容になっているそうだにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "企業「ＤＸ認定」大国の新潟県、さらなる推進へ“お墨付き”アワードを新設！22日まで応募受け付け - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kaG1wWDh4QWZXTzdpbDk3WVhFRzV3M0xmekFQck03eGdiZm12MUI0TUF1M3U3VWFPaGpGZGZURXZpZVNUa2ZyR1hMRQ?oc=5",
+     "date": "2026-12-04T02:25:00+00:00",
+     "source": "47NEWS",
+     "snippet": "企業「ＤＸ認定」大国の新潟県、さらなる推進へ“お墨付き”アワードを新設！22日まで応募受け付け&nbsp;&nbsp;47NEWS",
+     "summary": "新潟県は企業のデジタルトランスフォーメーション（DX）を推進するため、新たに“お墨付き”アワードを設立したにゃ。このアワードは、DX認定を受けた企業をさらに支援することを目的としており、22日まで応募を受け付けているそうだにゃん。地域の企業の成長を促進する取り組みだにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "農業ＤＸ、教育の現状説明 高校応援へ宮崎県議ら勉強会 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FUFR2bHlxNmFRRFVQVm01Mm5VaVdDRFFVZ1pYVE9jU0MzaUtTQkIzcGVMa3ZPUk5QYmVBbEdNM1ZTVlYzY1hVelJOYw?oc=5",
+     "date": "2026-12-03T21:00:00+00:00",
+     "source": "47NEWS",
+     "snippet": "農業ＤＸ、教育の現状説明 高校応援へ宮崎県議ら勉強会&nbsp;&nbsp;47NEWS",
+     "summary": "宮崎県議らが高校生を応援するため、農業DXや教育の現状についての勉強会を開催したにゃ。農業のデジタル化が進む中で、教育との連携が重要であることが強調され、地域の未来を担う若者たちの育成に向けた取り組みが進められているそうだにゃん。"
     }
    ]
   },
@@ -210,7 +210,7 @@
      "date": "2026-12-04T02:45:42+00:00",
      "source": "ニコニコニュース",
      "snippet": "2026 冬の企画展「空気のチカラ 空気を操る技術と乗りものの発展」&nbsp;&nbsp;ニコニコニュース",
-     "summary": "2026年冬に開催される企画展「空気のチカラ 空気を操る技術と乗りものの発展」では、空気を利用した技術や乗り物の進化について紹介される予定だにゃ。空気の特性を活かした様々な展示が行われるみたいで、楽しみだにゃん。"
+     "summary": "2026年冬に開催される企画展「空気のチカラ」では、空気を操る技術と乗り物の発展について紹介される予定だにゃ。空気の力を利用した様々な技術や、未来の乗り物に関する展示が行われるそうだにゃん。詳細はニコニコニュースで確認できるにゃ。"
     },
     {
      "type": "news",
@@ -219,7 +219,7 @@
      "date": "2026-12-04T01:35:39+00:00",
      "source": "姫路市",
      "snippet": "科学館オリジナルマンホール蓋とマンホールカード&nbsp;&nbsp;姫路市",
-     "summary": "姫路市では、科学館オリジナルのマンホール蓋とマンホールカードが登場したにゃ。これらは地域の魅力を伝えるアイテムとして、訪れる人々に楽しんでもらえるように工夫されているそうだにゃん。"
+     "summary": "姫路市では、科学館オリジナルのマンホール蓋とマンホールカードが登場したにゃ。これらは地域の魅力を発信するためのアイテムで、訪れる人々に楽しんでもらえるように工夫されているそうだにゃん。姫路市の公式情報で詳しく知ることができるにゃ。"
     },
     {
      "type": "news",
@@ -228,7 +228,7 @@
      "date": "2026-12-03T15:37:00+00:00",
      "source": "美術展ナビ",
      "snippet": "【1万3200円のバナナ?!】特別展「生きものたちの性」特設ショップで見つけた注目グッズを紹介！国立科学博物館で2月21日まで&nbsp;&nbsp;美術展ナビ",
-     "summary": "国立科学博物館で開催中の特別展「生きものたちの性」では、特設ショップで1万3200円のバナナなど注目のグッズが販売されているにゃ。展覧会は2月21日まで続くので、興味がある方はぜひ訪れてみてほしいだにゃん。"
+     "summary": "国立科学博物館で開催中の特別展「生きものたちの性」では、特設ショップで注目のグッズが販売されているにゃ。その中には、なんと1万3200円のバナナも含まれているそうだにゃ。展示は2月21日まで続くので、興味がある人はぜひ足を運んでみてほしいにゃん。"
     },
     {
      "type": "news",
@@ -237,7 +237,7 @@
      "date": "2026-12-03T03:29:57+00:00",
      "source": "いたばしTIMES",
      "snippet": "板橋区立教育科学館で「いたばしじゆうな研究作品展」開催。2026年12月5日（土）から&nbsp;&nbsp;いたばしTIMES",
-     "summary": "板橋区立教育科学館では、2026年12月5日（土）から「いたばしじゆうな研究作品展」が開催される予定だにゃ。この展覧会では、地域の研究者たちの自由な作品が展示されるみたいで、楽しみだにゃん。"
+     "summary": "板橋区立教育科学館では、2026年12月5日（土）から「いたばしじゆうな研究作品展」が開催される予定だにゃ。この展覧会では、地域の研究や作品が展示され、参加者に新たな発見を提供することを目指しているそうだにゃん。詳細はいたばしTIMESで確認できるにゃ。"
     },
     {
      "type": "news",
@@ -246,7 +246,7 @@
      "date": "2026-12-02T11:59:02+00:00",
      "source": "早稲田大学",
      "snippet": "【10/31～2/21】国立科学博物館 大学パートナーシップ 特別展「生きものたちの性」&nbsp;&nbsp;早稲田大学",
-     "summary": "国立科学博物館では、大学パートナーシップによる特別展「生きものたちの性」が10月31日から2月21日まで開催されるにゃ。生物の性に関する多様な展示が行われる予定で、興味深い内容になっているそうだにゃん。"
+     "summary": "国立科学博物館では、10月31日から2月21日まで大学パートナーシップによる特別展「生きものたちの性」が開催されるにゃ。この展覧会では、生物の性に関する多様な視点が紹介される予定で、訪れる人々に新しい知識を提供することを目指しているそうだにゃん。"
     }
    ]
   },
@@ -261,7 +261,7 @@
      "date": "2026-12-04T09:00:00+00:00",
      "source": "VR Inside",
      "snippet": "「視力回復VRゲーム」製品化へ！MyDearest社と関西学院大学が連携&nbsp;&nbsp;VR Inside",
-     "summary": "MyDearest社と関西学院大学が協力して、視力回復を目的としたVRゲームの製品化を進めるそうだにゃ。このプロジェクトは、視力改善に向けた新しいアプローチとして注目されているにゃ。ゲームを通じて、楽しみながら視力を鍛えることができる可能性があるにゃん。具体的なリリース日や詳細はまだ発表されていないが、期待が高まるにゃ！"
+     "summary": "MyDearest社と関西学院大学が協力して、視力回復を目的としたVRゲームの製品化を進めることが決まったにゃ。このゲームは、視力改善に役立つコンテンツを提供し、楽しみながら視力を鍛えることができるそうだにゃ。今後の展開が楽しみだにゃん！"
     },
     {
      "type": "news",
@@ -270,7 +270,7 @@
      "date": "2026-12-04T04:57:31+00:00",
      "source": "週刊大阪日日新聞",
      "snippet": "空飛ぶクルマに乗り込み、未来の移動を体験 南港「ふねしる」で特別展 ＶＲ体験や実機展示も&nbsp;&nbsp;週刊大阪日日新聞",
-     "summary": "南港の「ふねしる」で、空飛ぶクルマの特別展が開催されるそうだにゃ。来場者は実際に空飛ぶクルマに乗り込んで、未来の移動を体験できるにゃん。VR体験や実機展示も行われる予定で、未来の交通手段に興味がある人にはぴったりのイベントだにゃ。詳細な日程や内容は公式サイトで確認できるにゃ。"
+     "summary": "南港の「ふねしる」で、空飛ぶクルマを体験できる特別展が開催されるにゃ。来場者はVR体験や実機の展示を通じて、未来の移動手段を体感できるそうだにゃ。新しい技術に触れる貴重な機会だにゃん！"
     },
     {
      "type": "news",
@@ -279,7 +279,7 @@
      "date": "2026-12-04T03:18:43+00:00",
      "source": "cinemacafe.net",
      "snippet": "【日本版声優決定！】累計来場者数35万人突破で話題の大型VR体験施設「イマーシブジャーニー」新作『ライフクロニクルズ いのちの起源をめぐる旅』日笠陽子さん、下野紘さん、藍谷早咲さん 日本版声優に決定！&nbsp;&nbsp;cinemacafe.net",
-     "summary": "大型VR体験施設「イマーシブジャーニー」の新作『ライフクロニクルズ いのちの起源をめぐる旅』の日本版声優が決定したにゃ。日笠陽子さん、下野紘さん、藍谷早咲さんが声を担当するそうだにゃ。この作品は累計来場者数35万人を突破しており、さらなる注目を集めること間違いなしだにゃん！"
+     "summary": "大型VR体験施設「イマーシブジャーニー」の新作『ライフクロニクルズ いのちの起源をめぐる旅』の日本版声優が決定したにゃ。日笠陽子さん、下野紘さん、藍谷早咲さんが声を担当するそうだにゃ。この作品は累計来場者数が35万人を超える人気を誇っているにゃん！"
     },
     {
      "type": "news",
@@ -288,7 +288,7 @@
      "date": "2026-12-04T03:00:33+00:00",
      "source": "旅とおでかけ 鉄道チャンネル",
      "snippet": "国宝・松本城に『ゴジラ-0.0』襲来!? 観覧無料「松本城プロジェクションマッピング 2026-2027」12/12開幕！ 年内は博物館のジオラマ展示も注目&nbsp;&nbsp;旅とおでかけ 鉄道チャンネル",
-     "summary": "松本城で「ゴジラ-0.0」が襲来するプロジェクションマッピングが、2026-2027年に開催されるにゃん。観覧は無料で、12月12日からスタートするそうだにゃ。年内には博物館でのジオラマ展示も行われる予定で、松本城の魅力がさらに引き立つイベントになるだろうにゃ。"
+     "summary": "国宝・松本城で『ゴジラ-0.0』をテーマにしたプロジェクションマッピングが2026-2027年に開催されるにゃ。観覧は無料で、12月12日からスタートするそうだにゃ。また、年内には博物館でのジオラマ展示も行われる予定だにゃん！"
     },
     {
      "type": "news",
@@ -297,7 +297,7 @@
      "date": "2026-12-03T23:15:09+00:00",
      "source": "フネコ - Funeco",
      "snippet": "商船三井ミュージアム「ふねしる」、Osaka Metroと「空飛ぶクルマ展」を開催 実機への搭乗やVR体験も&nbsp;&nbsp;フネコ - Funeco",
-     "summary": "商船三井ミュージアム「ふねしる」で、Osaka Metroと共に「空飛ぶクルマ展」が開催されるにゃ。来場者は実機に搭乗したり、VR体験を楽しむことができるそうだにゃ。このイベントは、未来の移動手段に関心のある人々にとって、貴重な体験となるだろうにゃん！"
+     "summary": "商船三井ミュージアム「ふねしる」が、Osaka Metroと共に「空飛ぶクルマ展」を開催するにゃ。来場者は実機への搭乗やVR体験を通じて、未来の移動手段を体験できるそうだにゃ。新しい技術に触れる機会が楽しみだにゃん！"
     }
    ]
   }
