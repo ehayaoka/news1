@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:53:52.104469+00:00",
+ "updated": "2026-12-08T07:54:01.873491+00:00",
  "categories": [
   {
    "id": "ai_media",
@@ -12,7 +12,7 @@
      "date": "2026-12-08T06:35:56+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "タイ政府、301条関税を一定評価、AI関連は対象外と説明(タイ、米国) | ビジネス短信&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "タイ政府は、米国の301条関税について一定の評価を行い、AI関連の製品はその対象外であると説明したにゃ。これは、貿易におけるAI技術の重要性を考慮した結果だと思われるにゃん。今後の動向に注目が集まるだにゃ。"
+     "summary": "タイ政府は、米国の301条関税について一定の評価を行い、AI関連製品はその対象外であると説明したにゃ。これは、タイと米国の貿易関係を考慮した上での判断だと思われるにゃん。"
     },
     {
      "type": "gov",
@@ -21,7 +21,7 @@
      "date": "2026-12-08T06:35:56+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "金融包摂目指すシンガポール発フィンテック、サーフィン・メタ・デジタル・テクノロジー会長兼CEOに聞く&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "シンガポール発のフィンテック企業が金融包摂を目指しているにゃ。サーフィン・メタ・デジタル・テクノロジーの会長兼CEOが、金融サービスの普及を通じて、より多くの人々にアクセスを提供する意義について語ったそうだにゃん。"
+     "summary": "シンガポール発のフィンテック企業が、金融包摂を目指しているにゃ。サーフィン・メタ・デジタル・テクノロジーの会長兼CEOが、具体的な取り組みやビジョンについて語ったそうだにゃん。"
     },
     {
      "type": "gov",
@@ -30,16 +30,16 @@
      "date": "2026-12-08T05:35:55+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "世界成長率予測を上方修正、AI投資が成長を下支え、OECD経済見通し(世界) | ビジネス短信&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "OECDは、AI投資が世界の成長を支える要因として、成長率予測を上方修正したにゃ。AI技術の進展が経済に与える影響は大きく、今後の経済見通しにおいても重要な役割を果たすと考えられているだにゃん。"
+     "summary": "OECDは、世界の成長率予測を上方修正したにゃ。AIへの投資が経済成長を支える要因として挙げられており、今後の経済動向に影響を与える可能性があるそうだにゃん。"
     },
     {
      "type": "news",
      "title": "WEEL、画像生成AIを商用利用する条件と10ツールの検証結果をまとめた「商用利用可能な画像生成AIレポート2026」 - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11MVBRc0lUc3ViOWRqZTdMQXdOZGRwWkRPRHg5cWNfMS1IY3FXQ19BNFBDQnE0eU1uMDFCNVNTSlJuTGdsV1lTR2IzZ18wcEFmaU11Rmlxa2NFanpEZWVFNGVITnlPdTh0VHdfMjZFTm90OWlFZ3BtaUhtOA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96bUdJTGJCRDBCSGF2TzZvMFh5WmRvR3pwbVdvZWdXUDR6NjBTUWRNU2FFS2lkeDhwczR3VkxoVkR5WlNhREFfRzB6dnpWY08zc3ZNQzBuNnpPQTJpY1UwUURKTDdBUEVCUmcyejFFZ05DZUVXaWJCX0tGQQ?oc=5",
      "date": "2026-12-08T05:21:08+00:00",
      "source": "ニコニコニュース",
      "snippet": "WEEL、画像生成AIを商用利用する条件と10ツールの検証結果をまとめた「商用利用可能な画像生成AIレポート2026」&nbsp;&nbsp;ニコニコニュース",
-     "summary": "WEELは、商用利用可能な画像生成AIに関するレポートを発表したにゃ。このレポートでは、10のツールの検証結果と商用利用の条件がまとめられており、今後のビジネスにおける活用が期待されるだにゃん。"
+     "summary": "WEELが「商用利用可能な画像生成AIレポート2026」を発表したにゃ。このレポートでは、画像生成AIを商用利用するための条件や、10種類のツールの検証結果がまとめられているそうだにゃん。"
     },
     {
      "type": "news",
@@ -48,7 +48,7 @@
      "date": "2026-12-07T23:20:33+00:00",
      "source": "Howl.Link",
      "snippet": "「訴えは復活、責任は未確定」――AI学習データをめぐる訴訟、ほか9本 - だから言ったじゃないですか&nbsp;&nbsp;Howl.Link",
-     "summary": "AI学習データに関する訴訟が復活し、責任の所在は未確定のままだにゃ。訴訟の進展は、AI技術の利用における法的課題を浮き彫りにしており、今後の影響が注目されるにゃん。"
+     "summary": "AI学習データを巡る訴訟が復活し、責任の所在は未確定だにゃ。訴訟の進展が注目されており、今後の展開が気になるところだにゃん。"
     },
     {
      "type": "news",
@@ -57,7 +57,7 @@
      "date": "2026-12-07T20:42:05+00:00",
      "source": "Unite.AI",
      "snippet": "Suno、人間が創作に関与したことを示すバッジと非公開の楽曲ライナーノーツを導入へ&nbsp;&nbsp;Unite.AI",
-     "summary": "Sunoは、人間が創作に関与したことを示すバッジと非公開の楽曲ライナーノーツを導入することを発表したにゃ。この取り組みは、クリエイターの権利を守るための重要なステップとされているだにゃん。"
+     "summary": "Sunoは、人間が創作に関与したことを示すバッジと非公開の楽曲ライナーノーツを導入することを発表したにゃ。これにより、創作物の透明性が高まることが期待されているそうだにゃん。"
     },
     {
      "type": "news",
@@ -66,16 +66,7 @@
      "date": "2026-12-07T20:29:01+00:00",
      "source": "Unite.AI",
      "snippet": "Color、累計調達額1,250万ドルに到達し、AIアシスタントを一般公開&nbsp;&nbsp;Unite.AI",
-     "summary": "Colorは、累計調達額が1,250万ドルに達し、AIアシスタントを一般公開したにゃ。この新しいサービスは、ユーザーに便利な機能を提供し、AI技術の普及を促進することが期待されているだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "Uravation、AI検索対策の実務メディア「AI検索攻略」が公開記事200本・業種別LLMO対策100業種を突破。10月23日時点で228本・125業種、公開開始から約4か月で到達 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zSWtFTlF0TEdkZThROWhsY1dlWE5KdVg1OHFqeGRwWGN2TkdDdFdFaHRQclJ0aXUyNnFRb0dQWHpLY2hlZk5EM2JHZklvNFducVVQakxqbHBEMmM?oc=5",
-     "date": "2026-12-07T16:10:39+00:00",
-     "source": "朝日新聞",
-     "snippet": "Uravation、AI検索対策の実務メディア「AI検索攻略」が公開記事200本・業種別LLMO対策100業種を突破。10月23日時点で228本・125業種、公開開始から約4か月で到達&nbsp;&nbsp;朝日新聞",
-     "summary": "Uravationは、AI検索対策に関する実務メディア「AI検索攻略」を公開し、記事数が228本、業種別対策が125業種に達したにゃ。約4か月でのこの成果は、AI技術の進展に伴う需要の高まりを示しているだにゃん。"
+     "summary": "Colorは、累計調達額が1,250万ドルに達し、AIアシスタントを一般公開したにゃ。このアシスタントは、さまざまな用途に対応できる機能を持っているそうだにゃん。"
     },
     {
      "type": "news",
@@ -84,7 +75,7 @@
      "date": "2026-12-07T11:02:57+00:00",
      "source": "慶応塾生新聞",
      "snippet": "自分の言葉で伝えれば大丈夫 メディアコム生に聞く、研究と面接&nbsp;&nbsp;慶応塾生新聞",
-     "summary": "慶応塾生新聞では、メディアコム生が研究や面接について、自分の言葉で伝えることの重要性を語ったにゃ。自己表現の大切さが強調されており、今後の活動に役立つアドバイスが得られたそうだにゃん。"
+     "summary": "メディアコム生にインタビューしたところ、自分の言葉で伝えることが大切だと語ったにゃ。研究や面接において、自己表現が重要であることが強調されたそうだにゃん。"
     },
     {
      "type": "news",
@@ -93,7 +84,16 @@
      "date": "2026-12-07T01:54:00+00:00",
      "source": "ｄメニューニュース",
      "snippet": "GMOメディア---AI検索での引用・言及状況を計測する新サービスを広告主向けに提供開始&nbsp;&nbsp;ｄメニューニュース",
-     "summary": "GMOメディアは、AI検索での引用・言及状況を計測する新サービスを広告主向けに提供開始したにゃ。このサービスは、広告効果の測定やマーケティング戦略の改善に役立つと期待されているだにゃん。"
+     "summary": "GMOメディアは、AI検索での引用や言及状況を計測する新サービスを広告主向けに提供開始したにゃ。このサービスにより、広告効果の分析がより精緻になることが期待されているそうだにゃん。"
+    },
+    {
+     "type": "news",
+     "title": "GMOメディア、「コエテコリザーブ byGMO」の導入教室数が1000教室を突破 - ICT教育ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nS1I4VlBtN25xRUxJMVlEM1doU2gxZk9IMVZkWXpxN1pYNkY2ZFJabFpiRlJTdzBlUVlFUG9QX254S0hnLUJFZHZCdXB0TGc?oc=5",
+     "date": "2026-12-07T01:17:32+00:00",
+     "source": "ICT教育ニュース",
+     "snippet": "GMOメディア、「コエテコリザーブ byGMO」の導入教室数が1000教室を突破&nbsp;&nbsp;ICT教育ニュース",
+     "summary": "GMOメディアは、「コエテコリザーブ byGMO」の導入教室数が1,000教室を突破したにゃ。このサービスは、教育現場での活用が進んでいることを示しているそうだにゃん。"
     }
    ]
   },
@@ -102,13 +102,22 @@
    "title": "🏘 地方創生×メディア",
    "items": [
     {
+     "type": "news",
+     "title": "「長船ふれあいのまちづくり館」の指定管理者を募集 岡山・瀬戸内市（KSB瀬戸内海放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWUzVUR0wwNW5CUFN3dDNvdnA0NlFBbjlTOThiaXJQaE5xRDNYQ1Y5QUY2cC1hTnAwWTQ1ME9HaFktaTQwaUpFNHRHS3p5ZHdvR2I1aHQ1aFZYMGRlTWE5cGJHVzBlMkQxRzROSDFjQ0h3UGVtZlhOaE1fVi1NRE0?oc=5",
+     "date": "2026-12-08T07:09:58+00:00",
+     "source": "Yahoo!ニュース",
+     "snippet": "「長船ふれあいのまちづくり館」の指定管理者を募集 岡山・瀬戸内市（KSB瀬戸内海放送）&nbsp;&nbsp;Yahoo!ニュース",
+     "summary": "岡山県瀬戸内市では、「長船ふれあいのまちづくり館」の指定管理者を募集しているにゃ。この施設は地域の交流や振興を目的としており、管理者には地域の特性を活かした運営が求められるそうだにゃん。応募方法や条件については、公式サイトで確認できるにゃ。"
+    },
+    {
      "type": "gov",
      "title": "小野田大臣記者会見（令和8年12月8日） - 政府広報オンライン",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0pfMEstRi1UZjI1bUI2S2lYREFYVUMzMFBQZTI2ZW85MnlCWEgtLW5WTnBjRWw5ekxlZGtSeEdGcndNd01XX25PeEFadmQtUWZTbzc3T0pZMnRIU1gzQjhrNmJrcjFfV1A3N0hYNkliYzZKeFVWa1Fad1djVFU2aG1lZmRXeVh1M2l1VWpIYXpaWjQ?oc=5",
      "date": "2026-12-08T06:43:32+00:00",
      "source": "政府広報オンライン",
      "snippet": "小野田大臣記者会見（令和8年12月8日）&nbsp;&nbsp;政府広報オンライン",
-     "summary": "小野田大臣の記者会見が令和8年12月8日に行われたにゃ。具体的な内容は記載されていないけれど、政府広報オンラインでの発表だにゃん。"
+     "summary": "小野田大臣が令和8年12月8日に記者会見を行ったにゃ。会見の内容は詳細には記載されていないけれど、政府の重要な方針や施策についての発表があったと思われるにゃん。今後の動向に注目だにゃ。"
     },
     {
      "type": "news",
@@ -117,7 +126,16 @@
      "date": "2026-12-08T02:07:38+00:00",
      "source": "Yahoo!ニュース",
      "snippet": "かがわ地方創生SDGｓ登録制度 10回目の募集開始 香川県（KSB瀬戸内海放送）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "香川県で「かがわ地方創生SDGｓ登録制度」の10回目の募集が始まったにゃ。地域の持続可能な発展を目指す取り組みが求められているそうだにゃん。"
+     "summary": "香川県では、かがわ地方創生SDGs登録制度の10回目の募集を開始したにゃ。この制度は地域の持続可能な発展を促進するための取り組みで、参加者は地域の課題解決に向けた活動を行うことが期待されるそうだにゃん。"
+    },
+    {
+     "type": "news",
+     "title": "「BASE」、倉敷芸術科学大学と連携し、伝統を受け継ぐ瀬戸内市のやきものを現代の暮らしに届けるオンラインショップ「SETOUCHI BASE」をオープン - 山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uY0FxbkU0c0tFcGRJaE5jMXlSTEdra1RDS3V5U2doYVR4d1hnME9EdjZhNnhtS0xZWWprcGRKUWxFVlFZRm5ub2c3aXZudXZEV0VSNmhJVWlSTTFlaEc3SlhUblZvQUllcXhfZkpFNXEtMDAxQmpsS0Vn?oc=5",
+     "date": "2026-12-07T23:18:43+00:00",
+     "source": "山陽新聞",
+     "snippet": "「BASE」、倉敷芸術科学大学と連携し、伝統を受け継ぐ瀬戸内市のやきものを現代の暮らしに届けるオンラインショップ「SETOUCHI BASE」をオープン&nbsp;&nbsp;山陽新聞",
+     "summary": "「BASE」が倉敷芸術科学大学と連携し、瀬戸内市の伝統的なやきものを現代の暮らしに届けるオンラインショップ「SETOUCHI BASE」をオープンしたにゃ。この取り組みは地域の文化を広めることを目的としており、注目されているそうだにゃん。"
     },
     {
      "type": "news",
@@ -126,25 +144,7 @@
      "date": "2026-12-07T05:05:34+00:00",
      "source": "千葉テレビ放送",
      "snippet": "内閣府、2026年度コンテンツ地方創生拠点を公募 全国から取組募集&nbsp;&nbsp;千葉テレビ放送",
-     "summary": "内閣府が2026年度のコンテンツ地方創生拠点を公募することを発表したにゃ。全国からの取り組みを募集して、地域活性化を目指すそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "えひめ総決算2026④ 駅前に中心商店街は 県都・松山のまちづくりこの1年で何が進んだ 新市長が描く姿は（南海放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tYUdMQzhnTUJITUZlQjk4N1V6S0JFVy1mWW51THZKNXhOTTNWN0w4TUthakdPWlRDSkNydEtiSFZTWndVSmVTZmYzUG5FTkIteDU0UU1CZ3llakRlbExCSzF0c3lkRUxpQTcySnZheGFBQmROeFBDMDlRQWRZb0k?oc=5",
-     "date": "2026-12-07T02:07:00+00:00",
-     "source": "Yahoo!ニュース",
-     "snippet": "えひめ総決算2026④ 駅前に中心商店街は 県都・松山のまちづくりこの1年で何が進んだ 新市長が描く姿は（南海放送）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "松山市のまちづくりについて、駅前の中心商店街の進展が報告されたにゃ。新市長が描く未来像が注目されているそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "第二の人生を見据えるドランクドラゴン塚地が“理想の移住先”を求めて、別海町へ！新婚夫婦の13LDKの家賃に、ゆうちゃみ驚愕！？ UHBで12月15日（火）よる7時放送 - Glocal Mission Times",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGNG5xWnUyREpKd1lDa1hnYWJxeWREQVRCSTh4N2trd25FTjR0NTRHLXNQWGwtSzNhTm51MTVrM0pMWUNUN2tXRWxpN3hhc2lLU3dTZ1VHMA?oc=5",
-     "date": "2026-12-07T00:52:22+00:00",
-     "source": "Glocal Mission Times",
-     "snippet": "第二の人生を見据えるドランクドラゴン塚地が“理想の移住先”を求めて、別海町へ！新婚夫婦の13LDKの家賃に、ゆうちゃみ驚愕！？ UHBで12月15日（火）よる7時放送&nbsp;&nbsp;Glocal Mission Times",
-     "summary": "ドランクドラゴンの塚地が理想の移住先を求めて別海町を訪れるにゃ。新婚夫婦の家賃に驚く様子が放送される予定だにゃん。"
+     "summary": "内閣府は2026年度のコンテンツ地方創生拠点を公募しているにゃ。全国からの取り組みを募集しており、地域の活性化や文化の発信を目指すプロジェクトが期待されるそうだにゃん。詳細は公式発表をチェックしてほしいにゃ。"
     }
    ]
   },
@@ -159,7 +159,7 @@
      "date": "2026-12-08T04:39:54+00:00",
      "source": "Yahoo!ニュース",
      "snippet": "心身満たす産業創出 パソナが淡路島でコンテスト スタートアップ6社表彰 事業化後押し（産経新聞）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "パソナが淡路島で開催したコンテストでは、心身を満たす産業の創出を目指し、6社のスタートアップが表彰されたにゃ。これにより、事業化を後押しする取り組みが進められるそうだにゃん。地域活性化にも寄与するイベントとして注目されているにゃ。"
+     "summary": "パソナが淡路島で開催したコンテストでは、心身を満たす産業の創出を目指し、6社のスタートアップが表彰されたにゃ。これにより、事業化を後押しする取り組みが進められるそうだにゃん。地域活性化にもつながる期待が高まっているにゃ。"
     },
     {
      "type": "news",
@@ -168,16 +168,7 @@
      "date": "2026-12-08T02:30:00+00:00",
      "source": "au Webポータル",
      "snippet": "LINEメディア賞、福井新聞社が5年連続大賞 2026年、地方Ⅲ部門 ユーザー満足度トップ&nbsp;&nbsp;au Webポータル",
-     "summary": "福井新聞社がLINEメディア賞で5年連続大賞を受賞したにゃ。2026年の地方Ⅲ部門でユーザー満足度がトップとなり、その評価が高まっているそうだにゃ。地域の情報発信において、福井新聞社の取り組みが評価された結果だにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "体の関係はないのに､誰よりも惹かれた…宇野千代と31歳で夭折した不器用な小説家との\"プラトニックラブ\" - PRESIDENT Online（プレジデントオンライン）",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CVTRhbVVUanZMTTB2RXBEZ0RGenF3eE9iWEUwdXk2QnZsdUZzd05lNUF5ZTFSNjdQOWwtb1Rqd21aSE5RVEV4eXN1LVdheHc?oc=5",
-     "date": "2026-12-07T21:01:20+00:00",
-     "source": "PRESIDENT Online（プレジデントオンライン）",
-     "snippet": "体の関係はないのに､誰よりも惹かれた…宇野千代と31歳で夭折した不器用な小説家との\"プラトニックラブ\"&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）",
-     "summary": "宇野千代と31歳で夭折した小説家との間には体の関係はなかったが、深い惹かれ合いがあったにゃ。このプラトニックラブは、互いの心を通わせる特別な関係として描かれているそうだにゃん。彼女の作品にも影響を与えたと言われているにゃ。"
+     "summary": "福井新聞社がLINEメディア賞で5年連続大賞を受賞したにゃ。2026年の地方Ⅲ部門において、ユーザー満足度がトップだったことが評価されたそうだにゃ。地域メディアの重要性が再認識される結果だにゃん。"
     },
     {
      "type": "news",
@@ -186,16 +177,25 @@
      "date": "2026-12-07T05:58:00+00:00",
      "source": "NHKニュース",
      "snippet": "スタンフォード大学連携交流事業 参加高校生が成果発表 大村市&nbsp;&nbsp;NHKニュース",
-     "summary": "大村市で行われたスタンフォード大学との連携交流事業では、参加した高校生たちが成果を発表したにゃ。国際的な視野を広げる貴重な機会となり、生徒たちの学びや成長が促進されたそうだにゃん。地域と世界をつなぐ取り組みとして注目されているにゃ。"
+     "summary": "大村市で行われたスタンフォード大学との連携交流事業では、参加した高校生たちが成果を発表したにゃ。国際的な視野を広げる貴重な経験となったそうだにゃん。教育の場での国際交流の重要性が強調されているにゃ。"
     },
     {
      "type": "news",
-     "title": "JINGS、「モノづくり日本会議」にスタートアップ会員として入会 代表の三上春香が会員向け会合で取り組みを発表 - Excite エキサイト",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQTzFmbl9JZkZmd05ZeWJkYzRSTFVQc1dPTm9QUE15cnB0dnhUVF9rV3BrTXMzSkpYVkdmY2ZrcWl3OVBqa0Rob09VSG9yc2QzU21VNm9qUEYxQXVVQmQ1Yzl1YkFFLWtLM2pvNlI0VTZnMWkw?oc=5",
-     "date": "2026-12-07T01:15:00+00:00",
-     "source": "Excite エキサイト",
-     "snippet": "JINGS、「モノづくり日本会議」にスタートアップ会員として入会 代表の三上春香が会員向け会合で取り組みを発表&nbsp;&nbsp;Excite エキサイト",
-     "summary": "JINGSが「モノづくり日本会議」にスタートアップ会員として入会したにゃ。代表の三上春香が会員向け会合で自社の取り組みを発表し、モノづくりの振興に貢献する意欲を示したそうだにゃん。新たなビジネスの展開が期待されているにゃ。"
+     "title": "セミナー「経理DX徹底ガイド2027：AI時代の『経費精算・請求書システム』選定法」 2027年1月19日（火）正午からオンラインで開催《参加者募集》 - PR TIMES",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oanJpTm1NczktX3pkdTFxSDJRU2w0SER5TlFyTkQyTk9Ta1hnTXdOb1dKaENfM19CVkJTNnM3azFoWEZUa2lvZk5JM1J1Q05jaHVZeGdEM2Y5Rm44QXlpWnBzWHVNMGY3cEE?oc=5",
+     "date": "2026-12-07T01:10:02+00:00",
+     "source": "PR TIMES",
+     "snippet": "セミナー「経理DX徹底ガイド2027：AI時代の『経費精算・請求書システム』選定法」 2027年1月19日（火）正午からオンラインで開催《参加者募集》&nbsp;&nbsp;PR TIMES",
+     "summary": "2027年1月19日（火）正午から、オンラインで「経理DX徹底ガイド2027」のセミナーが開催されるにゃ。AI時代における経費精算や請求書システムの選定法について学べる内容だそうだにゃん。参加者を募集中だにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "産経新聞社、経理DXのオンラインセミナーを1月19日開催 - Dellows News",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xejVLaV9JbnUzdlNTMXF2bHBCa3psNEUzcGhCbmo1WEsyZnBJREtCSEtrUHFOWUFjbldIeG43b0p5bjgyTHdJ?oc=5",
+     "date": "2026-12-07T01:10:02+00:00",
+     "source": "Dellows News",
+     "snippet": "産経新聞社、経理DXのオンラインセミナーを1月19日開催&nbsp;&nbsp;Dellows News",
+     "summary": "産経新聞社が1月19日に経理DXに関するオンラインセミナーを開催するにゃ。最新の経費精算や請求書システムの選定法についての情報が提供される予定だそうだにゃん。参加者の募集が行われているにゃ。"
     }
    ]
   },
@@ -205,12 +205,21 @@
    "items": [
     {
      "type": "news",
+     "title": "福岡市科学館で「ピングー展」 クレイモデルや制作資料展示など（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50NXpmRVUtUFdzQmV4OWQxTTgzMkV4TTNYTjhLSHhNQXhoRTBoWjNNeUY3SjlDQ3lnQ3JoZEVMM09EajFLWkxxWXRPengwN0YtMFNvS19qSXpTOU8waUF5UTYyMGFfcm41R3JISTBrSHlBdERuVThPcE1NaWlRdms?oc=5",
+     "date": "2026-12-08T07:16:55+00:00",
+     "source": "Yahoo!ニュース",
+     "snippet": "福岡市科学館で「ピングー展」 クレイモデルや制作資料展示など（みんなの経済新聞ネットワーク）&nbsp;&nbsp;Yahoo!ニュース",
+     "summary": "福岡市科学館で「ピングー展」が開催されるにゃ。クレイモデルや制作資料が展示され、ピングーの魅力を楽しめる内容だにゃ。家族連れやピングーのファンには嬉しいイベントだと思うにゃん。詳細はYahoo!ニュースで確認してみてね、だにゃ。"
+    },
+    {
+     "type": "news",
      "title": "【グッズ開封】特別展「生きものたちの性」国立科学博物館で2月21日まで XY染色体や雄花と雌花、ウニのポーチは開けてびっくり コラボグッズもオシャレです - 美術展ナビ",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYU21sUERiY09TeG9lcmljaG9uTjNHLS1OVHNnUmxVSkJHWWtTTTU0VGlqekdWNjk0em9yckZYWXpFRnM0enI3XzlIalRGMUdzQU96bDAwcC1INjJZdkVHTjN4Y2N1c09O?oc=5",
      "date": "2026-12-07T18:12:00+00:00",
      "source": "美術展ナビ",
      "snippet": "【グッズ開封】特別展「生きものたちの性」国立科学博物館で2月21日まで XY染色体や雄花と雌花、ウニのポーチは開けてびっくり コラボグッズもオシャレです&nbsp;&nbsp;美術展ナビ",
-     "summary": "特別展「生きものたちの性」が国立科学博物館で開催中だにゃ。展示は2月21日までで、XY染色体や雄花と雌花、ウニのポーチなどが紹介されているにゃ。開封すると驚きの発見があるアイテムもあり、コラボグッズもオシャレだにゃん。多様な生き物の性に関する知識を深める良い機会だと思うにゃ。"
+     "summary": "国立科学博物館で特別展「生きものたちの性」が開催中だにゃ。2月21日までで、XY染色体や雄花と雌花、ウニのポーチなどが展示されているにゃん。コラボグッズもオシャレで、見逃せない内容だにゃ。美術展ナビで詳しくチェックしてみてね、ですにゃ。"
     },
     {
      "type": "news",
@@ -219,7 +228,7 @@
      "date": "2026-12-07T10:58:37+00:00",
      "source": "Yahoo!ニュース",
      "snippet": "来年7月からコレクション特別展 開館150周年で 国立科学博物館（時事通信）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "国立科学博物館は、来年7月から開館150周年を記念したコレクション特別展を開催する予定だにゃ。詳細はまだ発表されていないが、特別展では貴重なコレクションが展示されることが期待されているにゃん。多くの人にとって、博物館の魅力を再発見する良い機会になるだろうにゃ。"
+     "summary": "国立科学博物館では、来年7月から開館150周年を記念したコレクション特別展が開催されるにゃ。多くの貴重な展示が予定されており、歴史を振り返る良い機会になると思うにゃん。詳細はYahoo!ニュースでお知らせされるだろうから、楽しみにしていてね、だにゃ。"
     },
     {
      "type": "news",
@@ -228,7 +237,7 @@
      "date": "2026-12-07T10:57:53+00:00",
      "source": "Infoseek",
      "snippet": "来年７月からコレクション特別展＝開館１５０周年で―国立科学博物館&nbsp;&nbsp;Infoseek",
-     "summary": "来年7月から国立科学博物館で開館150周年を記念したコレクション特別展が開催されるにゃ。具体的な内容はまだ発表されていないが、特別展では貴重なコレクションが展示される予定だにゃん。多くの人々が訪れることが期待されているにゃ。"
+     "summary": "来年7月から国立科学博物館で開館150周年を記念したコレクション特別展が行われるにゃ。特別展では、様々なコレクションが展示される予定だにゃん。詳細についてはInfoseekでの情報をチェックしてみてね、ですにゃ。"
     },
     {
      "type": "news",
@@ -237,16 +246,7 @@
      "date": "2026-12-07T10:57:00+00:00",
      "source": "時事ドットコム",
      "snippet": "来年７月からコレクション特別展 開館１５０周年で―国立科学博物館&nbsp;&nbsp;時事ドットコム",
-     "summary": "国立科学博物館は、来年7月から開館150周年を祝うコレクション特別展を開催することを発表したにゃ。詳細はまだ明らかにされていないが、特別展では多様なコレクションが展示される見込みだにゃん。博物館の魅力を再確認する良い機会になるだろうにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "国立科学博物館が2027年で開館150周年 記念の特別展「地球の宝 －未来へつなぐコレクションー」が7月10日に開幕 半年間にわたり貴重な標本や歴史資料などを展示 - 美術展ナビ",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LT2JxMVBwc2pwenZycDg1bUpRa2NrMEo1VUgwZUcwVEtfbVJRV2pkazBiWXBMOXNCT0ZtY1lOQWhmeW12TGVVVFQyUjQ5SWFHT3h0V1lrNW5sUlNHd0JtZEdLNFZWMWg4?oc=5",
-     "date": "2026-12-07T09:19:33+00:00",
-     "source": "美術展ナビ",
-     "snippet": "国立科学博物館が2027年で開館150周年 記念の特別展「地球の宝 －未来へつなぐコレクションー」が7月10日に開幕 半年間にわたり貴重な標本や歴史資料などを展示&nbsp;&nbsp;美術展ナビ",
-     "summary": "国立科学博物館は2027年に開館150周年を迎えるにゃ。その記念として、特別展「地球の宝 －未来へつなぐコレクションー」が7月10日に開幕する予定だにゃ。展示は半年間にわたり、貴重な標本や歴史資料が紹介されるにゃん。多くの人にとって、貴重な体験になるだろうにゃ。"
+     "summary": "国立科学博物館は来年7月から開館150周年を迎え、特別展を開催するにゃ。特別展では多様なコレクションが展示される予定で、来館者にとって貴重な体験になるだろうにゃん。詳しい情報は時事ドットコムで確認してみてね、だにゃ。"
     }
    ]
   },
@@ -256,12 +256,21 @@
    "items": [
     {
      "type": "news",
+     "title": "京都鉄道博物館、VR館「みらいスター」を12月18日に開業 - Mogura VR",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84TjNpa3RHVmUwbDItU3BOd2tIdUhRSzlYbTM1YjhXWmJSM0xobFZRV2pQRnpCSnJHdEs2S1F4RDk5Y0daV3VDQjVVZ0d0aW8wdXFDWElYUW5LaS1kUkVLNjA3Y2xjZU5sM2tZ?oc=5",
+     "date": "2026-12-08T07:05:15+00:00",
+     "source": "Mogura VR",
+     "snippet": "京都鉄道博物館、VR館「みらいスター」を12月18日に開業&nbsp;&nbsp;Mogura VR",
+     "summary": "京都鉄道博物館が、VR館「みらいスター」を12月18日に開業するにゃ。新しい体験を提供するための施設で、訪れる人々に鉄道の魅力をVRで楽しんでもらうことを目指しているんだにゃ。詳細はまだ発表されていないけれど、多くの人に喜ばれる場所になるといいにゃん。"
+    },
+    {
+     "type": "news",
      "title": "ロケーションベース エンターテインメント市場、2035年に980億米ドルへ急拡大 没入型体験が変える商業施設・観光・デジタルコンテンツの収益構造 - Newscast.jp",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RZkE2TXQwMDVyT0RDcnBxaHRMVVlYSndnSEdyZTFMVE1vMkQzQzJXdXVNS0RZQWpsX0xOejJBRTZoMGNtOENwNGRseGdkdFk?oc=5",
      "date": "2026-12-08T00:52:00+00:00",
      "source": "Newscast.jp",
      "snippet": "ロケーションベース エンターテインメント市場、2035年に980億米ドルへ急拡大 没入型体験が変える商業施設・観光・デジタルコンテンツの収益構造&nbsp;&nbsp;Newscast.jp",
-     "summary": "ロケーションベースエンターテインメント市場は、2035年までに980億米ドルに急拡大する見込みだにゃ。この成長は、没入型体験が商業施設や観光、デジタルコンテンツの収益構造を変えることに起因しているそうだにゃ。新しい体験が消費者の興味を引き、業界全体に影響を与えることが期待されているにゃん。"
+     "summary": "ロケーションベースエンターテインメント市場が2035年までに980億米ドルに達する見込みだにゃ。没入型体験が商業施設や観光、デジタルコンテンツの収益構造を変えるとされているにゃ。この成長は、より多くの人々が新しい体験を求めることに起因しているそうだにゃん。"
     },
     {
      "type": "news",
@@ -270,7 +279,16 @@
      "date": "2026-12-07T22:13:30+00:00",
      "source": "山陽新聞",
      "snippet": "入院中の子どもに動物園体験を 旭川医大、ＡＲ技術利用&nbsp;&nbsp;山陽新聞",
-     "summary": "旭川医大が、入院中の子どもたちに動物園体験を提供するためにAR技術を活用しているにゃ。これにより、子どもたちは病院にいながらも動物たちと触れ合うことができ、楽しい体験を通じて心のケアができるそうだにゃん。新しい技術が医療現場でも役立っていることが分かるにゃ。"
+     "summary": "旭川医大が、入院中の子どもたちに動物園体験を提供するためにAR技術を利用するにゃ。これにより、病院にいる子どもたちが動物と触れ合うことができ、楽しい体験を通じて心のケアを行うことを目指しているんだにゃ。新しい取り組みが期待されるにゃん。"
+    },
+    {
+     "type": "paper",
+     "title": "Evaluating the Usability of Password Managers in Virtual Reality",
+     "link": "https://arxiv.org/abs/2612.11220v1",
+     "date": "2026-12-07T14:48:54+00:00",
+     "source": "arXiv",
+     "snippet": "As virtual reality (VR) expands beyond gaming, secure and usable authentication becomes increasingly important. Although textual passwords remain dominant, they are cumbersome to enter in VR and vulnerable to shoulder surfing. Password managers (PMs) may mitigate these issues, yet user experiences in VR remain largely unexplored. We present the first in-lab study of four VR PMs with 73 VR-experienced participants completing standardized tasks. Using PACMAD usability measures, SUS, physical load, and perceived security, we identify: Only one PM reached the acceptable SUS range, with browser-bas",
+     "summary": "VRがゲーム以外にも広がる中、パスワードマネージャーの使いやすさが重要になっているにゃ。研究では、73人のVR経験者が4つのパスワードマネージャーを使ってタスクを実施し、使いやすさや安全性を評価したにゃ。結果として、1つのマネージャーだけが受け入れ可能な評価を得たそうだにゃん。"
     },
     {
      "type": "news",
@@ -279,25 +297,7 @@
      "date": "2026-12-07T13:40:02+00:00",
      "source": "RBB TODAY",
      "snippet": "工場・建設現場の危険予知や設備操作を、自社の現場そのままにVRで練習──株式会社if、安全教育・技能伝承向け「オーダーメイドVR研修」を提供開始&nbsp;&nbsp;RBB TODAY",
-     "summary": "株式会社ifが、自社の工場や建設現場をそのままVRで再現し、安全教育や技能伝承のための「オーダーメイドVR研修」を提供開始したにゃ。これにより、従業員は実際の現場を模した環境で危険予知や設備操作の練習ができるそうだにゃん。安全性向上に寄与する取り組みだにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "ＶＲで海中体験、環境守る行動計画発表 駿河総合高（静岡市）で生徒企画のワークショップ - 静岡新聞DIGITAL",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0MEROR0JDVDdtbUhzUUswbTVIdUlXZVBKT0pnQkJoUEVQbnI1b1R4MnRqYmExV1Nma2tueVAyVlFIMGxuTEdvaHBiTGhqUQ?oc=5",
-     "date": "2026-12-07T11:53:00+00:00",
-     "source": "静岡新聞DIGITAL",
-     "snippet": "ＶＲで海中体験、環境守る行動計画発表 駿河総合高（静岡市）で生徒企画のワークショップ&nbsp;&nbsp;静岡新聞DIGITAL",
-     "summary": "静岡市の駿河総合高で、生徒たちが企画したワークショップが開催され、VRを使った海中体験を通じて環境保護の行動計画が発表されたにゃ。この取り組みは、若い世代が環境問題に関心を持つきっかけとなることを目指しているそうだにゃん。教育と技術の融合が進んでいるにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "渋谷で世界配信前のXRゲームを先行体験！「Made in Japan XR Project - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91WUpmUDBwWk53NHlTUi1lN21QZnp5eEdBOHAzSjQ0VW00aFJWR09Od1NxN2wweURaUDFGaVgydlVINklkOFJ3bTJuTlFLQUNnS0Rka29pZUNEd2RyckItWU0tbVhTYV9EQXl1SE5FR1AycXh1R1lqclJvWQ?oc=5",
-     "date": "2026-12-07T11:45:27+00:00",
-     "source": "ニコニコニュース",
-     "snippet": "渋谷で世界配信前のXRゲームを先行体験！「Made in Japan XR Project&nbsp;&nbsp;ニコニコニュース",
-     "summary": "渋谷で「Made in Japan XR Project」の一環として、世界配信前のXRゲームを先行体験するイベントが行われたにゃ。参加者は最新のXR技術を駆使したゲームを楽しむことができ、今後の展開に期待が寄せられているそうだにゃん。日本の技術力が注目される場面だにゃ。"
+     "summary": "株式会社ifが、工場や建設現場の危険予知や設備操作をVRで練習できる「オーダーメイドVR研修」を提供開始したにゃ。この研修は、自社の現場を模した環境で行われ、実践的な安全教育や技能伝承を目的としているんだにゃ。新しい形の教育が期待されるにゃん。"
     }
    ]
   }
