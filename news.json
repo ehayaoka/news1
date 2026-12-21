@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:50:06.220283+00:00",
+ "updated": "2026-12-21T01:35:29.654964+00:00",
  "categories": [
   {
    "id": "ai_media",
@@ -12,7 +12,7 @@
      "date": "2026-12-20T15:36:11+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "米テキサス州の電力網申請に関する監査報告書と影響調査報告書が公表(米国) | ビジネス短信&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "米テキサス州では、電力網に関する監査報告書と影響調査報告書が公表されたにゃ。これにより、州の電力供給の信頼性や効率性が評価され、今後の改善策が検討されることになるだろうにゃん。特に、過去の電力危機を受けた対策が焦点となるにゃ。"
+     "summary": "米テキサス州では、電力網に関する監査報告書と影響調査報告書が公表されたにゃ。これにより、州内の電力供給の安全性や効率性が評価されることになるそうだにゃん。今後の電力政策に影響を与える重要な資料だにゃ。"
     },
     {
      "type": "gov",
@@ -21,7 +21,7 @@
      "date": "2026-12-20T15:35:18+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "英政府、重要鉱物関連イノベーション加速支援プログラムを発表(英国) | ビジネス短信&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "英政府は、重要鉱物に関連するイノベーションを加速させる支援プログラムを発表したにゃ。このプログラムは、鉱物資源の持続可能な利用や新技術の開発を促進し、経済成長を目指すものだにゃ。これにより、英国の鉱業界の競争力が高まることが期待されるにゃん。"
+     "summary": "英政府は、重要鉱物に関連するイノベーションを加速するための支援プログラムを発表したにゃ。このプログラムは、鉱物資源の持続可能な利用を促進し、経済成長を目指すものだにゃん。具体的な支援内容は今後発表される予定だにゃ。"
     },
     {
      "type": "gov",
@@ -30,7 +30,16 @@
      "date": "2026-12-20T15:35:18+00:00",
      "source": "ジェトロ（日本貿易振興機構）",
      "snippet": "フランス大統領選、リスナール氏の支持が急伸、自由主義改革による国家再建を提唱(フランス) | ビジネス短信&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "フランス大統領選では、リスナール氏の支持が急上昇しているにゃ。彼は自由主義改革を通じて国家再建を提唱しており、選挙戦の中で注目を集めているだにゃ。国民の期待に応える政策が求められる中、彼の動向が今後の選挙に大きな影響を与えるだろうにゃん。"
+     "summary": "フランス大統領選では、リスナール氏の支持が急激に伸びているにゃ。彼は自由主義改革を通じて国家再建を提唱しており、選挙戦において注目を集めているそうだにゃん。今後の選挙結果に大きな影響を与える可能性があるにゃ。"
+    },
+    {
+     "type": "news",
+     "title": "シンポジウム「生成AI最前線とメディアの未来～SNS時代の「真実」とは～」開催のお知らせ - 奈良新聞",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XRHJwcjF5WWJ4VGFnTDhEQi1CdFN0S3J2SzBBRjRxQWg0SFpuUmtpTFNRNTJheGtvc0ZnbjBLT0w2bm9qVTFMcGZTQ0pzLWZBWjBKcFN2TVBhRGhET3l2VHhJcw?oc=5",
+     "date": "2026-12-20T01:34:16+00:00",
+     "source": "奈良新聞",
+     "snippet": "シンポジウム「生成AI最前線とメディアの未来～SNS時代の「真実」とは～」開催のお知らせ&nbsp;&nbsp;奈良新聞",
+     "summary": "シンポジウム「生成AI最前線とメディアの未来」が開催されるにゃ。このイベントでは、SNS時代における「真実」の概念について議論される予定だにゃ。生成AIがメディアに与える影響についての考察が期待されているそうだにゃん。"
     },
     {
      "type": "news",
@@ -39,16 +48,7 @@
      "date": "2026-12-19T21:00:00+00:00",
      "source": "note",
      "snippet": "「人が来ない時代のメディアマネタイズ」についてATS Tokyoで議論した内容をレポートとして掲載いただきました&nbsp;&nbsp;note",
-     "summary": "ATS Tokyoで「人が来ない時代のメディアマネタイズ」について議論が行われたにゃ。このレポートでは、デジタル時代におけるメディアの収益化の新たな手法や戦略が提案され、参加者たちが意見を交わしたそうだにゃん。今後のメディアの在り方に影響を与える内容だにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "Uravation、60代・70代向けのAI入門メディア「シニアAIガイド」が公開記事300本を突破。2026年5月の開設から約5か月、10月23日時点で312本を無料公開 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TVHgtdkZDS21TOUNmTkgybnBIMEdHdk9VWjVoUTZLN0V2MExJLU1WMmJ2QmY1ZW8zRWpWOEFBTldqSmRST1FHcGhmQUFURGs2TXIwbVN2WGFrUE0?oc=5",
-     "date": "2026-12-19T02:37:28+00:00",
-     "source": "朝日新聞",
-     "snippet": "Uravation、60代・70代向けのAI入門メディア「シニアAIガイド」が公開記事300本を突破。2026年5月の開設から約5か月、10月23日時点で312本を無料公開&nbsp;&nbsp;朝日新聞",
-     "summary": "Uravationが運営する「シニアAIガイド」は、60代・70代向けのAI入門メディアで、公開記事が300本を超えたにゃ。2026年5月の開設から約5か月で312本が無料公開されており、高齢者向けの情報提供が進んでいるだにゃん。AIの理解を深めるための貴重なリソースだにゃ。"
+     "summary": "ATS Tokyoで「人が来ない時代のメディアマネタイズ」について議論が行われたにゃ。このレポートでは、メディアがどのように収益を上げるかについての新たな戦略が提案されているそうだにゃん。今後のメディアの在り方に影響を与える内容だにゃ。"
     },
     {
      "type": "news",
@@ -57,7 +57,7 @@
      "date": "2026-12-19T01:45:03+00:00",
      "source": "Media Innovation",
      "snippet": "教育業界の検索広告「AI」訴求、半年で2.4倍に増加 ストリート調査&nbsp;&nbsp;Media Innovation",
-     "summary": "教育業界における検索広告での「AI」訴求が、半年で2.4倍に増加したにゃ。これは、AI技術の普及と教育への関心の高まりを反映しているだにゃ。企業はこのトレンドを活かし、効果的な広告戦略を展開することが求められるだろうにゃん。"
+     "summary": "教育業界における検索広告で「AI」を訴求する動きが、半年で2.4倍に増加したにゃ。これは、AI技術の進展に伴い、教育関連の広告戦略が変化していることを示しているそうだにゃん。今後もこの傾向が続く可能性が高いにゃ。"
     },
     {
      "type": "news",
@@ -66,7 +66,7 @@
      "date": "2026-12-19T01:00:01+00:00",
      "source": "PR TIMES",
      "snippet": "AIで書いた記事515本のGoogle検索順位を全公開｜10〜12月の記事は39%が10位以内に&nbsp;&nbsp;PR TIMES",
-     "summary": "AIで作成された記事515本のGoogle検索順位が公開されたにゃ。10〜12月の記事の39%が検索結果の10位以内に入っており、AIの効果的な活用が示されているだにゃ。今後もAIによるコンテンツ生成が注目されるだろうにゃん。"
+     "summary": "AIが書いた515本の記事のGoogle検索順位が公開されたにゃ。10〜12月の記事の39%が検索結果の10位以内に入っているそうだにゃん。これはAIによるコンテンツ制作の効果を示すデータとして注目されているにゃ。"
     },
     {
      "type": "news",
@@ -75,7 +75,7 @@
      "date": "2026-12-19T00:00:02+00:00",
      "source": "Media Innovation",
      "snippet": "AIが情報の入口になるほど、媒体の名前と判断をどう残すか【今週のメディアニュースレターひとまとめ】12/19号&nbsp;&nbsp;Media Innovation",
-     "summary": "AIが情報の入口となる中で、媒体の名前や判断をどう残すかが議論されているにゃ。メディアの信頼性やブランド価値が問われる時代において、情報提供者としての責任が重要視されるだにゃん。今後のメディア戦略に影響を与える内容だにゃ。"
+     "summary": "AIが情報の入口になる中で、媒体の名前や判断をどのように残すかが重要な課題となっているにゃ。今週のメディアニュースレターでは、このテーマについての考察がまとめられているそうだにゃん。メディアの未来に影響を与える内容だにゃ。"
     },
     {
      "type": "news",
@@ -84,7 +84,7 @@
      "date": "2026-12-18T10:55:00+00:00",
      "source": "BigGo ファイナンス",
      "snippet": "ニューズウィーク、OpenAIを集団訴訟 AI学習で初の報道機関側提訴、ソフトバンクG株価に影&nbsp;&nbsp;BigGo ファイナンス",
-     "summary": "ニューズウィークがOpenAIに対して集団訴訟を提起したにゃ。これは報道機関として初めての事例で、AI学習に関する問題が焦点となっているだにゃ。訴訟の結果がソフトバンクGの株価にも影響を与える可能性があるにゃん。"
+     "summary": "ニューズウィークがOpenAIを集団訴訟したにゃ。これは、AI学習に関する初の報道機関側の提訴であり、ソフトバンクGの株価にも影響を及ぼす可能性があるそうだにゃん。今後の展開に注目が集まっているにゃ。"
     },
     {
      "type": "news",
@@ -93,7 +93,7 @@
      "date": "2026-12-18T03:21:24+00:00",
      "source": "ニコニコニュース",
      "snippet": "Alphakt、自社メディアInsightsでRAG・LLMの実装・評価・セキュリティを扱う記事の特集を公開&nbsp;&nbsp;ニコニコニュース",
-     "summary": "Alphaktは自社メディアInsightsで、RAG・LLMの実装・評価・セキュリティに関する特集記事を公開したにゃ。これにより、AI技術の進展やその実用化に向けた取り組みが紹介され、業界の関心を集めているだにゃん。今後の技術発展に期待が高まるにゃ。"
+     "summary": "Alphaktは、自社メディアInsightsでRAG・LLMの実装、評価、セキュリティに関する特集記事を公開したにゃ。これにより、AI技術の実用性や安全性についての理解が深まることが期待されているそうだにゃん。"
     }
    ]
   },
@@ -102,13 +102,22 @@
    "title": "🏘 地方創生×メディア",
    "items": [
     {
+     "type": "news",
+     "title": "令和8年8月千葉豪雨 地元局はどう動いたか チバテレ・ベイエフエムに聞く【いのちを守る災害報道を考える】⑥ - 民放online",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kZDhwODNtSUlyRzlNclBSMGRLdGZHQ0EwTU41NUk5dzNUSmotVVFDSFgwb2xMUUU1cWc5TXJyUklvWEVGUFNfQ2s4LUY?oc=5",
+     "date": "2026-12-21T01:00:00+00:00",
+     "source": "民放online",
+     "snippet": "令和8年8月千葉豪雨 地元局はどう動いたか チバテレ・ベイエフエムに聞く【いのちを守る災害報道を考える】⑥&nbsp;&nbsp;民放online",
+     "summary": "令和8年8月に発生した千葉豪雨に対する地元局の対応について、チバテレとベイエフエムにインタビューした内容だにゃ。災害報道の重要性や、地域住民への情報提供の仕方が議論され、地元メディアの役割が強調されたそうだにゃん。"
+    },
+    {
      "type": "gov",
      "title": "なりすまし広告詐欺（令和8年（2026年）12月掲載） - 政府広報オンライン",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0dsQVU2anlfX2xxdHFUbEZPMHhvRUtsUEY3MGNyUGVFRXp3ek1CY3JYZ2d6b1I2d3pIOTRreHB6Q3hxQmU2c1dua1Vrb0lHdnRZSzVaeC05dzQwdFZJekZfNWNBMTlvU0ZZV2V4LVNyS2YweENhS1pCSWZqc0lyMDd3?oc=5",
      "date": "2026-12-20T22:48:25+00:00",
      "source": "政府広報オンライン",
      "snippet": "なりすまし広告詐欺（令和8年（2026年）12月掲載）&nbsp;&nbsp;政府広報オンライン",
-     "summary": "なりすまし広告詐欺についての情報が、令和8年（2026年）12月に政府広報オンラインに掲載されたにゃ。詐欺の手口や対策についての詳細は記載されていないが、注意喚起が必要だにゃん。"
+     "summary": "令和8年（2026年）12月に掲載されたなりすまし広告詐欺についての情報だにゃ。政府広報オンラインでは、詐欺の手口や注意点を紹介し、消費者に対する警告を発信しているにゃ。詐欺被害を防ぐための対策が求められているそうだにゃん。"
     },
     {
      "type": "news",
@@ -117,7 +126,7 @@
      "date": "2026-12-19T23:13:00+00:00",
      "source": "山陽新聞",
      "snippet": "「防災」「まちづくり」軸に情報発信 エフエムくらしき開局３０周年&nbsp;&nbsp;山陽新聞",
-     "summary": "エフエムくらしきが開局30周年を迎え、「防災」と「まちづくり」をテーマに情報発信を強化することを発表したにゃ。地域の防災意識向上や、まちづくりに貢献するための取り組みが期待されているそうだにゃ。"
+     "summary": "エフエムくらしきが開局30周年を迎え、防災やまちづくりをテーマに情報発信を強化することを発表したにゃ。地域の安全や発展に寄与するため、様々な取り組みを行う予定で、地域住民との連携を深めることが期待されているそうだにゃん。"
     },
     {
      "type": "news",
@@ -126,7 +135,7 @@
      "date": "2026-12-19T19:20:32+00:00",
      "source": "www.tv-tokyo.co.jp",
      "snippet": "一柳良雄が問う 日本の未来【地方創生の鍵 関係人口創出モデルとは】&nbsp;&nbsp;www.tv-tokyo.co.jp",
-     "summary": "一柳良雄氏が日本の未来について考察し、地方創生の鍵として「関係人口創出モデル」を提唱しているにゃ。このモデルは地域とのつながりを深め、持続可能な発展を促進することを目指しているそうだにゃん。"
+     "summary": "一柳良雄が日本の未来について問う記事で、地方創生の鍵として関係人口創出モデルが提案されているにゃ。地域の活性化には、住民同士のつながりや交流が重要であり、持続可能な地域社会の構築が目指されているそうだにゃん。"
     },
     {
      "type": "news",
@@ -135,16 +144,7 @@
      "date": "2026-12-19T08:41:01+00:00",
      "source": "Yahoo!ニュース",
      "snippet": "部活動の地域展開など地域活性化やまちづくりを考える 「えひめスポーツシンポジウム2026」【愛媛】（南海放送）&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "「えひめスポーツシンポジウム2026」が開催され、部活動の地域展開や地域活性化、まちづくりについて考える機会が提供されるにゃ。愛媛県のスポーツ振興と地域の連携が重要なテーマとなっているそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "【DMM 地方創生】石川県×ラブライブ！蓮ノ空女学院スクールアイドルクラブ「能登応援プロジェクト」リニューアル、10月30日より開始！ - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96N2FuRTd2QzFiVlpMNWtZbHQ0LWxFMDFkbVBQR2cwVkFDX2hEWDh3WFEtcWVoZkVzYUh4LTVJYU5oTWtpX1dDOXcyTWlQMWZSeEJVQjBKZ1c1TkE?oc=5",
-     "date": "2026-12-19T07:38:24+00:00",
-     "source": "朝日新聞",
-     "snippet": "【DMM 地方創生】石川県×ラブライブ！蓮ノ空女学院スクールアイドルクラブ「能登応援プロジェクト」リニューアル、10月30日より開始！&nbsp;&nbsp;朝日新聞",
-     "summary": "石川県と「ラブライブ！蓮ノ空女学院スクールアイドルクラブ」がコラボした「能登応援プロジェクト」がリニューアルされ、10月30日から新たに始まるにゃ。このプロジェクトは地域振興を目的としているそうだにゃん。"
+     "summary": "「えひめスポーツシンポジウム2026」では、部活動の地域展開や地域活性化、まちづくりについて考える機会が設けられたにゃ。愛媛県内のスポーツを通じて地域の絆を深め、活性化を図る取り組みが紹介され、参加者の関心を集めたそうだにゃん。"
     }
    ]
   },
@@ -154,12 +154,21 @@
    "items": [
     {
      "type": "news",
-     "title": "JINGS、日刊工業新聞社が事務局を務める「モノづくり日本会議」に入会。スタートアップ会員として初の入会に - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kT012TmRXYk1jM1lxUHFZcVdrRi1EdC1LTVZHM21fV19aVUxXSFE0ZnpsSlVhUGJTbnBJbzYzUWRPc2toNV9xRnlzczByTnl5OXNVRm5jUzk0YmhlOVdEbTFhT2IyLVJ5T1k4?oc=5",
-     "date": "2026-12-20T23:00:02+00:00",
-     "source": "PR TIMES",
-     "snippet": "JINGS、日刊工業新聞社が事務局を務める「モノづくり日本会議」に入会。スタートアップ会員として初の入会に&nbsp;&nbsp;PR TIMES",
-     "summary": "JINGSが日刊工業新聞社が事務局を務める「モノづくり日本会議」に入会したにゃ。これはスタートアップ会員として初の入会だそうだにゃん。JINGSは新しい技術やアイデアを持つ企業で、今後の活動が注目されるにゃ。"
+     "title": "JINGS、日刊工業新聞社が事務局を務める「モノづくり日本会議」に入会。スタートアップ会員として初の入会に - ニコニコニュース",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yRkpkZlFidExSczF6T2FtRm9zaUhCMEYybVllMm5nQmJySmtSTllDeVhTOGV6WndwSUNjZ2dPMmh4M3BES3ZSdkhoVjAyQjB0alZfWTRablNQcG9DZXFzTk1SN3NCV1V6?oc=5",
+     "date": "2026-12-21T01:00:54+00:00",
+     "source": "ニコニコニュース",
+     "snippet": "JINGS、日刊工業新聞社が事務局を務める「モノづくり日本会議」に入会。スタートアップ会員として初の入会に&nbsp;&nbsp;ニコニコニュース",
+     "summary": "JINGSが日刊工業新聞社が事務局を務める「モノづくり日本会議」にスタートアップ会員として初めて入会したにゃ。これにより、JINGSは日本のものづくりの発展に貢献することを目指しているそうだにゃん。"
+    },
+    {
+     "type": "news",
+     "title": "JINGS、モノづくり日本会議に初のスタートアップ会員として入会 - Dellows News",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NSWl0WFExU01wU1pEMDFjdFljY2xsLWl5aFZCWVJuaWdKUEZTWHQ0M0pDY3FfMG5BTHhWYVZJWTJjaElzNmx3?oc=5",
+     "date": "2026-12-21T00:22:03+00:00",
+     "source": "Dellows News",
+     "snippet": "JINGS、モノづくり日本会議に初のスタートアップ会員として入会&nbsp;&nbsp;Dellows News",
+     "summary": "JINGSが「モノづくり日本会議」に初のスタートアップ会員として入会したにゃ。これにより、同社は日本の製造業界における新たな挑戦を支援し、ネットワークを広げることを期待されているそうだにゃん。"
     },
     {
      "type": "news",
@@ -168,7 +177,7 @@
      "date": "2026-12-20T22:22:50+00:00",
      "source": "JIJICO",
      "snippet": "第2回新事業進出ものづくり補助金は応募件数が激増の予感の件｜増原隆光&nbsp;&nbsp;JIJICO",
-     "summary": "第2回新事業進出ものづくり補助金の応募件数が激増する予感があるにゃ。増原隆光氏がこの件について言及しており、企業の新しい取り組みが期待されているそうだにゃん。補助金の活用が進むことで、ものづくりの活性化が見込まれるにゃ。"
+     "summary": "第2回新事業進出ものづくり補助金の応募件数が増加する予感があるにゃ。増原隆光氏がこの現象について言及しており、企業の新たな挑戦を後押しする動きが見られるそうだにゃん。"
     },
     {
      "type": "news",
@@ -177,7 +186,7 @@
      "date": "2026-12-20T21:30:27+00:00",
      "source": "NHKニュース",
      "snippet": "「新しい戦い方」対応へ 防衛大手がスタートアップと協業も&nbsp;&nbsp;NHKニュース",
-     "summary": "防衛大手がスタートアップと協業し、「新しい戦い方」に対応する動きがあるにゃ。NHKニュースによると、これにより革新的な技術やアイデアが防衛分野に取り入れられることが期待されているそうだにゃん。"
+     "summary": "防衛大手が「新しい戦い方」に対応するため、スタートアップとの協業を進めているにゃ。これにより、革新的な技術やアイデアを取り入れ、競争力を高める狙いがあるそうだにゃん。"
     },
     {
      "type": "news",
@@ -186,16 +195,7 @@
      "date": "2026-12-20T12:28:45+00:00",
      "source": "朝日新聞",
      "snippet": "セーフィー、「第4回物流DX会議2026」に登壇 映像プラットフォームによる物流現場AXの実践を紹介&nbsp;&nbsp;朝日新聞",
-     "summary": "セーフィーが「第4回物流DX会議2026」に登壇し、映像プラットフォームを活用した物流現場のAX（アクションエクスペリエンス）の実践を紹介したにゃ。朝日新聞によると、物流業界のデジタル化が進む中で、セーフィーの取り組みが注目されているそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "美波町の公式LINEで住民票を申請 DX推進室の主査が「地方公務員アワード」受賞 特定の業者に頼らず内製化 - 徳島新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uQkpxOWNLUS1WdGp4MEZXb1pIcm9GTFRjaS1HT0tBQkpET2hRaWtscGVJakJzeW4yMm5yNDhZbDdSVGh2UmttWEVUNlhoUnVOSDl0Qktn?oc=5",
-     "date": "2026-12-20T09:00:00+00:00",
-     "source": "徳島新聞デジタル",
-     "snippet": "美波町の公式LINEで住民票を申請 DX推進室の主査が「地方公務員アワード」受賞 特定の業者に頼らず内製化&nbsp;&nbsp;徳島新聞デジタル",
-     "summary": "美波町が公式LINEを通じて住民票の申請を可能にしたにゃ。DX推進室の主査が「地方公務員アワード」を受賞し、特定の業者に頼らず内製化を進めたことが評価されたそうだにゃん。この取り組みは地方自治体のデジタル化の一環として注目されているにゃ。"
+     "summary": "セーフィーが「第4回物流DX会議2026」に登壇し、映像プラットフォームを活用した物流現場のAX（アナリティクス）実践を紹介したにゃ。これにより、物流業界のデジタル化が進むことが期待されているそうだにゃん。"
     }
    ]
   },
@@ -204,49 +204,13 @@
    "title": "🦕 自然博物館・科学博物館",
    "items": [
     {
-     "type": "news",
-     "title": "＜画像9 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5eVhIcm9RaDhUSWwxaC1zWENzbjVkWkhoY3NFSTBJcE9TdEJ1NkQ5YXczbkxFeU9Demc2MndoYmthNG5Pbkhvd0dieU9Na0VjS2Z0bnVsQ0tTSVo0MVFFYkJ2V3M0YmNrRlE?oc=5",
-     "date": "2026-12-20T18:07:51+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "＜画像9 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館で特別展「昆虫」が始まったにゃ。展示では多様な昆虫の生態や進化について学べるポイントが紹介されているにゃん。昆虫の魅力を再発見できる内容になっているので、昆虫好きはもちろん、初めての人も楽しめる展示だにゃ。見逃さないようにチェックしてほしいにゃ！"
-    },
-    {
-     "type": "news",
-     "title": "【徹底ガイド】特別展「生きものたちの性」国立科学博物館で2月21日まで 開幕速報、グッズ情報、監修者インタビューまで - 美術展ナビ",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZnI0bDVsRTFteExCX0pmLVlhNE50SlA0bGhIeU1pSF96RFV3TUlZQzloXzNvTFMwVmZqOGtmQm1OV3JLQVZtbU0tLU95LUZnWHFRYVRlX1pMSHpVZWNSNmZ1eTdOd1lC?oc=5",
-     "date": "2026-12-20T15:10:00+00:00",
-     "source": "美術展ナビ",
-     "snippet": "【徹底ガイド】特別展「生きものたちの性」国立科学博物館で2月21日まで 開幕速報、グッズ情報、監修者インタビューまで&nbsp;&nbsp;美術展ナビ",
-     "summary": "国立科学博物館で特別展「生きものたちの性」が開催中だにゃ。2月21日までの期間中、展覧会の見どころや関連グッズ情報、監修者のインタビューなどが紹介されているにゃ。生き物の性に関する常識が覆る内容が盛りだくさんで、訪れる価値がある展示だそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "画像3 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮 - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4dFZNMVZvaFpQV1FUN2dKUmlwZm95cmZhSHV3eHJaZ3l1TEZ4YUlhLUJRS1d5YVlSZG0yR1gtdnM4Q0FoOVZULUV4bjR0c0Z6UngxWXhjQ3poMTVUaENIY2lZY1YyanFsdmt3NjdB?oc=5",
-     "date": "2026-12-19T23:29:00+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "画像3 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮&nbsp;&nbsp;ウォーカープラス",
-     "summary": "東京・上野の国立科学博物館で特別展「生きものたちの性」が開催中だにゃ。常識がひっくり返るような面白い展示内容に、ラランドも大興奮しているにゃん。生き物の性に関する新たな視点を提供するこの展覧会は、多くの人にとって興味深い体験になるだろうにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "画像14 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮 - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EY0RObDl5c3pDWG5rUHdvX0N2MERBcVN4Q0N2WGFIMm1GNmNsaVZmc21maWN6RnlFNlVDX241eXVjTFhGcHZid2gxRERac1k5Mms5ckZpSUNCYUJ3RnppRlhOYk9wTkFpNlh6WUx3?oc=5",
-     "date": "2026-12-19T23:29:00+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "画像14 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館の特別展「生きものたちの性」が開催中だにゃ。常識を覆すようなおもしろい展示に、ラランドも興奮しているにゃん。生き物の性に関する新たな知識を得られる機会で、訪れる価値がある展示だそうだにゃ。ぜひ足を運んでみてほしいにゃ！"
-    },
-    {
-     "type": "news",
-     "title": "画像28 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮 - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzcTlJMllvS3VjbFplajRCNUdIV0EtaW9SVWVjYzZFT0EyYU9EcXlKeUxyNEdORExhUXktdndPN1ZGSGhlak1NeW94M3dBS294aEprOW9pQ20zOXpSeWxfUmtHWk9JNnRLUEMzbGd3?oc=5",
-     "date": "2026-12-19T23:29:00+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "画像28 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮&nbsp;&nbsp;ウォーカープラス",
-     "summary": "東京・上野の国立科学博物館で特別展「生きものたちの性」が開催中だにゃ。常識がひっくり返るような内容に、ラランドも大興奮しているにゃん。生き物の性に関する新しい視点を学べる貴重な機会で、興味深い体験ができる展示だそうだにゃ。ぜひ見に行ってほしいにゃん！"
+     "type": "paper",
+     "title": "Towards Restorative Urban Spaces: An Exploratory Field Study of Nature Videos on Public Multi-Display Signage",
+     "link": "https://arxiv.org/abs/2611.25259v1",
+     "date": "2026-11-18T22:42:08+00:00",
+     "source": "arXiv",
+     "snippet": "In recent years, multi-display signage (MDS) has become increasingly common in urban stations, plazas, and other public spaces, where it is primarily used to present advertisements and information. Beyond these conventional applications, MDS offers opportunities to shape people's experiences of public environments through spatially distributed and dynamic visual content. Motivated by the potential of mediated nature to support restorative experiences in urban environments, we conducted a nine-day exploratory field study in a free-admission area of a science museum, presenting artificial intell",
+     "summary": "都市の公共スペースでの多重表示看板（MDS）の利用が進んでいるにゃ。主に広告や情報提供に使われているが、MDSは人々の公共環境の体験を形作る可能性があるにゃ。自然の映像を通じて回復的な体験を促進するため、科学博物館の無料エリアで9日間の探索的フィールドスタディを行ったそうだにゃん。"
     }
    ]
   },
@@ -256,12 +220,30 @@
    "items": [
     {
      "type": "news",
+     "title": "日本XRセンター、東京タワーでVR体験「エベレスト」開始へ 27年4月11日まで - 株式会社旅行新聞新社",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05VFRkU2FkV09HZFU0MVRiTG9aQWNjTlhxbXo0S2szakRXd1BOX0oxRXdEWVJrdjdsaWZLMTVKc2tyeVdYZ2JVZXg1a2RlZw?oc=5",
+     "date": "2026-12-21T01:07:55+00:00",
+     "source": "株式会社旅行新聞新社",
+     "snippet": "日本XRセンター、東京タワーでVR体験「エベレスト」開始へ 27年4月11日まで&nbsp;&nbsp;株式会社旅行新聞新社",
+     "summary": "日本XRセンターが東京タワーでVR体験「エベレスト」を開催するにゃ。2027年4月11日までの期間中、参加者はエベレストの初登頂を疑似体験できるそうだにゃ。最大40人が同時に参加できるイベントで、リアルな体験が楽しめるにゃん。"
+    },
+    {
+     "type": "news",
+     "title": "日本XRセンター、東京タワーで12/21からエベレスト初登頂のVR体験を開催 最大40人が同時参加 - PANORA",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02UlR5VTh2T3dkUTREMFJUOUJHY3NJUlZ3WVI5QWw2MjdxcjZfdnRxblRLR0I3b3V5Rlh5M0hoOXhfVkw2VlF3R203dHM?oc=5",
+     "date": "2026-12-21T00:41:08+00:00",
+     "source": "PANORA",
+     "snippet": "日本XRセンター、東京タワーで12/21からエベレスト初登頂のVR体験を開催 最大40人が同時参加&nbsp;&nbsp;PANORA",
+     "summary": "日本XRセンターが東京タワーで12月21日からエベレスト初登頂のVR体験を実施するにゃ。最大40人が同時参加できるこのイベントは、リアルな登山体験を提供することを目的としているそうだにゃん。参加者は特別な体験を楽しめるにゃ。"
+    },
+    {
+     "type": "news",
      "title": "あの頃の輪島に思いはせ ジオラマ展示 デジタルでも「震災前」復元「この風景に負けない町を」｜地域｜石川のニュース - 北國新聞",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UYW8wb0x0VmtRQXhXckt2UjZvN2RRUmVzLWRqSlBVbXZUYUItLU1kS3hVWF9XR253TUVONEZ6ZmZ1ODJKdWMzaHFBRVpmODR2aXBNNTFwOA?oc=5",
      "date": "2026-12-20T20:00:00+00:00",
      "source": "北國新聞",
      "snippet": "あの頃の輪島に思いはせ ジオラマ展示 デジタルでも「震災前」復元「この風景に負けない町を」｜地域｜石川のニュース&nbsp;&nbsp;北國新聞",
-     "summary": "輪島市で震災前の風景を復元したジオラマ展示が行われているにゃ。この展示はデジタル技術を活用し、震災前の町の姿を再現しているそうだにゃ。地域の人々は「この風景に負けない町を作りたい」との思いを込めており、復興への意欲が感じられるにゃん。"
+     "summary": "輪島の震災前の風景をデジタルで復元したジオラマ展示が行われるにゃ。この展示は、震災前の町の姿を思い起こさせ、「この風景に負けない町を」との願いが込められているそうだにゃ。地域の人々にとって大切な思い出を再現する試みだにゃん。"
     },
     {
      "type": "news",
@@ -270,34 +252,16 @@
      "date": "2026-12-20T18:34:33+00:00",
      "source": "www.tv-tokyo.co.jp",
      "snippet": "『EVANGELION: Δ CROSS REFLECTIONS』リリース前の特別イベント、2027年1月16日（土）にベルサール秋葉原で開催決定&nbsp;&nbsp;www.tv-tokyo.co.jp",
-     "summary": "『EVANGELION: Δ CROSS REFLECTIONS』のリリース前に特別イベントが開催されるにゃ。2027年1月16日（土）にベルサール秋葉原で行われる予定で、ファンにとって楽しみなイベントになること間違いなしだにゃん。詳細は今後発表されるそうだにゃ。"
+     "summary": "『EVANGELION: Δ CROSS REFLECTIONS』のリリース前に特別イベントが2027年1月16日にベルサール秋葉原で開催されるにゃ。このイベントはファンにとって待望の機会で、詳細は今後発表されるそうだにゃん。期待が高まるにゃ！"
     },
     {
      "type": "news",
-     "title": "小島よしおがVRを体験したら「ピーヤ」はVR対応のギャグであることが判明。「東京eスポーツフェスタ2027」と「TOKYO DIGICONX 2027」の詳細が発表 (ファミ通.com) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMUE4aF9TSWtRVU02dlhQMnpBbGpXZFloOVlraGYtaXFsMEVvTi1PczEyakladkhVTXdqMUFKOTJiSnBiNmVUcDlJaGh1aGNQcHJCNFp6NTR1TjdhMmgyRG10RFcweUQtZ3U2NmdHeGQweC1EYnBzLXl2OUpnSXVaSWxpRGNvN1d1MVJsbHJ3?oc=5",
-     "date": "2026-12-20T08:08:00+00:00",
-     "source": "Yahoo!ニュース",
-     "snippet": "小島よしおがVRを体験したら「ピーヤ」はVR対応のギャグであることが判明。「東京eスポーツフェスタ2027」と「TOKYO DIGICONX 2027」の詳細が発表 (ファミ通.com)&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "小島よしおがVRを体験し、「ピーヤ」がVR対応のギャグであることが判明したにゃ。これに関連して「東京eスポーツフェスタ2027」と「TOKYO DIGICONX 2027」の詳細も発表されたそうだにゃ。VR技術の進化がエンターテインメントに新たな可能性をもたらしているにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "ロボット・AI・VRなど最先端技術を体験できる - 北海道新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1phdFM3WmRodXVsc2xVaXpNcDMtUXZJWGVub0wyanczZmJDbGlOU0JLbTMzemJZSFExQldfQjFqTmVGY3pGYWdYZHBDclpQekdhc2RrekNPSFZmRFZtQXYxU01PZ0V3cFhfWEdvRS1JelFlRU04RmZwZm9oWXdoZWxLWXh6OU5y?oc=5",
-     "date": "2026-12-20T05:18:01+00:00",
-     "source": "北海道新聞デジタル",
-     "snippet": "ロボット・AI・VRなど最先端技術を体験できる&nbsp;&nbsp;北海道新聞デジタル",
-     "summary": "北海道でロボットやAI、VRなどの最先端技術を体験できるイベントが開催されるにゃ。参加者は最新の技術に触れ、未来の可能性を感じることができるそうだにゃ。技術の進化が日常生活にどのように影響を与えるか、興味深い体験になるだろうにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "広島東洋カープ公式戦で753人が体験、ARグラスによる次世代スポーツ観戦を実証 9割超が「試合を見ながらデータを見ることに魅力」：山陽新聞デジタル｜さんデジ - 山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rUEtaazhlOHJMUi1hZjdTUDFNZmFmN0VvdnRSX3d3TkFncXducjNaOGtfeEduYzd6R2pWMkRyRk9IRnU0UlRoaVlfMnJHNGg2MmZ1MGQ2X0tiT1M5aVdFcmtwek9QZFE?oc=5",
-     "date": "2026-12-19T22:17:09+00:00",
+     "title": "鳥取砂丘で月面に立とう！宇宙服で砂丘を歩き、VRで月面と見比べる60分の「鳥取砂丘月面体験ツアー」を12月12日から開始 - 山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XR0lvd1NOS0pvZmRYQWgwYS00LUFrSVg0OEswMU5CWXphX2hyWXE5cXAwWXloMU9vVm1EdXNpdWtvaUFUZ2k0ejBVeHJTNXZWYkhRRlJSMlJoTW5z?oc=5",
+     "date": "2026-12-20T16:04:59+00:00",
      "source": "山陽新聞",
-     "snippet": "広島東洋カープ公式戦で753人が体験、ARグラスによる次世代スポーツ観戦を実証 9割超が「試合を見ながらデータを見ることに魅力」：山陽新聞デジタル｜さんデジ&nbsp;&nbsp;山陽新聞",
-     "summary": "広島東洋カープの公式戦で、753人がARグラスを使用した次世代スポーツ観戦を体験したにゃ。参加者の90%以上が「試合を見ながらデータを見ることに魅力を感じた」と答えており、AR技術の可能性が示されたそうだにゃ。新しい観戦スタイルが広がるかもしれないにゃん。"
+     "snippet": "鳥取砂丘で月面に立とう！宇宙服で砂丘を歩き、VRで月面と見比べる60分の「鳥取砂丘月面体験ツアー」を12月12日から開始&nbsp;&nbsp;山陽新聞",
+     "summary": "鳥取砂丘で「鳥取砂丘月面体験ツアー」が12月12日から開始されるにゃ。このツアーでは、宇宙服を着て砂丘を歩き、VRで月面と比較する60分の体験ができるそうだにゃ。宇宙を身近に感じる貴重な機会だにゃん！"
     }
    ]
   }
