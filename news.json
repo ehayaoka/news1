@@ -1,252 +1,33 @@
 {
- "updated": "2026-12-26T02:39:22.559489+00:00",
+ "updated": "2026-12-27T00:01:31.344147+00:00",
  "categories": [
   {
    "id": "ai_media",
    "title": "🤖 AI×メディア研究（ニュース・論文・行政）",
-   "items": [
-    {
-     "type": "news",
-     "title": "中国の7億人余りの生成AIユーザー、AIを何に使っているのか―中国メディア - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82TThfMGx6WEx3cXZTRWRJWXBMUVZYQjJ2OVcyUHUtMlFqSHgtSGh0SUNHaUhuY056VFMxX1c5bUdtVFd2TEJpNlBOODJZUDIwWEJzOE03dXhrdFZBWGRv?oc=5",
-     "date": "2026-12-26T01:00:01+00:00",
-     "source": "ライブドアニュース",
-     "snippet": "中国の7億人余りの生成AIユーザー、AIを何に使っているのか―中国メディア&nbsp;&nbsp;ライブドアニュース",
-     "summary": "中国には7億人以上の生成AIユーザーがいるにゃ。彼らはAIを主にコンテンツ制作やデザイン、教育、エンターテインメントなど多様な分野で活用しているそうだにゃ。特に、AIを使った文章生成や画像作成が人気で、個人のクリエイティビティを高める手段として注目されているにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "藤子・F・不二雄氏は未来を予見？数十年前の「ドラえもん」にAIアニメ生成機―中国メディア - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zOEpmeElLc005XzhRRzVVUnlNNDQ5eDRZWml2OFRYaUFyamgtZzBuRmRsNkZKa19aR3p2NTNSOW9namZnZkQwM1puVTRaX0VsaFBJalZkY09Fd0wtTlNQV2o0STZHNWZCSVBIdUlvdVlxTHpmeXc?oc=5",
-     "date": "2026-12-25T14:00:20+00:00",
-     "source": "ニコニコニュース",
-     "snippet": "藤子・F・不二雄氏は未来を予見？数十年前の「ドラえもん」にAIアニメ生成機―中国メディア&nbsp;&nbsp;ニコニコニュース",
-     "summary": "藤子・F・不二雄氏の「ドラえもん」には、数十年前からAIアニメ生成機の概念が描かれていたにゃ。これは未来を予見していたとも言えるかもしれないにゃん。AI技術の進展により、今ではそのようなアニメ制作が現実になりつつあるそうだにゃ。"
-    },
-    {
-     "type": "gov",
-     "title": "【ウェビナー】インド政府の半導体産業支援政策の最新動向と日本企業のインドでの取り組み | イベント情報 - ジェトロ（日本貿易振興機構）",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GOHhzRzlhNnduWl9iRHFhUmNsX2w2Z2k5Z1I1MzNQcDFwWG5ibjRtaU1wTE1EcUdqc3UyM1ViZWRUeDRWbkdpa1F2aWZuZ05VNEYzQkJFbFlISXZqa1ZsMFAzcXlMc3c?oc=5",
-     "date": "2026-12-25T12:35:48+00:00",
-     "source": "ジェトロ（日本貿易振興機構）",
-     "snippet": "【ウェビナー】インド政府の半導体産業支援政策の最新動向と日本企業のインドでの取り組み | イベント情報&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "インド政府は半導体産業を支援する政策を進めているにゃ。ウェビナーではその最新動向や、日本企業がインドでどのように取り組んでいるかについて紹介される予定だにゃん。半導体産業は今後の経済成長に重要な役割を果たすと考えられているにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "AI時代におけるジャーナリズムが直面する課題。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wSmdyRnl4dW5NTlBIYkN5eDAwVkh1SUlGRkN5ODE3MjVhTHlVWHlFY0xPV3pnaVE4OUk5bU1WTnJHYzE2TmZuX1Zhc3J6Nm1sYnFXemlsWEwzRnB5bEJGYlNkNER5Q1BvQVFSUEFwTGJzRlRRSHc?oc=5",
-     "date": "2026-12-25T12:25:15+00:00",
-     "source": "Vietnam.vn",
-     "snippet": "AI時代におけるジャーナリズムが直面する課題。&nbsp;&nbsp;Vietnam.vn",
-     "summary": "AI時代のジャーナリズムは新たな課題に直面しているにゃ。特に、情報の正確性や信頼性が揺らぎやすく、フェイクニュースの拡散が問題視されているそうだにゃん。ジャーナリストはAIを活用しつつも、倫理的な判断が求められる時代に突入しているにゃ。"
-    },
-    {
-     "type": "gov",
-     "title": "ブータン投資・開発視察ミッション | イベント情報 - ジェトロ（日本貿易振興機構）",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wVmh6NjBJcU5LU2FuamhzUEE2REo3a01JRFY2QkVlSTJUNkUtME1FcVV6c2tzTnBFS1hBWXdkTVZtblRFUGpqeFpvbHdHSmYwaTUyV3NBWFN2RDluOENiZks1Y3hOMUU?oc=5",
-     "date": "2026-12-25T11:31:27+00:00",
-     "source": "ジェトロ（日本貿易振興機構）",
-     "snippet": "ブータン投資・開発視察ミッション | イベント情報&nbsp;&nbsp;ジェトロ（日本貿易振興機構）",
-     "summary": "ブータンへの投資・開発視察ミッションが計画されているにゃ。これは日本企業がブータン市場におけるビジネスチャンスを探るための機会となるそうだにゃん。具体的な内容や日程については、ジェトロの公式情報を確認することができるにゃ。"
-    },
-    {
-     "type": "gov",
-     "title": "パブリックディプロマシー：日本の「政策の発信」と「文化交流・魅力の発信」を世界の人々へ！｜外務省 - Ministry of Foreign Affairs of Japan",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04QUxacFZlVjh3emlBemRQNkkzSE4wRU44X1ZzMkVOeTZDNWRxanNKVWt0NVQ2aWd2X0JLem9VV0U3cWV6MUhvc1pjY1diVXlST2FkQ1pJTHlXanFhVVF4bkFtZlBOVFNzRkpIRzh3?oc=5",
-     "date": "2026-12-25T09:51:44+00:00",
-     "source": "Ministry of Foreign Affairs of Japan",
-     "snippet": "パブリックディプロマシー：日本の「政策の発信」と「文化交流・魅力の発信」を世界の人々へ！｜外務省&nbsp;&nbsp;Ministry of Foreign Affairs of Japan",
-     "summary": "日本のパブリックディプロマシーは、政策の発信と文化交流を通じて世界に魅力を伝えることを目指しているにゃ。外務省は、国際的な理解を深めるための取り組みを強化しているそうだにゃん。これにより、日本の文化や価値観が広がることが期待されているにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "米FBI長官の生成AI動画に批判殺到 クリスマスイブの民家突入称揚で物議 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0TldSSklxVXRlcTFWMjJ1ZVZ2WGZIM0pBMGFtZnpEOWlFVVIwVFhJZTV2T1JyUXBQcmxrLTJaREtnY1FnV0FjVkxxS1I0WkZJX2xUMDMwckJSMFhzVTFJeE9tOUp0blAyZ1pqNmFCOFhkTFlSM3VN0gF8QVVfeXFMT3RmejBjbzNnMjl1R2pKMmJFWEotc29iRVFBUzljbmJ0aVRfVENSSFBzdXFOXzk5RGRKa05SLXBiR3NhMmZxNEZIdVI0MkpNc3VGb2FZY3J6RWdqNWRCbTlDOHBHelRhRHBybHh6UUtDX1JLalZBbjhDVUg3bw?oc=5",
-     "date": "2026-12-25T07:20:40+00:00",
-     "source": "Infoseek",
-     "snippet": "米FBI長官の生成AI動画に批判殺到 クリスマスイブの民家突入称揚で物議&nbsp;&nbsp;Infoseek",
-     "summary": "米FBI長官が生成AIを用いた動画に対して批判が殺到しているにゃ。特に、クリスマスイブに民家に突入する様子を称賛する内容が物議を醸しているそうだにゃん。この問題は、AI技術の倫理的な使用についての議論を呼び起こしているにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "AI時代のジャーナリズム（下）～事実の共有が揺らぐ時代のジャーナリズム｜ジャーナリズム研究会 - note",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRdkNVZndJODFEOHNlenhKS3hZcG9PYW1RQjViRTQwdDA2VDdQeVFfTFNpRTZUeGNCV3d6LU5vVlRpZTViRkNsTmRVdVpoaVJrTGJieENYM2FIR2VG?oc=5",
-     "date": "2026-12-25T04:40:20+00:00",
-     "source": "note",
-     "snippet": "AI時代のジャーナリズム（下）～事実の共有が揺らぐ時代のジャーナリズム｜ジャーナリズム研究会&nbsp;&nbsp;note",
-     "summary": "AI時代のジャーナリズムは、事実の共有が揺らぐ時代に突入しているにゃ。情報の信頼性が問われる中、ジャーナリストは新たな役割を果たす必要があるそうだにゃん。AIを活用しつつも、倫理的な判断が求められる重要な時期に来ているにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "SBメディアホールディングスなど3社、個人も応募できるAI事業共創プログラムを開始 - ビジネス+IT",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBSEI5a294XzExcW9SZlJ4eTFULXg2eThzcGNaWEthUHItTUlSUzVsYk5iM1pPbVZHaEVJd1NkdVc4VUtaX21wbTRYWlg3REc4OF9v?oc=5",
-     "date": "2026-12-24T09:58:13+00:00",
-     "source": "ビジネス+IT",
-     "snippet": "SBメディアホールディングスなど3社、個人も応募できるAI事業共創プログラムを開始&nbsp;&nbsp;ビジネス+IT",
-     "summary": "SBメディアホールディングスなど3社が、個人も応募できるAI事業共創プログラムを開始したにゃ。このプログラムは、AI技術を活用した新しいビジネスアイデアを育成することを目的としているそうだにゃん。多様な参加者が集まることで、革新的なプロジェクトが生まれることが期待されているにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に - GIGAZINE",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wWkczMUM0OUlMbU44V0w0aDFtb3ZhWi1hMTl5U0JQS1A1bFpGQ2ZDSE1CVmFaV1htSGtJeC1Ba19PZ3FTUU1tSURmMmRFTE84bEhTbkd6anpZMUhWc0V2UGZNdHdvenNhVVR4SllDd1NaQ2lf?oc=5",
-     "date": "2026-12-24T09:37:00+00:00",
-     "source": "GIGAZINE",
-     "snippet": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に&nbsp;&nbsp;GIGAZINE",
-     "summary": "ChatGPTとCodexを利用することで、音声生成AIが効果音やBGMを作成できるようになったにゃ。これにより、クリエイターはより多様な音声コンテンツを簡単に制作できるようになったそうだにゃん。音楽や映像制作の現場での活用が進むことが期待されているにゃ。"
-    }
-   ]
+   "items": []
   },
   {
    "id": "regional",
    "title": "🏘 地方創生×メディア",
-   "items": [
-    {
-     "type": "gov",
-     "title": "#1抑止力ってなに？ - 政府広報オンライン",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WMzJXQVU0b1NsWGdPMjZPeEpPMTY3U1hTYnBXUkY1WlBNSFhPWWdHM0xaT1dDSVZzbElubUtPbzAxT0tfVkNNaEZkd0owa2JfR083aXhHQncxNDdqMWFoUlVSRUh4a3RkQzJFUkFDR3g5OGxGeEVOWGVadw?oc=5",
-     "date": "2026-12-25T11:40:07+00:00",
-     "source": "政府広報オンライン",
-     "snippet": "#1抑止力ってなに？&nbsp;&nbsp;政府広報オンライン",
-     "summary": "抑止力についての解説記事だにゃ。抑止力とは、敵対的行動を抑えるための力であり、主に軍事力や外交力を指すにゃ。国際関係においては、他国に対して攻撃を思いとどまらせるための手段として重要視されているんだにゃ。具体的な例や歴史的背景も紹介されていて、理解を深めるための参考になる記事だにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "原爆資料館 入館料値上げや展示スペース拡大を提言 平和文化のまちづくり懇談会 試案まとまる「確実に進めたい」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJZUN2OXRqYWdGX2pDSXA3Zk9mdDQzM3U5N3ZINmIzUk9RSHZ4ZXhHdmdXVm83RUt1MlRnV0FydFVFR0poeEs4djVUVzRRQTlmejhGR2x6RUxGT19SeXkwVWdYSzUtSFR5QVBIeDhxUkdvMjI4OXg3bVd4WklKWFU?oc=5",
-     "date": "2026-12-25T10:14:14+00:00",
-     "source": "Yahoo!ニュース",
-     "snippet": "原爆資料館 入館料値上げや展示スペース拡大を提言 平和文化のまちづくり懇談会 試案まとまる「確実に進めたい」&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "原爆資料館の入館料値上げや展示スペースの拡大が提言されたにゃ。平和文化のまちづくり懇談会で試案がまとまり、確実に進めたいとの意向が示されたんだにゃ。これにより、訪問者により多くの情報を提供し、平和の大切さを伝えることを目指しているそうだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "まちづくりは新たな段階へ 県産品の輸出額は584億円で過去最高を更新 さらなる海外戦略は？塩田知事に聞くこの1年 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSQ1R1aFV5RHdkUHhiTW50a1BkZERQWFNWSFBTUGlmYWdRMDh6ZlBSemsxdEF6ZmszaXRXamh2U1NQZGdQMWkyMW1OTEp6Nkc4MXo2emVyVy1wb1MwQXhXemk1TWdhVG1yM21SVWlHVdIBdEFVX3lxTE4wVjVaSWpvaU5Db054dFRNdk1NMUhjM21uQ09mVTFtNl81N3BuejZCVHd2cWNMV2dLUlJjNEpIZk8yM0hSQ3RCTk9UTWMyUHJyXzUwNW00by1aUndxSnl5LWswYTJtU0FmZlozNW9TTmc0SlBz?oc=5",
-     "date": "2026-12-25T09:55:00+00:00",
-     "source": "ｄメニューニュース",
-     "snippet": "まちづくりは新たな段階へ 県産品の輸出額は584億円で過去最高を更新 さらなる海外戦略は？塩田知事に聞くこの1年&nbsp;&nbsp;ｄメニューニュース",
-     "summary": "県産品の輸出額が584億円に達し、過去最高を更新したにゃ。塩田知事は、さらなる海外戦略についての質問に答え、まちづくりが新たな段階に入ったことを強調したんだにゃ。今後の展望や具体的な施策についても語られていて、地域の発展に向けた意気込みが感じられる記事だにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "2026年秋のテレビ改編注目新番組②（プライム・深夜帯） 配信で全国に送る新規IP 歴史の継承、デジタル時代の報道番組も - 民放online",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlMGQ5Z1hJdGZIWEw5bFB6Um43MkpneDRlXzJJNHVha2tYelRESVlfcEtsdF9zQy1pODN6NmVWMllXbkpBRmRDWlBuQ3hvYWFRdWJR?oc=5",
-     "date": "2026-12-25T01:03:03+00:00",
-     "source": "民放online",
-     "snippet": "2026年秋のテレビ改編注目新番組②（プライム・深夜帯） 配信で全国に送る新規IP 歴史の継承、デジタル時代の報道番組も&nbsp;&nbsp;民放online",
-     "summary": "2026年秋のテレビ改編に関する注目新番組が紹介されているにゃ。プライム・深夜帯の新規IPが配信され、歴史の継承やデジタル時代の報道番組がテーマにされているんだにゃ。視聴者に新しい視点を提供することを目指しているようで、今後の放送が楽しみだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "連載【原真のレジェンドに聴く】② 市村元さん（後編） 系列を超え、人脈広げる 『報道特集』立ち上げ、「地方の時代」映像祭プロデューサーに - 民放online",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDQnZ2Nzc1anJPVjlOOVZxbExKcmpwcmxkM0xDbXFhS2VHTk9ZdU1yYTB1UHR2TzRWSzQ2OGdZVC1MNlZzTzQweXpfSk1qUjdZRTNWXw?oc=5",
-     "date": "2026-12-25T01:01:00+00:00",
-     "source": "民放online",
-     "snippet": "連載【原真のレジェンドに聴く】② 市村元さん（後編） 系列を超え、人脈広げる 『報道特集』立ち上げ、「地方の時代」映像祭プロデューサーに&nbsp;&nbsp;民放online",
-     "summary": "市村元さんのインタビュー記事の後編だにゃ。『報道特集』の立ち上げや「地方の時代」映像祭のプロデューサーとしての活動が語られているにゃ。系列を超えて人脈を広げる姿勢が印象的で、メディアの発展に寄与する意義についても触れられているそうだにゃん。"
-    }
-   ]
+   "items": []
   },
   {
    "id": "media_biz",
    "title": "📺 NHK・テレビ制作・新聞社のメディア起業動向",
-   "items": [
-    {
-     "type": "news",
-     "title": "NHKエンタープライズ、NHKプロモーションと合併へ - PRONEWS",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VRVowNGlpMlpnMEVFbUgtU1BkZ3g2OGxIV2ZXOUplTVNRdk1wS3libWFtbm5JMmg0WW1NRGhDZjcycERGT0YtdTN0aHZCWGRVZWRuaGp4TERHRDJyS01RcA?oc=5",
-     "date": "2026-12-25T08:19:29+00:00",
-     "source": "PRONEWS",
-     "snippet": "NHKエンタープライズ、NHKプロモーションと合併へ&nbsp;&nbsp;PRONEWS",
-     "summary": "NHKエンタープライズとNHKプロモーションが合併することが決まったにゃ。2027年4月に統合され、映像制作やコンテンツのIP展開を加速させることを目指すそうだにゃん。これにより、両社の強みを活かした新たなビジネスモデルが期待されるにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "島根 起業目指す学生がビジネスアイデアを発表 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kTzQ4Y1hCQzdOQU96MXNuN3hfb2V4MWtzMFN2ajBrSGpFdVZJQTBjU1FWWDIyVnJUc2xCd3pfTkdPWVhoX0FWeFJvNDN3RS1DcmZkSjRPRTNoZkxHaWNZ?oc=5",
-     "date": "2026-12-25T02:48:00+00:00",
-     "source": "NHKニュース",
-     "snippet": "島根 起業目指す学生がビジネスアイデアを発表&nbsp;&nbsp;NHKニュース",
-     "summary": "島根県で、起業を目指す学生たちがビジネスアイデアを発表したにゃ。学生たちは独自のアイデアを持ち寄り、地域活性化や社会貢献をテーマにした提案を行ったそうだにゃん。これにより、若者の起業意欲が高まることが期待されているにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "NHKエンタープライズとNHKプロモーションの統合について - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZQ0NXbTktRS00MFh2RWgxNmR6Q3NYbGpQbWpwNVF2NHY1OUdhZkVHM1BXaXhlaWJGSUJjT3BDZU5SLTJzOXBuS1hVMkdEWWgwMUNjYg?oc=5",
-     "date": "2026-12-24T16:30:19+00:00",
-     "source": "ニコニコニュース",
-     "snippet": "NHKエンタープライズとNHKプロモーションの統合について&nbsp;&nbsp;ニコニコニュース",
-     "summary": "NHKエンタープライズとNHKプロモーションの統合について、詳細が発表されたにゃ。両社は2027年4月に合併し、映像制作の効率化やコンテンツのIP展開を進める計画だそうだにゃん。この統合により、より強力なコンテンツ制作が可能になると期待されているにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "NHKエンタープライズとNHKプロモーション合併へ - 日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUlBCNmdyZDVMMnR5U1RCVHpYeHhyM19FcWpfdlhsbEdfQWNxZWpVUlBqVG1TQlBjS0lLRm1lYmFKWEdjSHBVTVh0SmdtY3ZFaHp4VndKWVkyTTJSbU1NRVlLUjUxaWtEaE1HZg?oc=5",
-     "date": "2026-12-24T10:42:50+00:00",
-     "source": "日本経済新聞",
-     "snippet": "NHKエンタープライズとNHKプロモーション合併へ&nbsp;&nbsp;日本経済新聞",
-     "summary": "NHKエンタープライズとNHKプロモーションが合併することが発表されたにゃ。2027年4月に統合される予定で、映像制作の効率化やコンテンツのIP展開を強化する狙いがあるそうだにゃん。この合併により、両社のリソースを最大限に活用することが期待されているにゃ。"
-    },
-    {
-     "type": "news",
-     "title": "NHK、映像制作2社を2027年4月に統合 コンテンツIP展開を加速 - BigGo ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HOFBDSHN1TVdpd2FfVkw5bE5hUDdGMmV5YnU3SzZTOW9Pdnd0Q3lSWkVqYXVvMlhTekk1RHJCc2tfb2FBaGNramkyNTFySlhNY2tqWnBwNDROcE9EeFBsLXJxczR2MU9tcVZxQ0FEYjBFYmVH?oc=5",
-     "date": "2026-12-24T09:38:19+00:00",
-     "source": "BigGo ファイナンス",
-     "snippet": "NHK、映像制作2社を2027年4月に統合 コンテンツIP展開を加速&nbsp;&nbsp;BigGo ファイナンス",
-     "summary": "NHKが映像制作を行う2社、NHKエンタープライズとNHKプロモーションを2027年4月に統合することを発表したにゃ。この統合により、コンテンツのIP展開を加速させる狙いがあるそうだにゃん。新たなビジネスモデルの構築が期待されているにゃ。"
-    }
-   ]
+   "items": []
   },
   {
    "id": "museum",
    "title": "🦕 自然博物館・科学博物館",
    "items": [
     {
-     "type": "news",
-     "title": "＜画像8 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RemM0a0RQekdab2tWcnlVN1d2NFlaRlN3bGRCSXdBeDQ1c29obURDMi1CMUlvUkxnOW1FTjZRR0tqd2s3eHZoc2VtWi1JT0o1OEgzRG81bXh6dmg2YVF2VFpwei1POVFzZ0E?oc=5",
-     "date": "2026-12-25T05:54:45+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "＜画像8 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館で特別展「昆虫」が始まったにゃ。この展覧会では、昆虫の多様性や生態について学べるポイントがたくさんあるそうだにゃ。特に、珍しい昆虫の標本や、インタラクティブな展示が見どころだにゃん。訪れる際は、事前にチェックしておくと良いにゃ！"
-    },
-    {
-     "type": "news",
-     "title": "＜画像9 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5eVhIcm9RaDhUSWwxaC1zWENzbjVkWkhoY3NFSTBJcE9TdEJ1NkQ5YXczbkxFeU9Demc2MndoYmthNG5Pbkhvd0dieU9Na0VjS2Z0bnVsQ0tTSVo0MVFFYkJ2V3M0YmNrRlE?oc=5",
-     "date": "2026-12-25T01:11:00+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "＜画像9 / 13＞国立科学博物館の特別展「昆虫」がスタート！見逃したくないポイントはここだ&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館の特別展「昆虫」がスタートしたにゃ。昆虫の魅力を深く知ることができる展示が盛りだくさんだそうだにゃ。特に、珍しい昆虫の標本や、体験型のコーナーが人気のようだにゃん。昆虫好きにはたまらない展示になっているにゃ！"
-    },
-    {
-     "type": "news",
-     "title": "画像12 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮 - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vWHA1ZV8wT2RBcVZ3MWNHdHFVOHJCSDAwaERXbGVBTmJBYndFcGFsWG53aG9KdHdCVnhqa1Zfc2kydGJob1RXQ0h3R1NFYXExWE51Nm0zVnN2bE9BR1VtOFlZeG9GNzZTaUhEa2Vn?oc=5",
-     "date": "2026-12-24T18:16:56+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "画像12 / 35＞東京・上野の国立科学博物館の特別展「生きものたちの性」が開催中！常識がひっくり返るおもしろさにラランドも大興奮&nbsp;&nbsp;ウォーカープラス",
-     "summary": "東京・上野の国立科学博物館では特別展「生きものたちの性」が開催中だにゃ。この展覧会では、動物たちの性に関する常識が覆されるような面白い展示があり、ラランドも興奮しているそうだにゃ。新しい視点で生き物の性を学ぶチャンスだにゃん！"
-    },
-    {
-     "type": "news",
-     "title": "冬休みは科学館へ！パンのひみつと工作を楽しもう - NCC長崎文化放送",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IOW4zR0ZOdFl3Y0JJSkE2aVh4elh5WUF3OFhTSk9xTEs1aTJsSXBQT2QzN1hSTHB6V3djeW5HQW1DS25nS1hJdUVKYm00d3pjald4dUt4REJTMU8y?oc=5",
-     "date": "2026-12-24T08:31:01+00:00",
-     "source": "NCC長崎文化放送",
-     "snippet": "冬休みは科学館へ！パンのひみつと工作を楽しもう&nbsp;&nbsp;NCC長崎文化放送",
-     "summary": "冬休みには科学館でパンのひみつや工作を楽しむイベントが開催されるにゃ。子供たちが楽しみながら学べる内容になっているそうだにゃん。家族での楽しい思い出作りにぴったりな場所だと思うにゃ！"
-    },
-    {
-     "type": "news",
-     "title": "画像3 / 12＞国立科学博物館で特別展「古代DNA―日本人のきた道―」が開催中！おすすめ展覧会グッズを一挙紹介 - ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43UnNXbjg3RUkta3Y0QUFjSUFIek1vMllnbUJPNVBHN2gxYXZkTmkyRHd3TFYzQWRfU21qWWwwT1ZNb0gzakFnOHlrSll6RDZMc0tSUmhWT0xjYUZiREZBWkxrUFJDbmZtZ1NNVE53?oc=5",
-     "date": "2026-12-24T07:21:42+00:00",
-     "source": "ウォーカープラス",
-     "snippet": "画像3 / 12＞国立科学博物館で特別展「古代DNA―日本人のきた道―」が開催中！おすすめ展覧会グッズを一挙紹介&nbsp;&nbsp;ウォーカープラス",
-     "summary": "国立科学博物館で特別展「古代DNA―日本人のきた道―」が開催中だにゃ。この展覧会では、日本人の起源や古代のDNAに関する展示が行われているそうだにゃ。おすすめの展覧会グッズも紹介されているので、訪れる際はチェックしてみると良いにゃん！"
+     "type": "paper",
+     "title": "Towards Restorative Urban Spaces: An Exploratory Field Study of Nature Videos on Public Multi-Display Signage",
+     "link": "https://arxiv.org/abs/2611.25259v1",
+     "date": "2026-11-18T22:42:08+00:00",
+     "source": "arXiv",
+     "snippet": "In recent years, multi-display signage (MDS) has become increasingly common in urban stations, plazas, and other public spaces, where it is primarily used to present advertisements and information. Beyond these conventional applications, MDS offers opportunities to shape people's experiences of public environments through spatially distributed and dynamic visual content. Motivated by the potential of mediated nature to support restorative experiences in urban environments, we conducted a nine-day exploratory field study in a free-admission area of a science museum, presenting artificial intell",
+     "summary": "最近、都市の駅や広場などで多く見られるマルチディスプレイ看板（MDS）は、主に広告や情報を表示するために使われているにゃ。しかし、MDSは公共空間での人々の体験を形作る可能性もあるにゃ。この研究では、都市環境における回復的な体験をサポートするために、自然をテーマにした映像を使った実験を行ったにゃ。科学館の無料エリアで9日間にわたり行われたこのフィールドスタディでは、人工知能を活用した映像が展示されたにゃ。"
     }
    ]
   },
@@ -255,49 +36,13 @@
    "title": "🥽 VR・AR・プロジェクションマッピング",
    "items": [
     {
-     "type": "news",
-     "title": "東灘・六甲アイランドの「ROKKO i PARK（ロッコウアイパーク）」で冬休みは親子で館内を探検！「ROKKO i PARK キッズスタンプラリー」やスパスタの1dayパスにバンジーVR体験が付いたお得なチケットを数量限定で販売！ #東灘区 #イベント #六甲アイランド - 東灘ジャーナル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50VEhNUmdnN0Z6ZTBNMlgtM3RZUzdJYjA4cmZoZl9VazJHT2NYZXB6WC1Fc3d0d0IwMmhkUE1sVXIzUVZNTjVZaEd4cGpBdFJaRGwyQjNmTHI?oc=5",
-     "date": "2026-12-26T01:00:11+00:00",
-     "source": "東灘ジャーナル",
-     "snippet": "東灘・六甲アイランドの「ROKKO i PARK（ロッコウアイパーク）」で冬休みは親子で館内を探検！「ROKKO i PARK キッズスタンプラリー」やスパスタの1dayパスにバンジーVR体験が付いたお得なチケットを数量限定で販売！ #東灘区 #イベント #六甲アイランド&nbsp;&nbsp;東灘ジャーナル",
-     "summary": "東灘・六甲アイランドの「ROKKO i PARK」では、冬休みに親子で楽しめる「ROKKO i PARK キッズスタンプラリー」を開催するにゃ。さらに、スパスタの1dayパスにバンジーVR体験が付いたお得なチケットも数量限定で販売するそうだにゃん。家族での探検が楽しめるイベントだにゃ！"
-    },
-    {
-     "type": "news",
-     "title": "韓国・国立古宮博物館の「デジタル古宮」がリニューアル VR体験など可能に - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HMWJYSW41cTVxTnRhT0QyTVkxSDZ4T2NnZkpESXI1bDQ4RV9zTjNMc203a1JQakRFRnlSQ2J1R21iMDBXelFIX1ZRVWsyaFdUSVd3QjRwQUFCZHhaendhU0xuUzNibnJUQnhHcUpWT3RpS3lHeGhrOWdINU0tMHc?oc=5",
-     "date": "2026-12-25T15:12:00+00:00",
-     "source": "Yahoo!ニュース",
-     "snippet": "韓国・国立古宮博物館の「デジタル古宮」がリニューアル VR体験など可能に&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "韓国の国立古宮博物館が「デジタル古宮」をリニューアルしたにゃ。新たにVR体験が可能になり、訪れる人々によりインタラクティブな体験を提供するそうだにゃ。文化財をデジタルで楽しむ新しい試みだにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "ARスポーツ「HADO」、神戸・播磨でサテライト展開 播磨町での初回体験会に約200人 - PANORA",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoSzRzczktQ2tsSjkwazduT2phczRld2MxNVhYNWxsVXk5N2pUcEJ2V0tlWUI5MkREOUFrcFREeTQ2S0libE5RYlJVSFk?oc=5",
-     "date": "2026-12-25T09:13:33+00:00",
-     "source": "PANORA",
-     "snippet": "ARスポーツ「HADO」、神戸・播磨でサテライト展開 播磨町での初回体験会に約200人&nbsp;&nbsp;PANORA",
-     "summary": "ARスポーツ「HADO」が神戸・播磨町でサテライト展開を始めたにゃ。初回の体験会には約200人が参加し、盛況だったそうだにゃ。新しい形のスポーツ体験が地域に広がることが期待されているにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "ArC株式会社、VR運動支援機器「mediVRカグラLite」を関東初導入 2027年3月より地域向け無料体験会を開催予定 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDdCT0oydWFneFV3ZTZNaEd0SE9JZ3Q0SU80QTdzQzhHYXdIdjFsSmtsbDNwbmtfUGVjaFdnc21OeHJVV0FQdTJoazB5VS04SXF0ZjNZeFRHV1JwYlVuMHFwTW1XSHF6MmFRVkR1TnlLTW50b2VTRnFySGlBV0M1S0tTNlRJZHNw?oc=5",
-     "date": "2026-12-25T09:00:02+00:00",
-     "source": "Yahoo!ニュース",
-     "snippet": "ArC株式会社、VR運動支援機器「mediVRカグラLite」を関東初導入 2027年3月より地域向け無料体験会を開催予定&nbsp;&nbsp;Yahoo!ニュース",
-     "summary": "ArC株式会社がVR運動支援機器「mediVRカグラLite」を関東に初導入するにゃ。2027年3月から地域向けの無料体験会を開催予定だそうだにゃ。新しい技術を通じて運動支援が進むことが期待されるにゃん。"
-    },
-    {
-     "type": "news",
-     "title": "近畿大学病院に「ARどうぶつえん」 西日本初の常設導入、病棟や外来で体験 - 週刊大阪日日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nZzJYOTN6WFNGd183TU5nOFQ1cUo5Y3NIRDNqVEdZTlY4M2drSWp2Qk1jZ0hjTFZjakF6RXpyc1pLV1ljZDRkdTJsSUxpQk5jMHJ3eGVhMy0?oc=5",
-     "date": "2026-12-25T08:07:13+00:00",
-     "source": "週刊大阪日日新聞",
-     "snippet": "近畿大学病院に「ARどうぶつえん」 西日本初の常設導入、病棟や外来で体験&nbsp;&nbsp;週刊大阪日日新聞",
-     "summary": "近畿大学病院に「ARどうぶつえん」が西日本初の常設として導入されたにゃ。病棟や外来で体験できるこの施設は、患者や家族に癒しを提供することを目的としているそうだにゃん。新しい医療体験の形だにゃ。"
+     "type": "paper",
+     "title": "Circular Gaze Keyboard with LLM-Assisted Text Entry in Virtual Reality",
+     "link": "https://arxiv.org/abs/2612.38397v1",
+     "date": "2026-12-23T06:00:49+00:00",
+     "source": "arXiv",
+     "snippet": "Gaze-based swipe typing offers a promising approach to silent, hands-free text entry in virtual reality, but conventional QWERTY layouts are poorly suited to imprecise, jittery gaze and lack a natural mechanism for signaling swipe boundaries. We present GazeSwipe, which jointly redesigns the keyboard and decoder for gaze interaction. GazeSwipe places 26 letters on 15 grouped keys arranged in a ring, which reduces visual clutter and the precision required from users. The shared keys make some words ambiguous, and a lookahead LLM decoder resolves them by keeping recent words open and revising th",
+     "summary": "「GazeSwipe」は、バーチャルリアリティにおける視線を使ったスワイプ入力を提案する新しいキーボードだにゃ。従来のQWERTYレイアウトは、視線の不正確さや揺れに適していないため、26文字を15のグループ化されたキーに配置し、リング状にデザインしているにゃ。この配置により、視覚的な混乱が減り、ユーザーの精度も軽減されるそうだにゃん。また、共有キーによって一部の単語が曖昧になるが、LLMデコーダーが最近の単語を保持し、修正することで解決する仕組みだにゃ。"
     }
    ]
   }
